@@ -1,0 +1,1087 @@
+{
+ "country": {
+  "code": "BR-RN-NATAL",
+  "name": "Natal",
+  "slug": "brazil-natal-city",
+  "lang": "pt",
+  "tz": "America/Fortaleza",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal do Natal",
+   "email": "sapl@natal.rn.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "The Lei Orgânica and its amendments are promulgated by the Mesa da Câmara and take effect on publication; this record holds only the updated text, dated by the latest amendment it cites.",
+   "source": "https://sapl.natal.rn.leg.br/norma/193"
+  },
+  "licence_note": "Text: Câmara Municipal do Natal, SAPL, Lei Orgânica do Município do Natal (texto atualizado), sapl.natal.rn.leg.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal do Natal, SAPL: Lei Orgânica do Município, texto atualizado (PDF)",
+   "url": "https://sapl.natal.rn.leg.br/norma/193",
+   "retrieved": "2026-10-31",
+   "licence": "Text: Câmara Municipal do Natal, SAPL, Lei Orgânica do Município do Natal (texto atualizado), sapl.natal.rn.leg.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "1 act."
+  }
+ ],
+ "laws": {
+  "lei-organica-1990": {
+   "label": "Lei Orgânica do Município do Natal, de 3 de abril de 1990",
+   "title": "Lei Orgânica do Município do Natal",
+   "kind": "law",
+   "enacted": "1990-04-03",
+   "published": "1990-04-03",
+   "url": "https://sapl.natal.rn.leg.br/norma/193",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-organica",
+   "short": "LOM-Natal",
+   "title": "Lei Orgânica do Município do Natal",
+   "url": "https://sapl.natal.rn.leg.br/norma/193",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-organica-1990"
+   ],
+   "versions": [
+    {
+     "from": "2020-12-23",
+     "source_url": "http://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1990/193/lei_organica_atualizada.pdf",
+     "sha256": "41c3a5e75035541559086faa1ade980903177a90162fe5834247179d3b15e44d",
+     "units": {
+      "000-titulo": {
+       "label": "Preâmbulo",
+       "kind": "title",
+       "text": "# PREÂMBULO\nNós, representantes do povo do Município do Natal, constituídos em Assembléia Constituinte, reunidos no Palácio Padre Miguelinho, invocando a proteção de Deus, promulgamos a presente Lei Orgânica do Município, inspirada nos princípios de liberdade política, de justiça social e de dignidade da pessoa humana.\nTÍTULO l\nDA ORGANIZAÇÃO MUNICIPAL\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I\n## DO MUNICÍPIO\n## DISPOSIÇÕES PRELIMINARES\nArt. 1º - O Município do Natal rege-se por esta Lei Orgânica, obedecida as disposições constitucionais da República Federativa do Brasil e do Estado Rio Grande do Norte.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - São bens do Município todas as coisas móveis e imóveis, bem como direitos, ações ou valores que a qualquer título lhe pertençam.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - São símbolos do Município, a bandeira, o brasão e o hino da Cidade do Natal, criados por Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O Município, objetivando integrar a organização, o planejamento e a execução de funções públicas de interesse regional comum, pode associar-se aos demais Municípios limítrofes para formar a região metropolitana, na forma da lei.\n§ 1º - A defesa dos interesses municipalistas fica assegurada por meio de associação ou de convênio com outros Municípios ou com entidades afins.\n§ 2º - Estão sujeitos à legislação municipal, nas competências específicas que lhe cabem, especialmente nas que dizem respeito ao uso e à ocupação do solo, ao perfil urbanístico, ao traçado urbano, à proteção ambiental e paisagística, os bens imóveis de outros entes públicos, inclusive da União e do Estado, situados em seu território, independente de sua destinação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DA COMPETÊNCIA DO MUNICÍPIO\nArt. 5º - O Município tem competência privativa, comum e suplementar.\n§ 1º - Compete, privativamente, ao Município:\nI - prover a administração municipal e legislar sobre matéria de interesse do Município, que não fira disposição constitucional;\nII - elaborar o Plano Diretor, instrumento básico da política de desenvolvimento e da expansão urbana;\nIII - planejar o uso e a ocupação do solo, no que concerne ao bem comum e à defesa do meio ambiente;\nIV - realizar a política urbana e desapropriar imóvel urbano, nos termos do artigo 182 e parágrafos da Constituição Federal;\nV - dirigir, conceder, permitir ou autorizar serviço de transporte coletivo e de táxi;\nVI - administrar os serviços de conservação e de limpeza públicas;\nVII - elaborar o Plano Plurianual, a Lei de Diretrizes Orçamentárias e o Orçamento Anual;\nVIII - instituir e arrecadar tributo ou tarifa de sua competência;\nIX - organizar e administrar a execução de serviço local;\nX - dispor sobre a administração, sobre a utilização ou sobre a alienação dos bens municipais;\nXI - organizar os quadros e estabelecer o regime jurídico único de seus servidores;\nXI - Organizar os quadros de seus servidores e estabelecer seus respectivos regimes jurídicos;\nXII - conceder licença para o exercício de qualquer atividade industrial, comercial ou prestadora de serviço, inclusive feira livre ou atividade comercial em via pública e cassar o alvará de licença do que se tornar danoso à saúde, à higiene, ao bem-estar público;\nXIII - fixar os feriados municipais, bem como o horário de funcionamento dos estabelecimentos comerciais, industriais, de prestação de serviço e de outros;\nXIV - legislar sobre o serviço funerário e sobre cemitérios, fiscalizando os que pertencerem a entidades particulares;\nXV - regulamentar a fixação de cartaz, de anúncio, de emblema e de qualquer outro meio de publicidade e de propaganda;\nXVI - legislar sobre a apreensão e sobre o depósito de semoventes, de mercadorias e de móveis em geral, em caso de transgressão de leis e demais atos municipais, bem como sobre a forma e sobre as condições de venda das coisas e dos bens apreendidos;\nXVII - instalar, manter e administrar as juntas de serviço militar, na forma da Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - O Município pode celebrar convênio com a União, com o Estado e com os Municípios, mediante autorização da Câmara Municipal, para execução de suas leis, de serviços e de decisões, bem como para executar encargos análogos dessas esferas.\n§ 1º - O convênio poder visar à realização de obra ou à exploração de serviço público de interesse comum.\n§ 2º - Pode, ainda, o Município, através de convênio ou consórcio com outros Municípios da mesma comunidade sócio-econômica, criar entidades intermunicipais para a realização de obra de interesse comum, devendo estes ser aprovados por leis dos Municípios que deles participem.\n§ 3º - É permitido delegar, também por convênio, entre o Estado e o Município, serviço de competência concorrente, assegurados os recursos necessários.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Compete ao Município, concorrentemente com a União ou com o Estado, ou supletivamente a eles:\nI - zelar pela saúde, higiene, segurança e assistência públicas;\nII - promover o ensino, a educação e a cultura;\nIII - estabelecer e implantar a política de educação para o trânsito;\nIV - estimular o melhor aproveitamento da terra, bem como a defesa contra as formas de exaustão do solo;\nV - abrir e conservar estradas e caminhos e determinar a execução de serviço público;\nVI - promover a defesa sanitária vegetal e animal, a extinção de insetos e de animais daninhos;\nVII - proteger documento, obra e outros bens de valor histórico, artístico e cultural, monumentos, paisagens naturais e sítios arqueológicos;\nVIII - impedir a evasão, a destruição e a descaracterização de obras-de-arte e de outros bens de valor histórico, artístico ou cultural;\nIX - amparar a maternidade, a infância e os desvalidos, coordenando e orientando os serviços no âmbito do Município;\nX - estimular a educação e a prática desportiva;\nXI - proteger a juventude contra toda a exploração, bem como contra os fatores que possam conduzi-la ao abandono físico, moral e intelectual;\nXII - tomar as medidas necessárias para restringir a mortalidade e a morbidez infantis, bem como as que impeçam a propagação de doenças transmissíveis;\nXIII - incentivar o comércio, a indústria, a agricultura, o turismo e outras atividades que visem ao desenvolvimento econômico;\nXIV - fiscalizar a produção, a conservação, o comércio, e o transporte dos gêneros alimentícios, destinados ao abastecimento público;\nXV - constituir guarda municipal nos termos do artigo 65;\nXVI - regulamentar e exercer outras atribuições não vedadas pelas Constituições Federal e Estadual;\nXVII - assegurar a integridade moral e física dos munícipes, garantindo a igualdade de todos perante a Lei, sem distinção de qualquer natureza, não se permitindo nenhum tipo de discriminação em razão de nascimento, idade, etnia, cor, sexo, orientação sexual, estado civil, trabalho, religião, convicções políticas ou filosóficas, deficiências física ou mental, por ter sido apenado, ou por qualquer outra particularidade ou condição social.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Ao Município é vedado:\nI - permitir ou fazer uso de estabelecimento gráfico, de jornal, de estação de rádio e de televisão, de serviço de alto-falante ou de qualquer outro meio de comunicação de sua propriedade para propaganda político-partidária ou fins estranhos à administração;\nII - estabelecer culto religioso ou igreja, subvencioná-los, embaraçar-lhes o exercício ou manter, com eles ou com seus representantes, relações de dependência ou de aliança.\nIII - contrair empréstimo externo sem prévia autorização do Senado Federal;\nIV - instituir ou aumentar tributos sem que a Lei o estabeleça.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## DOS BENS MUNICIPAIS\nArt. 9º - Pertencem ao patrimônio municipal as terras devolutas que se localizam dentro de seus limites.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - Cabe ao Prefeito a administração dos bens municipais, respeitada a competência da Câmara quanto àqueles utilizados em seus serviços.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - Todos os bens municipais deverão ser cadastrados, com a identificação respectiva, numerando-se os móveis, segundo o que for estabelecido em regulamento.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - A alienação de bens municipais, subordinada à existência de interesse público devidamente justificada, será sempre precedida de avaliação e obedecerá às seguintes normas:\nI - quando imóveis, dependerá de autorização legislativa e de concorrência, que será dispensada nos seguintes casos:\na) de doação, em que devem constar obrigatoriamente no contrato os encargos do donatário, o prazo de cumprimento e a cláusula de retrocesso, sob pena de nulidade do ato;\nb) de permuta;\nII - quando móveis, dependerá de licitação, dispensada esta nos seguintes casos:\na) de doação, que será permitida exclusivamente para fins de interesse social;\nb) de permuta;\nc) de ações, que serão vendidas em bolsa.\n§ 1º - O Município, preferentemente a venda ou doação de seus bens imóveis, outorgará concessão de direito real de uso, mediante prévia autorização legislativa e concorrência.\n§ 2º - A concorrência poderá ser dispensada por lei, quando o uso se destinar a entidade assistencial, ou quando houver relevante interesse público, devidamente justificado.\n§ 3 º - A venda aos proprietários de imóvel lindeiro de área urbana remanescente e inaproveitável para edificação de obra pública, dependerá apenas de prévia autorização legislativa.\n§ 4º - A área resultante de modificações de alinhamento será alienada nas mesmas condições, quer seja aproveitável quer não.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - A aquisição de bens imóveis, por compra ou por permuta, dependerá de prévia avaliação pericial e de autorização legislativa.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - O uso de bens municipais por terceiros deve ser feito mediante concessão, permissão ou autorização, conforme o caso, e quando o interesse público exigir.\n§ 1º - A concessão administrativo de bens públicos de uso especial e dominais dependerá de leis e concorrência, e far-se-á mediante contrato sob pena de nulidade do ato.\n§ 2º - A concessão administrativa de bens públicos de uso comum somente deve ser feita para finalidades escolar, turística ou de assistência social, mediante autorização legislativa.\n§ 3º - A permissão poderá incidir sobre qualquer bem público, para atividade ou usos específicos e transitórios.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 - O Município tem direito a participação no resultado da exploração de petróleo, de gás natural, ou de recursos hídricos para fins de geração de energia elétrica e de outros recursos minerais e de seu território.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "## TÍTULO II\n## DA ORGANIZAÇÃO DOS PODERES\n## CAPÍTULO I\n## DISPOSIÇÕES GERAIS\nArt. 16 - São Poderes do Município, independentes e harmônicos entre si, o Legislativo, exercido pela Câmara Municipal, e o Executivo, exercido pelo Prefeito.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DO PODER LEGISLATIVO\n## SEÇÃO I\n## DA CÂMARA MUNICIPAL\nArt. 17 - O Poder Legislativo é exercido pela Câmara Municipal, composta de Vereadores, eleitos para legislatura, pelo sistema proporcional entre cidadãos maiores de dezoito anos, no gozo de direitos políticos, por voto direto e secreto, na forma da legislação federal pertinente.\n§ 1º - Cada legislatura terá quatro anos, correspondendo cada ano a uma sessão legislativa.\n§ 2º - A Câmara Municipal não entra em recesso no mês de julho sem aprovação do projeto de Lei de Diretrizes Orçamentárias, nem entra em recesso no mês de dezembro sem deliberar o Orçamento Anual e o Plano Plurianual de Investimentos.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18 - Salvo as disposições em contrárias previstas nesta Lei, as deliberações da Câmara Municipal e de suas comissões são tomadas por maioria de votos, presente a maioria absoluta de seus membro.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19 - Câmara Municipal é composta de vinte e um Vereadores.\nParágrafo único - A alteração do número de Vereadores será feita por Resolução votada um ano antes do término da legislatura, observadas as disposições constitucionais aplicáveis.\nArt. 19 - A Câmara Municipal do Natal é composta de 21 Vereadores.\nParágrafo Único - A alteração do número de Vereadores, será feita, com base proporcional à população do Município, observados os limites previstos na Constituição Federal.\nArt. 19 - A Câmara Municipal do Natal é composta de 29 vereadores.\nParágrafo único - A alteração do número de vereadores, será feita, com base proporcional à população do Município, observados os limites previstos na Constituição Federal. .\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20 - A Câmara Municipal tem sede no Palácio Padre Miguelinho.\nArt. 20 - A Câmara Municipal tem sede no Palácio Padre Miguelinho e será representada por seu Presidente ou por sua Mesa Diretora nos casos e condições previstos em seu Regimento Interno.\n§ 1º - A Câmara Municipal será representada judicial e extrajudicialmente pela Procuradoria Jurídica da Câmara, ressalvando-se o disposto no caput deste artigo.\n§ 2º - São atribuições da Procuradoria Jurídica da Câmara, através dos Procuradores Legislativos Municipais, advogados públicos municipais, em seu âmbito:\nI - promover a representação judicial da Câmara Municipal;\nII - prestar consultoria e assessoria jurídica à Câmara Municipal;\nIII - promover a representação jurídica da Câmara Municipal, requerendo a qualquer órgão, entidade ou Tribunal as medidas de interesse da justiça, da Administração e do Erário;\nIV - exercer outras atribuições especificadas em Lei.\n§ 3º - O ingresso na carreira de Procurador Legislativo Municipal far-se-á mediante concurso público de provas e títulos.\n§ 4º - O funcionamento da Procuradoria Legislativa Municipal, sua organização e de sua respectiva carreira serão disciplinados por Lei, respeitando-se o previsto nesta Lei Orgânica.\n§ 5º - O Procurador-Geral da Câmara Municipal será nomeado pelo Presidente desta Casa Legislativa, dentre os integrantes da carreira de Procurador Legislativo Municipal, indicados em lista tríplice formada por seus membros, elaborada mediante eleição por voto secreto e plurinominal de todos os integrantes da carreira em atividade, em um só escrutíneo. .\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "## SEÇÃO II\n## DAS ATRIBUIÇÕES DA CÂMARA MUNICIPAL\nArt. 21 - Compete à Câmara Municipal, com a sanção do Prefeito, legislar sobre todas as matérias de competência do Município, especialmente sobre:\nArt. 21 - Compete à Câmara Municipal, com a sanção do Prefeito, não exigida esta para o especificado no Art. 22, Inciso III, legislar sobre todas as matérias de competência do Município, especialmente sobre:\nI - sistema tributário, arrecadação e aplicação de rendas;\nII - Plano Plurianual de Investimentos, Diretrizes Orçamentárias, Orçamento Anual, operações de crédito e dívida pública;\nIII - fixação e modificação do efetivo da Guarda Municipal;\nIV - políticas, planos e programas municipais, locais e setoriais de desenvolvimento;\nV - criação, organização e supressão de Distrito;\nVI - concessão de isenção e anistia fiscal e remissão de dívida e de crédito tributário;\nVII - organização da Procuradoria Geral do Município;\nVIII - criação, transformação e extinção de cargo, de emprego e de função pública, inclusive a fixação de seu efetivo e dos vencimentos e das vantagens;\nIX - criação, estruturação e atribuições das Secretarias Municipais e dos órgãos da administração direta e indireta do Município, compreendendo autarquias, fundações, empresas públicas e sociedades economia mista;\nX - matéria financeira e orçamentária;\nXI - normas gerais sobre a exploração de serviço público e de utilidade pública;\nXII - Plano Diretor de uso do solo, compreendendo zoneamento urbano, regulamentação do parcelamento do solo, normas edifíciais e de preservação do patrimônio cultural e de proteção ao meio ambiente;\nXIII - aprovação de ato de concessão ou permissão de serviço público, inclusive de transporte coletivo e de cemitério particular.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22 - É de competência exclusiva da Câmara Municipal:\nArt. 22 - É de competência da Câmara Municipal:\nArt. 22 - É de competência exclusiva da Câmara Municipal:\nI - elaborar o Regimento Interno;\nII - eleger a Mesa Diretora, bem como destituí-la na forma estabelecida nesta Lei e no Regimento Interno;\nIII - dispor sobre sua organização, funcionamento, polícia, criação, transformação e extinção de cargos, empregos e funções de seus serviços, inclusive fixação do efetivo e da respectiva remuneração, observados os parâmetros estabelecidos na Lei de Diretrizes Orçamentária;\nIV - mudar, temporariamente, sua sede;\nV - fixar a remuneração:\na) dos Vereadores, ao final de cada legislatura, para vigorar na seguinte, estabelecendo a remuneração, a forma e a periodicidade de seu reajuste para fazer face à perda do poder aquisitivo da moeda;\nb) do Prefeito, do Vice-Prefeito, dos Secretários Municipais e do Procurador Geral do Município, anualmente, observada a parte final do item anterior;\nV - fixar:\na) o subsídio dos Vereadores, por Lei de iniciativa da Câmara Municipal, na razão de, no máximo, setenta e cinco por cento daquele estabelecido, em espécie, para os Deputados Estaduais, observado o que dispõe os artigos 39, § 4º; 57, § 7º; 150, II; 153, III e 153, § 2º, I, todos das Constituição Federal.\nb) os subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais fixados por lei, de iniciativa da Câmara Municipal, observado o que dispõe os artigos 37, XI; 39, § 4º; 150, II;\n153, III e 153, § 2º, I, todos da Constituição Federal.\nVI - decidir sobre a perda de mandato de Vereador pelo voto secreto e da maioria absoluta de seus membros, nas hipóteses previstas nesta Lei;\nVI - decidir sobre a perda de mandato de Vereador pelo voto da maioria absoluta de seus membros, nas hipóteses prevista nesta Lei;\nVI - decidir sobre a perda do mandato de Vereador, por voto, aberto e normativo, através da maioria absoluta de seus membros, nas hipóteses previstas nesta Lei; ;\nVII - receber renúncia de mandato de Vereador, do Prefeito e do Vice-Prefeito;\nVIII - exercer, por meio de comunicação permanente, nos termos do disposto no Regime Interno, fiscalização dos atos de gestão do Executivo e da Mesa Diretora;\nIX - exercer, com o auxilio do Tribunal de Contas do Estado, fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Município;\nX - instituir comissão especial de inquérito sobre fato determinado incluído na sua competência, sempre que o requeira um terço de seus membros;\nXI - sustar ato normativo do Poder Executivo que exorbite de sua competência;\nXII - solicitar intervenção estadual, nos termos das Constituições Federal e Estadual, para assegurar o livre exercício de suas funções;\nXIII - conceder título honorífico a pessoas que tenham, reconhecidamente, prestado serviços relevantes ao Município, ao Estado ou à Nação, em deliberação tomada por maioria de dois terços de seus membros;\nXIII - conceder título honorífico a pessoas que tenham, reconhecidamente, prestados serviços relevantes ao Município, ao Estado, ou à Nação, em deliberação tomada por maioria absoluta de seus membros.\nXIV - referendar convênio, acordo, convenção ou qualquer outro instrumento jurídico celebrado com a União, com o Estado, com outros Municípios, com Entidades Públicos ou com Instituições Privadas, quando resultarem encargos não previstos na lei de orçamento;\nXV - emendar a Lei Orgânica, promulgando a alteração;\nXVI - promulgar projeto de lei sobre o qual silencie o Prefeito;\nXVII - expedir decreto legislativo e resolução;\nXVIII - autorizar referendo e convocar plebiscito, estabelecendo seu objeto e dispondo sobre sua realização;\nXIX - dar posse aos Vereadores, ao prefeito e ao Vice-Prefeito, tomando-lhes o compromisso;\nXX - conceder licença aos Vereadores, ao Prefeito e ao Vice-Prefeito;\nXXI - autorizar o afastamento, quanto superior a trinta dias, dos Vereadores, do Prefeito e do Vice-Prefeito;\nXXII - julgar as contas do Prefeito e apreciar o relatório sobre a execução do plano de Governo;\nXXIII - julgar as contas da Mesa Diretora;\nXXIV - proceder à tomada de contas das autoridades referidas nos incisos XXII e XXIII, quando não apresentadas no prazo de sessenta dias da abertura da sessão legislativa;\nXXV - solicitar, fixando prazo, quando for o caso, informação ao Prefeito, aos Secretários Municipais e aos dirigentes de órgãos da administração indireta, sobre assunto de interesse da administração;\nXXVI - convocar o Prefeito, Secretário Municipal e dirigente de órgão da administração indireta, além do Procurador Geral do Município, para prestar informação, em plenário ou em comissão permanente ou de inquérito, sobre matéria de sua competência;\nXXVII - representar ao Procurador Geral da Justiça, mediante deliberação tomada por dois terços de seus membros, contra as autoridades referida no inciso anterior, pela prática de crime contra a administração pública ou cometida no exercício de função pública, que tenha chegado a seu conhecimento;\nXXVIII - autorizar, com o mesmo quorum estabelecido no inciso anterior, a instauração de processo criminal contra o Prefeito, ou o Vice-Prefeito;\nXXIX - fixar, por proposta do Prefeito, limite global e condições para o montante da dívida do Município, discriminando a dívida consolidada, a mobiliária e as operações de crédito interno e externo;\nXXX - resolver definitivamente sobre contrato, acordo, ajuste e convênio que acarrete encargo ou compromisso gravoso ao patrimônio municipal ou às suas finanças, ou que comprometa o meio ambiente ou a qualidade de vida da população.\nXXXI - Autorizar o Município à contratação de serviços de terceiros de modo direto e indireto, bem como a renovação de todos os contratos já assinados, excetuando-se os casos de calamidade pública.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## SEÇÃO III\n## DOS VEREADORES\nArt. 23 - O Vereador é inviolável pelas opiniões, pelas palavras e pelos votos no exercício do mandato e na circunscrição do Município.\nParágrafo Único - O vereador não é obrigado a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as provas que lhe confiarem.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24 - Ao Vereador é vedado:\nI - desde a expedição do diploma:\na) firmar ou manter contrato com qualquer órgão da administração do Município, salvo quando obedecer o instrumento a cláusulas uniformes;\nb) aceitar ou exercer cargo, função ou emprego remunerado, inclusive de que seja demissível ad nutum, nas entidades referidas na alínea anterior;\nII - desde a posse:\na) ser proprietário, controlador ou diretor de empresa que goze de favor decorrente de contrato com pessoa jurídica integrante da Administração Municipal, ou nela exercer função remunerada;\nb) ocupar cargo ou função que seja demissível ad nutum, nas entidades referidas na alínea \"a\" do inciso I;\nc) patrocinar causa em que seja interessada qualquer das entidades referidas no inciso I, alínea \"a\", mesmo em causa própria;\nd) ser titular de mais de um cargo ou mandato público eletivo.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25 - Perderá o mandato o Vereador:\nI - que infringir qualquer dispositivo do artigo anterior;\nII - cujo procedimento atente contra o decoro parlamentar ou que pratique ato lesivo ao patrimônio público;\nIII - que deixe de comparecer, salvo licença, missão ou doença comprovada, à terça parte das sessões ordinárias da Câmara, de um período legislativo;\nIV - que fixar residência fora do Município.\n§ 1º - É incompatível com o decoro parlamentar, além dos casos definidos no Regimento Interno, o abuso de prerrogativas ou a percepção de vantagens indevidas.\n§ 2º - A decisão sobre a perda de mandato, precedida sempre de ampla defesa, será tomada por maioria absoluta dos membros da Câmara, em votação secreta, de ofício ou mediante representação, nos casos dos incisos I, II, e IV, por iniciativa da Mesa, de partido político ou de eleitor no Município.\n§ 2º - A decisão sobre a perda de mandato, precedida sempre de ampla defesa, será tomada por maioria absoluta dos membros da Câmara, em votação aberta e nominativa, de ofício ou mediante representação, nos caos dos incisos I, II e IV, por iniciativa da Mesa, de partido político ou de eleitor no Município.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26 - O Vereador pode licenciar-se nos termos e nas condições estabelecidos no Regimento Interno.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27 - Não perde o mandato o Vereador:\nI - investido em cargo de Secretário de Estado ou do Município, de Diretor equivalente de autarquia ou fundação pública, ou ainda, em cargo de Delegado ou de Representante Regional de órgão da administração federal, direta, indireta ou fundacional, devendo fazer opção de remuneração;\nI - investido, com direito a optar entre as duas remunerações, em cargo de:\na) Secretário de Estado ou Município;\nb) Presidente de órgãos da administração indireta, da União, do Estado ou do Município, inclusive Fundações por eles instituídas;\nc) de Delegado ou representante regional de órgão da administração Federal direta, indireta ou fundacional.\nII - licenciado por motivo de doença ou para tratar, sem remuneração, de interesse particular, desde que, no último caso, não ultrapasse cento e vinte dias por sessão legislativa.\n§ 1º - Há convocação do suplente em todos os casos.\n§ 2º - Ocorrendo vaga e não havendo suplente, far-se-á eleição para preenchê-la, se faltar mais de quinze meses para o término do mandato.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28 - A remuneração do Vereador, nunca excedente da remuneração do Prefeito, é fixada antes do pleito de cada legislatura, determinando-se o valor em moeda corrente no país, vedada qualquer vinculação.\nArt. 28 - A remuneração do Vereador é fixada antes do pleito que antecede cada legislatura, para nele viger, determinado seu valor em moeda corrente e vedada qualquer vinculação, não podendo exceder à do Prefeito Municipal.\nArt. 28 - Os subsídios dos Vereadores serão fixados, anualmente, em parcela única, nos termos do parágrafo 4º do artigo 39 da Constituição Federal, alterado pela Emenda nº 19/98, assegurando-se a revisão geral anual, nos termos do inciso X, do artigo 37 da Constituição Federal, com as alterações introduzidas pela Emenda nº 19/98.\n§ 1º - A remuneração do Vereador é dividida em parte fixa e parte variável, vedado acréscimo a qualquer título.\n§ 1º - O subsídio do Vereador é fixado em parcela única e vedado acréscimo a qualquer título, exceto quanto à remuneração do Presidente que auferirá representação de 2/3 (dois terços) do subsídio, observado, também, o que dispõe os artigos 37, XI; 39, § 4º; 150, II; 153, III e 153,\n§ 2º, I, todos da Constituição Federal.\n§ 2º - Pelo não comparecimento efetivo nem justificado do Vereador e não participação na votação, é feito o desconto correspondente a um trinta avos por dia de ausência.\n§ 2º - A parte variável correspondente à remuneração pelo comparecimento às sessões e participações nas votações, sendo feito o desconto correspondente a 1/30 (um trinta avos) da parte variável, por dia de ausência.\n§ 2º - Por sessão extraordinária a que comparecer e participar, o Vereador perceberá 1/30 (um trinta avos) do total do subsídio, parcela indenizatória, não podendo ser superior ao valor do subsídio mensal que percebe cada Vereador, nos termos do § 7º do artigo 57 da Constituição Federal, alterado pela Emenda nº 19/98.\n§ 2º - Ao final de cada ano da Legislatura, mediante requerimento protocolado à Mesa Diretora da Câmara Municipal até o dia 10 de dezembro, o Vereador fará jus ao recebimento da parcela única do 13º (décimo terceiro) subsídio.\n§ 3º - Se a remuneração não for fixada no prazo de que trata o caput deste artigo, o valor dela corresponderá à importância que tiver sido fixada no último mês do mandato findo.\n§ 3º - Por sessão extraordinária a que comparecer e de que participar, o Vereador perceberá 1/30 (um trinta avos) do total da remuneração, fixa e variável.\n§ 4º - É facultativo ao Vereador que considerar excessiva a remuneração, dela declinar, no todo ou em parte, podendo destinar a parte recusada a qualquer entidade que não tenha finalidade lucrativa.\n§ 5º - A recusa não pode ser revista até o final do mandato.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29 - É assegurado ao Vereador livre acesso, verificação e consulta a qualquer órgão da administração direta e indireta do Município.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "## SEÇÃO IV\n## DAS REUNIÕES E DO FUNCIONAMENTO DA CÂMARA\nArt. 30 - A Câmara Municipal reune-se, anualmente, de quinze de fevereiro a trinta de junho e de primeiro de agosto a quinze de dezembro, transferidas para o dia útil imediato as sessões quando recaírem esses dias em sábado, domingo ou feriado.\nArt. 30 - A Câmara Municipal do Natal reunir-se-á, anualmente, de 02 (dois) de fevereiro a 17 (dezessete) de julho e de 1º (primeiro) de agosto a 22 (vinte e dois) de dezembro. Transferidas, as sessões, para o dia útil seguinte quando recaírem, esses dias em sábados, domingos e feriados. (*Artigo tacitamente alterado pelo Art. 1º da Emenda à Lei Orgânica nº 25/2010, de 22.12.2010. \"Art. 1º - A Câmara Municipal do Natal reunir-se-á, anualmente, de 15 (quinze) de fevereiro a 30 (trinta) de junho e de 1º (primeiro) de agosto a 15 (quinze) de dezembro, transferidas as sessões para o dia útil seguinte, quando recaírem esses dias em sábados, domingos e feriados.\")\nParágrafo Único - Deve ser prorrogado o período legislativo para aprovação da Lei de Diretrizes Orçamentárias e da Lei de Orçamento.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31 - As sessões da Câmara são públicas, dividindo-se em ordinárias, extraordinárias e solenes, conforme dispuser o Regimento Interno, devendo ser realizadas em sua sede, salvo deliberação em contrário de dois terços de seus membros ou impedimento incontornável.\nArt. 31 - As Sessões da Câmara Municipal do Natal são públicas, dividindo-se em Ordinárias, Extraordinárias, Solenes, Populares e Especiais, conforme dispuser o Regimento Interno da Câmara, devendo ser realizada em sua sede, salvo deliberação em contrário da maioria absoluta dos seus membros. .\nParágrafo Único - Por disposição desta Lei ou por deliberação de sua maioria absoluta, as deliberações da Câmara poderão ser tomadas em votação secreta.\nParágrafo Único - As deliberações da Câmara não poderão, sob qualquer pretexto, ser tomadas em votação secreta.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32 - A convocação extraordinária da Câmara Municipal dá-se:\nArt. 32 - A convocação Extraordinária da Câmara Municipal do Natal, será feita em caso de urgência ou interesse público relevante, sempre por prazo certo e para apreciação exclusiva de matéria determinada, em todas as hipóteses e com aprovação da convocação pela maioria absoluta dos Vereadores, far-se-á:\nI - pelo seu Presidente, atendendo a deliberação da mesa ou a requerimento de um terço dos Vereadores;\nI - pelo Presidente, atendendo a deliberação da Mesa Diretora ou requerimento de, no mínimo, um terço (1/3) dos Vereadores;\nII - pelo Prefeito Municipal.\nII - pelo Prefeito Municipal.\nParágrafo Único - A convocação é feita sempre por prazo certo para apreciação exclusiva da matéria determinada.\nParágrafo Único - É vedado, em todas as hipóteses, o pagamento de parcela indenizatória, em razão da Convocação Extraordinária.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33 - A instalação da Câmara, no início da legislatura, é realizada em sessão especial, no dia primeiro de janeiro do ano seguinte ao da realização da eleição, quando se dá a posse de seus membros, a eleição da Mesa Diretora, a tomada de compromisso e a posse do Prefeito e do Vice-Prefeito.\nParágrafo Único - Na sessão a que se refere este artigo, são tomadas as declarações de bens do Prefeito, do Vice-Prefeito e dos Vereadores.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34 - A sessão de instalação é presidida pelo Vereador mais idoso, sem necessidade de verificação de quorum, procedendo-se, de imediato, à eleição da Mesa Diretora.\nParágrafo Único - O Regimento Interno regulará a forma como se deve realizar a sessão de instalação.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35 - A Mesa Diretora tem mandato de dois anos, vedada a recondução para o mesmo cargo.\nArt. 35 - A Mesa Diretora tem mandado de dois anos, permitida a sua recondução, ainda que para o exercício dos mesmos cargos, por uma única vez.\nArt. 35 - A Mesa Diretora tem mandato de dois anos, permitida a sua recondução.\nArt. 35 - A Mesa Diretora tem mandato de dois anos.\n§ 1º - A composição da Mesa Diretora e das comissões permanentes e de inquérito será regulada pelo Regimento Interno, assegurando-se sempre, tanto quanto possível, a representação proporcional dos partidos políticos e dos blocos parlamentares com assento na Câmara.\n§ 1º - A Composição da Mesa Diretora e das comissões permanentes e temporárias será regulada pelo Regimento Interno da Câmara, assegurando-se, tanto quanto possível, a representação proporcional dos partidos políticos e dos blocos parlamentares com assento na Câmara. .\n§ 2º - A eleição da Mesa Diretora para a segunda metade da legislatura é feita no último dia de reunião do segundo período legislativo, ocorrendo a posse dos eleitos no primeiro dia do ano seguinte.\n§ 2º - A eleição da Mesa Diretora para a segunda metade da legislatura é feita até o último dia de reunião do segundo período legislativo, ocorrendo a posse dos eleitos no primeiro dia do ano seguinte.\n§ 2º - A eleição da Mesa Diretora para a segunda metade da legislatura é feita até o último dia de reunião do segundo período legislativo, ocorrendo a posse no primeiro dia da terceira sessão legislativa. .\n§ 3º - É vedada a reeleição do Presidente e demais membros da Mesa Diretora para os mesmo cargos, na eleição imediatamente subseqüente.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "## SEÇÃO V\n## DO PROCESSO LEGISLATIVO\nArt. 36 - O processo legislativo compreende a elaboração de:\nI - emendas à Lei Orgânica;\nII - leis complementares;\nIII - leis ordinárias;\nIV - decretos legislativos;\nV - resoluções.\nParágrafo Único - Em caso de calamidade pública ou comoção interna, pode o Prefeito, excepcionalmente, adotar medidas provisórias, com força de lei, para abertura de crédito extraordinário, devendo submetê-lo de imediato à Câmara Municipal que, estando em recesso, será convocada extraordinariamente para reunir-se no prazo de cinco dias.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37 - A Lei Orgânica pode ser emendada mediante proposta.\nI - de um terço dos membros da Câmara Municipal;\nII - do Prefeito;\nIII - de três por cento do eleitorado do Município registrado na última eleição realizada.\n§ 1º - Não pode ser emendada a Lei Orgânica durante a vigência de intervenção do Estado ou de qualquer medida de restrição das liberdades públicas.\n§ 2º - A proposta de emenda é discutida e votada em dois turnos, com intervalo de dez dias úteis, sendo aprovada quando obtiver, em ambas as votações, dois terços de votos dos Vereadores, não sendo permitido o regime de urgência ou dispensa de interstício.\n§ 3º - A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta no mesmo período legislativo.\nArt. 37 - A Lei Orgânica pode ser emendada mediante proposta:\nI - de um terço dos membros da Câmara Municipal;\nII - do Prefeito;\nIII - da Mesa Diretora da Câmara Municipal;\nIV - de três por cento do eleitorado do Município registrado na ultima eleição realizada.\n§ 1º - Não pode ser emendada a Lei Orgânica durante a vigência de intervenção do Estado ou de qualquer medida de restrição de liberdades públicas.\n§ 2º - A proposta de emenda é discutida e votada em dois turnos, com intervalo de dez dias úteis, sendo aprovada quando obtiver, em abas as votações, dois terços de votos dos Vereadores, não sendo permitido regime de urgência ou dispensa de interstício.\n§ 3º - A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta no mesmo período legislativo.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38 - As leis complementares são aprovadas em dois turnos, por maioria absoluta dos Vereadores, com intervalo de quarenta e oito horas, devendo ter numeração distinta das leis ordinárias.\nParágrafo Único - São objeto de lei complementar, dentre outras matérias:\nI - O Código Tributário do Município;\nII - a Organização da Procuradoria Geral do Município;\nIII - o Estatuto dos Funcionários Públicos Municipais;\nIV - O Plano Diretor da cidade;\nV - o Código de Obras;\nVI - o Código de Meio Ambiente e de Turismo;\nVII - o Código de Posturas.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39 - A iniciativa dos projetos de lei cabe a qualquer Vereador, ao Prefeito e a cinco por cento do eleitorado registrado na última eleição.\nArt. 39 - A iniciativa dos projetos de lei cabe a qualquer Vereador, ao Prefeito e a três por cento do eleitorado registrado na ultima eleição.\n§ 1º - É de competência privativa do Prefeito a iniciativa de projetos de lei que disponham sobre as matérias constantes dos incisos I, II, III, VI, VIII, IX e X, do artigo 21, desta Lei.\n§ 1º - É de competência privada do Prefeito a iniciativa de projetos de lei que disponham sobre matérias constantes dos incisos II, III, VIII, IX e X, do artigo 21, desta Lei. .\n§ 2º - Aos projetos de iniciativa privativa do Prefeito não são admitidas emendas de que resulte aumento da despesa prevista, salvo quando:\nI - sejam compatíveis com o Plano Plurianual de Investimentos e com a Lei de Diretrizes Orçamentárias;\nII - indiquem a fonte de recursos, admitidos apenas os provenientes da anulação de despesas, excluindo-se as que se destinem a pessoal e a seus encargos ou ao serviço da dívida.\n§ 3º - A iniciativa popular de projetos de lei será exercida mediante a subscrição de, no mínimo, cinco por cento do eleitorado do município, da cidade ou do bairro, conforme o interesse ou abrangência da proposta.\n§ 3º - A iniciativa popular de projetos de lei exercida mediante a subscrição de, no mínimo, três por cento do eleitorado do município.\n§ 4º - É de competência concorrente do Prefeito e da Câmara Municipal do Natal a iniciativa de projetos de lei que disponham sobre sistema tributário, arrecadação, aplicação de rendas, concessão de isenção e anistia fiscal e remissão de dívida e de crédito tributário, desde que haja compatibilidade com o Plano Plurianual, a Lei de Diretrizes Orçamentárias e a Lei Orçamentária Anual.\n§ 5º - Nos casos de concessão de isenção, anistia fiscal e remissão de dívida e de crédito tributário, a competência da Câmara Municipal de Natal de que trata o parágrafo anterior fica restrita a pessoas físicas com renda familiar não superior a dois salários mínimos mensais.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40 - Compete à Mesa Diretora a iniciativa dos projetos de lei que disponham sobre:\nI - criação, transformação ou extinção de cargo e de função de seus serviços, fixando ou alterando seu quantitativo, vencimentos e vantagens;\nII - abertura de crédito especial ou suplementar à Câmara Municipal;\nIII - elaboração da proposta orçamentária da Câmara, que deverá ser remetida ao Prefeito para inclusão na proposta de orçamento.\n§ 1º - Aos projetos referidos no caput deste artigo aplica-se o disposto no parágrafo segundo do artigo anterior.\n§ 2º - Os projetos de lei que implique aumento de despesas é acompanhado de demonstrativo de seu montante e das parcelas de desembolso.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41 - O Prefeito pode solicitar que projeto de sua iniciativa seja apreciado com urgência, hipótese em que a Câmara sobre ele deverá manifestar-se no prazo de quarenta e cinco dias.\n§ 1º - Não ocorrendo deliberação nesse prazo, será o projeto incluído na ordem do dia, sobrestando-se a votação de qualquer outra matéria até que se ultime a votação.\n§ 2º - O prazo referido no caput deste artigo não corre durante os períodos de recesso, nem se aplica aos projetos de codificação ou às suas alterações.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42 - A matéria constante de projeto de lei rejeitado, salvo quando de iniciativa do Prefeito, somente pode ser objeto de nova proposta no mesmo período legislativo, quando apresentada pela maioria absoluta dos Vereadores.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43 - Concluída a votação do projeto de lei, a Mesa Diretora o remete ao Prefeito Municipal que, aquiescendo, o sanciona.\nArt. 43 - Concluída a votação do projeto de lei, a Mesa Diretora o remete ao Prefeito Municipal que, aquiescendo, o sanciona.\nArt. 43 - Concluída votação do Projeto de Lei, a Mesa Diretora o remete ao Prefeito Municipal que, aquiescendo, o sanciona. .\n§ 1º - Considerando o projeto, total ou parcialmente, inconstitucional ou contrário ao interesse público, o Prefeito pode vetá-lo no prazo de quinze dias úteis, contados de seu recebimento, comunicando o veto ao Presidente da Câmara Municipal, dentro de quarenta e oito horas, com os motivos do ato.\n§ 2º - O veto parcial abrange o texto integral do artigo, parágrafo, inciso, alínea ou item.\n§ 3º - O veto é apreciado pela Câmara dentro de trinta dias contados de seu recebimento, podendo ser rejeitado pela maioria absoluta de seus membros, em votação secreta.\n§ 3º - O veto é apreciado pela Câmara dentro de trinta dias contados de seu recebimento, podendo ser rejeitado pela maioria absoluta de seus membros.\n§ 3º - O veto é apreciado pela Câmara dentro de trinta dias contados de seu recebimento, podendo ser rejeitado pela maioria absoluta de seus membros, em votação aberta e normativa.\n§ 4º - Esgotado o prazo sem deliberação, será o veto incluído na Ordem do Dia da sessão imediata, sobrestada qualquer outra deliberação.\n§ 5º - Não mantido o veto, o texto é remetido ao Prefeito para promulgação.\n§ 6º - Omitindo-se o Prefeito em promulgar projeto de lei, na hipótese do parágrafo 5º, o mesmo é promulgado pelo Presidente da Câmara; não o fazendo este, cabe a seu substituto fazê-lo, obrigatoriamente.\n§ 6º - Omitindo-se o Prefeito, dentro de 48 hs. (quarenta e oito horas), em promulgar projeto de lei na hipótese do § 5º, o mesmo é promulgado pelo Presidente da Câmara, não fazendo este, em igual prazo, cabe ao seu substituto fazê-lo, obrigatoriamente.\n§ 7º - Negando a sanção durante o prazo de recesso da Câmara, o Prefeito publica as razões do veto no Diário Oficial.\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "## SEÇÃO VI\n## DO CONTROLE EXTERNO DOS ATOS DO EXECUTIVO\nArt. 44 - Sem prejuízo das atribuições deferidas à comissão permanente, a fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Município e das entidades da administração direta e indireta, quanto à legalidade, à legitimidade, à economicidade, à aplicação de subvenções e à renúncia de receitas é exercida pela Câmara mediante controle externo e pelo sistema de controle interno da cada Poder.\nArt. 44 - Sem prejuízo das atribuições deferidas à comissão permanente, a fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Município e das entidades da administração direta e indireta, quanto à legalidade, à transparência das contas públicas, à legitimidade, à economicidade, à aplicação de subvenções e à renúncia de receitas é exercida pela Câmara mediante controle externo e pelo sistema de controle interno de cada Poder.\nParágrafo Único - Presta contas qualquer pessoa física ou jurídica que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens, valores públicos ou pelos quais responda o Município, ou que, em seu nome, assuma obrigações de natureza pecuniária.\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45 - No exercício do controle externo, a Câmara Municipal é auxiliada pelo Tribunal de Contas do Estado.\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "Art. 46 - A comissão compete, diante de indício de despesas não autorizada, ainda que sob a forma de investimentos não programados ou de subsídios não aprovados, solicita à autoridade responsável que, no prazo de dez dias, preste o esclarecimento necessário.\n§ 1º - Não prestado o esclarecimento ao considerado insuficiente, a comissão solicita ao plenário pronunciamento conclusivo, no prazo de trinta dias.\n§ 2º - Entendendo o plenário irregular a despesa e julgando que o gasto pode causar dano irreparável ou grave lesão à economia pública, determina a sustação da execução do ato, submetendo sua decisão ao plenário, que, ratificando-a, declara a nulidade do ato e determina as medidas necessária à reparação do dano.\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "Art. 47 - As contas do Município, compreendendo as dos órgãos da administração direta e indireta, inclusive fundações, devem ser apresentadas até o dia trinta de março de cada ano à Câmara Municipal, ficando à disposição de qualquer contribuinte, para exame e impugnação, a partir do dia trinta e um de março, pelo prazo de sessenta dias, junto com as da Câmara Municipal. Findo esse prazo, as contas serão remetidas ao Tribunal de Contas do Estado para emitir parecer, inclusive pronunciando-se sobre eventuais impugnações oferecidas.\nArt. 47 - As contas prestadas pelo Município, compreendendo as do Poder Executivo, Legislativo, Autarquias e Fundações Públicas Municipais, devem ser apresentadas até o dia 30 (trinta) de abril de cada ano à Câmara Municipal, ficando à disposição de qualquer contribuinte, para exame e impugnação, a partir do primeiro dia útil subsequente, pelo prazo de 60 (sessenta) dias. Findo esse prazo, as contas serão remetidas ao Tribunal de Contas do Estado para emitir parecer, inclusive pronunciando-se sobre eventuais impugnações oferecidas.\nArt. 47 - As contas pública do Município, compreendendo as dos órgãos da administração direta, inclusive fundações, devem ser apresentadas até o dia 30 (trinta) de abril de cada ano à Câmara Municipal, ficando à disposição de qualquer contribuinte.\n§ 1º - As contas públicas do Município serão disponibilizadas de maneira permanente, atualizadas mensalmente, nos sítios oficiais na internet do Poder Legislativo e do Poder Executivo do Município, recomendando-se a criação de sítios específicos na internet para a publicação permanente das contas públicas, de forma clara e compreensível pelo cidadão.\n§ 2º - Somente pelo voto de dois terços dos membros da Câmara deixará de prevalecer o parecer do Tribunal de Contas.\n"
+      },
+      "art-0048": {
+       "label": "Art. 48",
+       "kind": "article",
+       "text": "Art. 48 - Os Poderes Legislativo e Executivo mantêm, de forma integrada, sistema de controle interno, com a finalidade de:\nI - avaliar o cumprimento das metas previstas no Plano Plurianual, a execução dos programas de Governo e dos orçamentos do Município;\nII - comprovar a legalidade e avaliar os resultados, quando à eficácia e à eficiência da gestão orçamentária, financeira e patrimonial, nos órgãos e nas entidades da administração municipal, bem como da aplicação de recurso público por entidade privada;\nIII - exercer o controle das operações de crédito, dos avais e das garantias, bem como dos direitos e haveres do Município;\nIV - apoiar o controle externo, no exercício de suas funções.\n§ 1º - Os responsáveis pelo controle interno, ao tomar conhecimento de qualquer irregularidade ou ilegalidade, dela darão conhecimento à comissão permanente de orçamento, sob pena de responsabilidade solidária.\n§ 2º - Qualquer cidadão, partido político, associação ou sindicato é parte legítima para denunciar irregularidade ou ilegalidade perante a comissão permanente da Câmara Municipal ou perante o Tribunal de Contas do Estado.\n"
+      },
+      "art-0049": {
+       "label": "Art. 49",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## DO PODER EXECUTIVO\n## SEÇÃO I\n## DO PREFEITO E DO VICE-PREFEITO\nArt. 49 - O Poder Executivo é exercido pelo Prefeito auxiliado pelos Secretários Municipais.\n"
+      },
+      "art-0050": {
+       "label": "Art. 50",
+       "kind": "article",
+       "text": "Art. 50 - O Vice-Prefeito substitui o Prefeito em seus impedimentos e ausências e sucede-o no caso de vaga.\n"
+      },
+      "art-0051": {
+       "label": "Art. 51",
+       "kind": "article",
+       "text": "Art. 51 - O Prefeito perde o Mandato:\nI - ausentando-se do Município por mais de trinta dias, sem licença da Câmara;\nII - condenado por sentença judicial, transitada em julgado, por crime de que decorra a perda de direitos políticos ou proibição do exercício de função pública.\nParágrafo Único - Em caso de impedimento do Prefeito ou do Vice-Prefeito, ou de vacância dos respectivos cargos, são, sucessivamente, chamados ao exercício da Chefia do Executivo Municipal o Presidente, o Vice-Presidente e o primeiro Secretário da Câmara Municipal.\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52 - Vagando os cargos de Prefeito e de Vice-Prefeito, faz-se eleição noventa dias depois de aberta a última vaga.\nParágrafo Único - Ocorrendo a vacância após cumprimento dois anos do mandato do Prefeito, a eleição para ambos os cargos é feita, trinta dias depois da última vaga, pela Câmara Municipal.\n"
+      },
+      "art-0053": {
+       "label": "Art. 53",
+       "kind": "article",
+       "text": "Art. 53 - A remuneração do Prefeito e do Vice-Prefeito é estabelecida pela Câmara, em cada legislatura, para a subsequente.\nArt. 53 - Os subsídios do Prefeito, Vice-Prefeito, Secretários Municipais e Procurador Geral do Município serão fixados em Lei Municipal, de iniciativa da Câmara Municipal, em parcela única, obedecendo o que determina os artigos 29, V; 37, XI e XV e artigo 39, § 4º da Constituição Federal, alterado pela Emenda nº 19/98.\nParágrafo Único - A verba de representação do Prefeito é fixada concomitantemente à remuneração e não pode exceder a dois terços desta.\n"
+      },
+      "art-0054": {
+       "label": "Art. 54",
+       "kind": "article",
+       "text": "Art. 54 - O Prefeito regularmente licenciado faz jus à remuneração, quando:\nI - impossibilitado por motivo de doença ou de licença à gestante, devidamente atestada por junta médica oficial;\nII - a serviço ou em missão de representação do Município.\n"
+      },
+      "art-0055": {
+       "label": "Art. 55",
+       "kind": "article",
+       "text": "## SEÇÃO II\n## DAS ATRIBUIÇÕES DO PREFEITO\nArt. 55 - Compete privativamente ao Prefeito:\nI - representar o Município em juízo e fora dele;\nII - nomear e exonerar Secretário Municipal, Diretor de autarquia e de departamento, além de titular de instituição de que participe o Município, na forma da lei;\nII - nomear e exonerar Secretário Municipal, Presidente de Instituição, Diretor de autarquia, de departamento e de fundação, além de titular de instituição de que participe o Município, na forma da Lei;\nIII - iniciar o processo legislativo na forma e nos casos previstos nesta Lei;\nIV - sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para a sua fiel execução;\nV - vetar projeto de lei, total ou parcialmente;\nVI - dispor sobre a organização e o funcionamento da administração municipal, na forma da Lei:\nVII - declarar a utilidade ou a necessidade pública, ou o interesse social de bens para fins de desapropriação ou de servidão administrativa;\nVIII - expedir atos próprios de sua atividade administrativa;\nIX - apresentar à Câmara Municipal, anualmente, por ocasião da abertura da sessão legislativa, mensagem e plano de Governo, expondo a situação do Município e solicitando as providências que julgar necessárias;\nX - contratar a prestação de serviço e de obra, observando o processo licitatório;\nXI - planejar e promover a execução de serviço público municipal;\nXII - prover os cargos públicos e expedir os demais atos referentes à situação funcional dos servidores;\nXIII - enviar ao Poder Legislativo o Plano Plurianual, o projeto de Lei de Diretrizes Orçamentárias e as propostas de orçamento previstas nesta Lei;\nXIV - prestar, anualmente, até o dia trinta de março, as contas relativas ao exercício anterior;\nXV - prestar à Câmara Municipal, dentro de quinze dias informação solicitada sobre fato relacionado com o Poder Executivo e sobre matéria legislativa em tramitação na Câmara, ou sujeita à fiscalização do Poder Legislativo;\nXVI - tomar a iniciativa de projeto de lei que crie cargo, função ou emprego público, aumente vencimentos e vantagens dos servidores da administração direta, autárquica ou fundacional;\nXVII - colocar à disposição da Câmara Municipal, dentro de quinze dias de sua requisição, as quantias que devam ser despendidas, de uma só vez, e, até o dia vinte de cada mês, a parcela correspondente ao duodécimo de sua dotação orçamentária;\nXVIII - resolver sobre requerimento, reclamação ou representação que lhe forem dirigidos em matéria da competência do Executivo Municipal;\nXIX - oficializar, obedecidas as normas urbanísticas aplicáveis, as vias e os logradouros públicos;\nXX - aprovar projeto de edificação e plano de loteamento, de arruamento e de zoneamento urbano ou para fins urbanos;\nXXI - solicitar o auxílio da polícia do Estado para a garantia do cumprimento de seus atos;\nXXII - revogar ato administrativo por motivo de interesse público e anulá-lo por vício de legalidade, observado o devido processo legal;\nXXIII - administrar os bens e as rendas municipais, promover o lançamento, a fiscalização e a arrecadação de tributos;\nXXIV - providenciar sobre o ensino público;\nXXV - propor ao Poder Legislativo o arrendamento, o aforamento ou a alteração de próprio municipal, bem como a aquisição de outros;\nXXVI - propor a divisão administrativa do Município, de acordo com a Lei:\nXXVII - conceder pensão especial, regulada por lei complementar, que estabeleça as condições de outorga pelo Executivo Municipal.\n§ 1º - Tratando-se de parentes do Chefe do Executivo até o 3º grau, para que ocorra efetivamente a nomeação, se faz necessário a ratificação do Poder Legislativo.\n§ 2º - A ratificação será feita mediante aprovação, pela maioria absoluta dos membros do Poder Legislativo Municipal, em votação secreta.\n§ 3º - Antes da votação do processo de nomeação, será o mesmo submetido a parecer exarado pela Comissão de Legislação e Justiça, deste Poder, que dará no prazo máximo de 5 (cinco) dias, significando a extrapolação deste prazo em concordância tácita.\n§ 4º - Durante o período de recesso, a Câmara terá de ser convocada extraordinariamente, sem remuneração dos seus integrantes, para apreciação da matéria que trata o \"caput\" deste artigo.\n§ 5º - Nenhum servidor poderá responder interinamente por qualquer dos cargos especificados no Inciso II, deste Artigo, por período superior a 30 (trinta) dias, não renovável.\n"
+      },
+      "art-0056": {
+       "label": "Art. 56",
+       "kind": "article",
+       "text": "Art. 56 - O Vice-Prefeito, além das atribuições que lhe são conferidas por lei complementar, auxilia o Prefeito e exerce função e missão que por ele lhe sejam cometidas, inclusive a responsabilidade por qualquer Secretaria ou empresa sob controle do Município.\n"
+      },
+      "art-0057": {
+       "label": "Art. 57",
+       "kind": "article",
+       "text": "## SEÇÃO III\n## DOS SECRETÁRIOS MUNICIPAIS\nArt. 57 - O Secretário Municipal, de livre nomeação e demissão pelo Prefeito, é escolhido dentre brasileiros, maiores de 18 anos, no gozo dos direitos políticos e está sujeito, desde a posse, às mesmas incompatibilidades e proibições estabelecidas para o Vereador, no que couber.\n"
+      },
+      "art-0058": {
+       "label": "Art. 58",
+       "kind": "article",
+       "text": "Art. 58 - Além das atribuições fixadas em lei ordinária, compete ao Secretário Municipal:\nI - orientar, coordenar e executar as atividades dos órgãos e das entidades da administração municipal, na área de sua competência;\nII - referendar os atos e os decretos do Prefeito e expedir instruções para a execução das leis, dos decretos e dos regulamentos relativos aos assuntos de sua secretaria;\nIII - apresentar ao Prefeito relatório anual dos serviços realizados por sua secretaria;\nIV - comparecer à Câmara Municipal nos casos previstos nesta Lei Orgânica;\nV - praticar os atos pertinentes às atribuições que lhes forem delegadas pelo Prefeito.\n"
+      },
+      "art-0059": {
+       "label": "Art. 59",
+       "kind": "article",
+       "text": "Art. 59 - Aplica-se ao titular de autarquia e de instituição, de que participe o Município, o disposto nesta seção, no que couber.\n"
+      },
+      "art-0060": {
+       "label": "Art. 60",
+       "kind": "article",
+       "text": "## SEÇÃO IV\n## DA PROCURADORIA GERAL DO MUNICÍPIO\nArt. 60 - A representação judicial e extrajudicial e a Consultoria Jurídica do Município são exercidas pela Procuradoria Geral do Município, instituição essencial à administração do Município, vinculada ao Prefeito e dotada de autonomia administrativa.\nArt. 60 - A representação judicial e extrajudicial e a consultoria jurídica do Município são exercidas pela Procuradoria Geral do Município, instituição essencial à administração do Município, vinculada ao Prefeito e dotada de autonomia administrativa.\nParágrafo Único - O disposto neste artigo não impede que o Prefeito constitua advogado, especialmente contratado, para representá-lo em feito judicial determinado, desde que a contratação se justifique em face de condições peculiares do caso e da especialização do profissional.\n"
+      },
+      "art-0061": {
+       "label": "Art. 61",
+       "kind": "article",
+       "text": "Art. 61 - A Procuradoria Geral do Município tem por chefe o Procurador Geral, de livre nomeação pelo Prefeito, dentre advogados de notável saber jurídico e reputação ilibada.\nParágrafo Único - O Procurador Geral do Município, nas suas ausências e impedimentos, é substituído por um dos chefes das Procuradorias Especializadas, por ele designado.\n"
+      },
+      "art-0062": {
+       "label": "Art. 62",
+       "kind": "article",
+       "text": "Art. 62 - O quadro de Procuradores do Município é organizado em carreiras, dependendo o ingresso de concurso público de prova e títulos, organizado pela Procuradoria Geral do Município, com participação da secção local da Ordem dos Advogados do Brasil.\n"
+      },
+      "art-0063": {
+       "label": "Art. 63",
+       "kind": "article",
+       "text": "Art. 63 - A Procuradoria Geral do Município:\nI - presta a qualquer pessoa do povo informação de que disponha, resguardado o sigilo necessário à ressalva do interesse público.\nII - tem seu pedido de informação a órgão da administração direta e indireta atendido em caráter prioritário;\nIII - requisita, fixando prazo, documento necessário à instrução de feito sob sua responsabilidade.\n"
+      },
+      "art-0064": {
+       "label": "Art. 64",
+       "kind": "article",
+       "text": "Art. 64 - Para assessoramento jurídico auxiliar a órgão da administração direta, indireta, fundacional ou autárquica e para a defensória pública, o Município organizará, nos termos da lei, em cargos de carreira, provida, na classe inicial, mediante concurso público de provas e títulos, a Assessoria Jurídica Municipal, vinculada à Procuradoria Geral do Município.\n"
+      },
+      "art-0065": {
+       "label": "Art. 65",
+       "kind": "article",
+       "text": "## SEÇÃO V\n## DA GUARDA MUNICIPAL\nArt. 65 - A Guarda Municipal destina-se à proteção dos bens, do patrimônio, de serviços e de instalações do Município e terá organização, funcionamento e comando na forma de lei complementar.\nParágrafo Único - O Comandante da Guarda Municipal será nomeado pelo Prefeito.\n"
+      },
+      "art-0066": {
+       "label": "Art. 66",
+       "kind": "article",
+       "text": "## TÍTULO III\n## DA RESPONSABILIDADE DO PREFEITO,\n## DO PRESIDENTE DA CÂMARA\n## E DOS VEREADORES\nArt. 66 - O Prefeito Municipal, o Presidente da Câmara e os Vereadores respondem por crimes comuns e de responsabilidade.\n§ 1º - O Tribunal de Justiça julga o Prefeito em crime comum e em crime de responsabilidade.\n§ 2º - A Câmara Municipal julga o Presidente e os Vereadores por crime contra o decoro parlamentar.\n"
+      },
+      "art-0067": {
+       "label": "Art. 67",
+       "kind": "article",
+       "text": "Art. 67 - A iniciativa da denúncia, em qualquer destes delitos, poderá ser:\nI - de um Vereador;\nII - de uma instituição;\nIII - de qualquer pessoa do povo.\n"
+      },
+      "art-0068": {
+       "label": "Art. 68",
+       "kind": "article",
+       "text": "## TÍTULO IV\n## DA ADMINISTRAÇÃO MUNICIPAL\n## CAPÍTULO I\n## DAS DISPOSIÇÕES GERAIS\nArt. 68 - O Município deve organizar a sua administração e planejar as suas atividades atendendo ao interesse local e aos princípios técnicos convenientes ao desenvolvimento integral da comunidade, mantendo atualizados os planos e os programas do governo local.\nArt. 68 - O Município deve organizar a sua administração e planejar as suas atividades obedecendo aos princípios de legalidade, impessoalidade, moralidade, publicidade, transparência das contas públicas, razoabilidade, motivação e interesse público, mantendo atualizados os planos e os programas do governo local.\n"
+      },
+      "art-0068-a": {
+       "label": "Art. 68-A",
+       "kind": "article",
+       "text": "Art. 68-A - É vedada a prática de nepotismo no âmbito dos Poderes Executivo e Legislativo no Município de Natal.\n§ 1º - Constituem práticas de nepotismo, dentre outras:\na) O exercício de cargo de provimento em comissão ou de função gratificada no âmbito da Administração Pública Direta, Indireta e Fundacional dos Poderes Legislativo e Executivo Municipal por cônjuge, companheiro, ou parente em linha reta, colateral ou por afinidade, nos termos definidos nos arts. 1591 e seguintes da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil) até o terceiro grau, de Agentes Públicos (Prefeito, Vice-Prefeito, Secretários Municipais e Vereadores) e de servidores investidos em cargos de direção, inclusive em circunstâncias que caracterizarem ajuste para burlar a regra deste artigo, mediante a reciprocidade nas nomeações e designações no âmbito de um mesmo Poder;\nb) A contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público no âmbito da Administração Pública Direta, Indireta e Fundacional dos Poderes Legislativo e Executivo Municipal, por cônjuge, companheiro, ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, de Agentes Públicos (Prefeito, Vice-Prefeito, Secretários Municipais e Vereadores) e de servidores investidos em cargos de direção;\nc) A contratação, em casos excepcionais de dispensa ou inexigibilidade de licitação, de Pessoas Jurídicas da qual seja sócio no âmbito da Administração Pública Direta, Indireta e Fundacional dos Poderes Legislativo e Executivo Municipal, por cônjuge, companheiro, ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, de Agentes Públicos (Prefeito, Vice-Prefeito, Secretários Municipais e Vereadores) e de servidores investidos em cargos de direção;\n§ 2º - Ficam excepcionadas, nas hipóteses do parágrafo anterior, as nomeações ou designações de servidores e empregados públicos ocupantes de cargo de provimento efetivo, admitidos por concurso público, vedada em qualquer caso e nomeação e ou designação para servir subordinado a Agentes Públicos ou Servidores determinantes da incompatibilidade.\n§ 3º - O nomeado ou designado, antes da posse, declarará por escrito não ter relação familiar ou de parentesco que importe prática vedada na forma deste artigo.\n§ 4º - O Prefeito Municipal e o Presidente da Câmara Municipal, dentro do prazo de noventa dias, contando da publicação desta emenda, promoverão a exoneração dos atuais ocupantes de cargos de provimento em comissão e de funções gratificadas, nas situações previstas neste artigo, e os atos de exoneração produzirão efeitos a contar de suas respectivas publicações.\n§ 5º - As vedações previstas neste artigo, não se aplicam, quando a designação ou a nomeação do servidor tido como parente para a ocupação de cargo comissionado ou de função gratificada foram anteriores ao ingresso do de Agentes Públicos (Prefeito, Vice-Prefeito, Secretários Municipais e Vereadores) e de servidores investidos em cargos de direção gerador da incompatibilidade, bem como quando o início da união estável ou o casamento forem posteriores ao tempo em que ambos os cônjuges ou companheiros já estavam no exercício das funções/cargos, em situação que não caracterize ajuste prévio para burlar a proibição geral de pratica de nepotismo.\n§ 6º - O vínculo de parentesco com de Agentes Públicos (Prefeito, Vice-Prefeito, Secretários Municipais e Vereadores) e de servidores investidos em cargos de direção já falecidos ou aposentados não é considerado situação geradora de incompatibilidade para efeito de aplicação deste artigo.\n§ 7º - Os antigos vínculos conjugais e de união estável com de Agentes Públicos (Prefeito, Vice-Prefeito, Secretários Municipais e Vereadores) e de servidores investidos em cargos de direção não são considerados hipóteses geradoras de incompatibilidade para efeito de aplicação deste artigo, desde que a dissolução da referida sociedade conjugal ou de fato não tenha sido levada a efeito em situação que caracterize ajuste para burlar a proibição geral de prática de nepotismo.\n"
+      },
+      "art-0069": {
+       "label": "Art. 69",
+       "kind": "article",
+       "text": "Art. 69 - A administração pública municipal, direta e indireta, autárquica ou funcional compreende o conjunto de órgãos e de entidades que se destinem a implementar as decisões do governo local, atendendo às peculiaridades da região e aos princípios técnicos adequados ao desenvolvimento integral da comunidade.\n"
+      },
+      "art-0070": {
+       "label": "Art. 70",
+       "kind": "article",
+       "text": "Art. 70 - As atividades da administração direta e indireta estão sujeitas ao controle interno e externo, nos termos da Constituição Federal.\n"
+      },
+      "art-0071": {
+       "label": "Art. 71",
+       "kind": "article",
+       "text": "Art. 71 - A publicação de lei, decreto e ato administrativo é feita em órgão da imprensa local, podendo, quando não se trate de ato normativo, ser feita por extrato, e, somente após a publicação, produzem efeito.\n"
+      },
+      "art-0072": {
+       "label": "Art. 72",
+       "kind": "article",
+       "text": "Art. 72 - É de quinze dias o prazo para o pronunciamento do Prefeito, do Presidente da Câmara e de outras autoridades municipais em processo de sua competência.\n"
+      },
+      "art-0073": {
+       "label": "Art. 73",
+       "kind": "article",
+       "text": "Art. 73 - Ao Prefeito e ao Presidente da Câmara cumpre providenciar a expedição de certidão que lhes for solicitada, no prazo máximo de quinze dias; no mesmo prazo, devem atender à requisição judicial, se outro não for fixado pelo juiz ou por lei.\n"
+      },
+      "art-0074": {
+       "label": "Art. 74",
+       "kind": "article",
+       "text": "Art. 74 - Os atos administrativos da competência do Prefeito são expedidos com obediência às seguintes normas:\nI - decreto, numerado em ordem cronológica, nos casos seguintes:\na) regulamentação de lei;\nb) instituição, modificação e extinção de atribuições não privativas de lei;\nc) abertura de crédito especial e suplementar, até o limite autorizado por lei, assim como de crédito extraordinário;\nd) declaração de utilidade ou de necessidade pública para efeito de desapropriação;\ne) aprovação de regulamento ou de regimento;\nf) permissão de uso dos bens materiais do Município;\ng) medida assecutória do Plano Diretor de Desenvolvimento Integrado do Município;\nh) criação, extinção, declaração ou modificação de direito dos administradores, não privativas de lei;\ni) normas de efeitos externos não privativas de lei;\nII - portaria, nos seguintes casos;\na) provimento e vacância de cargo público e demais atos de efeitos individuais;\nb) lotação e relotação nos quadros de pessoal;\nc) autorização de contrato e dispensa de servidor sob o regime da legislação trabalhista;\nd) abertura de sindicância e de processo administrativo, aplicação de penalidade e demais atos individuais de efeitos internos;\ne) outros casos determinados em lei.\nParágrafo Único - Os atos, objetos de portaria, podem ser delegados pelo Prefeito.\n"
+      },
+      "art-0075": {
+       "label": "Art. 75",
+       "kind": "article",
+       "text": "Art. 75 - A publicidade de ato, de programas, de obra, de serviço e de campanha de órgão público municipal, em qualquer instrumento de comunicação, somente poderá ter caráter informativo, educativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridade ou de servidor público.\n"
+      },
+      "art-0076": {
+       "label": "Art. 76",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DOS SERVIDORES MUNICIPAIS\nArt. 76 - O Município adota o regime estatutário para o servidor da administração direta e das autarquias, instituindo planos de carreira e salarial para o servidor da administração direta e indireta, assegurando-se a todo ele:\nArt. 76 - O Município adota o regime estatutário para o servidor da administração direta e das autarquias, instituindo planos de carreira e salarial para o servidor da Administração Direta e Indireta, assegurando-se a todo ele:\nArt. 76 - O Município institui planos de carreira e salarial para os servidores, assegurando a todos eles:\nI - isonomia de vencimento e salário para cargo ou emprego de atribuições idênticas ou assemelhadas do mesmo Poder e entre servidores do Legislativo e do Executivo, excluídas as vantagens de caráter individual e as relativas à natureza, ao local e às condições do trabalho;\nII - que somente com sua concordância ou por comprovada necessidade do serviço público, possa o servidor ser transferido do seu local de trabalho;\nIII - que integrem como vantagens individuais os vencimentos ou a remuneração dos servidores, aquelas percebidas, a qualquer título, a partir do sexto ano de sua percepção;\nIII - que integrem como vantagens individuais aos vencimentos ou a remuneração dos servidores municipais, aquelas percebidas em razão do exercício de cargo em comissão e na forma de gratificação de função, a partir do 6º (sexto) ano de sua percepção, à razão de 1/5 (um quinto) por ano, até o limite de 5/5 (cinco quintos).\na) a remuneração a ser incorporada é do cargo ou função a que seja atribuído maior nível de remuneração, desde que exercido por período de tempo não inferior a 12 (doze) meses, continuados;\nb) a incorporação será deferida nos mesmos termos em que o funcionário tenha percebido a remuneração do cargo em comissão ou função gratificada;\nc) nomeado para o cargo em comissão ou designado para exercer função gratificada ou equivalente, o funcionário não poderá acumular a vantagem incorporada com a remuneração decorrente da nova investidura, devendo optar por continuar percebendo a vantagem já incorporada ou a remuneração do novo cargo ou da nova função, na forma por que disponha o Estatuto dos Funcionários Públicos do Município;\nd) a remuneração concedida a título de produtividade, será incorporada proporcionalmente, desde que o servidor tenha mais de 05 (cinco) anos à data de sua vigência, a partir do 6º (sexto) ano, a razão de 20% (vinte por cento).\nIV - que a remuneração seja paga até o último dia útil de cada mês, com reajuste periódico e único para todos os cargos da administração direta e indireta, ficando garantida, no mínimo, a correção trimestral então vigente e a reposição dos salários com base nos indicadores oficiais que medem a inflação;\nV - salário mínimo fixado nacionalmente;\nVI - irredutibilidade da remuneração, salvo disposto em convocação ou em acordo coletivo;\nVII - décimo terceiro salário com base na remuneração integral ou no valor da aposentadoria, pago até o dia vinte de dezembro;\nVIII - remuneração do trabalho noturno superior à do diurno;\nIX - proteção do salário na forma desta Lei Orgânica e demais leis, constituindo crime sua retenção dolosa e implicando responsabilidade a demora culposa;\nX - salário-família para seus dependentes;\nXI - duração do trabalho normal não superior a oito horas diárias e quarenta e quatro semanais, facultada a compensação de horários e a redução da jornada, por lei, mediante acordo ou convenção coletiva;\nXII - repouso semanal remunerado, preferencialmente aos domingos;\nXIII - remuneração do serviço extraordinário, superior, no mínimo, em cinqüenta por cento à do normal;\nXIV - gozo de férias anuais renumeradas com um terço a mais do que o salário normal, no mínimo;\nXV - licença à gestante, sem prejuízo do emprego e do salário, com duração de cento e vinte dias, extensiva à servidora que tomar por adoção, na forma da lei, criança na faixa etária de zero a doze meses;\nXV - licença a gestante, sem prejuízo do emprego e do salário, com duração de cento e vinte dias, extensiva à servidora que tomar por adoção, na forma da lei, criança na faixa etária de zero a doze meses;\nXV - licença à gestantes sem prejuízo do cargo e da remuneração, com duração de cento e vinte (120) dias, extensivo à servidora que tomar por adoção, na forma da Lei, criança de até doze (12) meses, garantindo-se a prorrogação do benefício por sessenta dias à servidora pública que requeira este benefício até o final do primeiro mês após o parto;\nXVI - licença-paternidade, nos termos fixados em lei, extensiva a servidor que tomar por adoção criança na faixa etária de zero a doze meses;\nXVI - licença paternidade, por cinco (05) dias consecutivos, extensiva a servidor que tomar por adoção criança na faixa etária de zero (0) a doze (12) meses, garantindo-se a prorrogação do benefício por quinze (15) dias ao servidor público que requeira este benefício no prazo de dois (02) dias úteis após o nascimento ou a adoção;\nXVII - incentivos específicos, nos termos da lei, para proteção do mercado de trabalho da mulher;\nXVIII - redução dos ricos inerentes ao trabalho, por meio de normas de saúde, higiene e de segurança, de observância obrigatória sob pena de responsabilidade;\nXIX - adicional à remuneração para as atividades penosas, insalubres ou perigosas, na forma da lei;\nXX - assistência gratuita aos filhos e aos dependentes, desde o nascimento até os seis anos de idade em creches e em pré-escolas;\nXXI - proibição de diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo, de idade, de cor ou de estado civil;\nXXII - proibição de qualquer discriminação no tocante a salário e a critérios de admissão do trabalhador portador de deficiência;\nXXIII - que a aposentadoria do funcionário público municipal se dê nos termos previstos na Constituição Federal, sendo revistos seus valores, pelos mesmos índices e nas mesmas ocasiões em que sejam revistos os dos servidores em atividade, inclusive quando se tratar de reclassificação;\nXXIV - que seja garantida a contagem recíproca do tempo de serviço prestado em atividade pública ou privada, nos termos da lei e estabelecida a compensação entre os sistemas previdenciários;\nXXV - direito de greve, na forma da Lei;\nXXVI - ascensão funcional compatível com o grau de diplomação, após a conclusão do curso;\nXXVI - progressão funcional ou promoção;\nXXVII - aposentadoria com proventos correspondentes à remuneração do cargo de classe imediatamente superior ou, quando ocupante de cargo da última classe da respectiva carreira ou de cargo isolado, acrescido de vinte por cento;\nXXVII - aposentadoria com proventos calculados de acordo com a remuneração do cargo, devidamente atualizados, considerando sempre a classe do servidor quando em atividade;\nXXVIII - pensão para os dependentes correspondentes aos vencimentos e as vantagens integrais percebidos pelos servidores da ativa, assim como a totalidade de proventos, quando de seu falecimento:\n§ 1º - As entidades de classe, representadas por federações ou sindicatos, terão direito à dispensa do trabalho de representantes, sem prejuízo dos vencimentos e das vantagens, enquanto perdurar os seus mandatos, no âmbito do Município do Natal.\n§ 2º - A administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e de jurisdição, precedência sobre os demais setores administrativos, na forma da lei.\n§ 3º - O servidor municipal que adotar criança de zero a doze meses de idade tem todos os benefícios concedidos pela legislação em vigor.\n§ 4º - Todos os servidores municipais da administração direta e indireta serão promovidos automaticamente, ao concluírem o segundo e terceiro graus, para o quadro especial em função e em salário correspondentes aos novos encargos, regidos pelo Estatuto do Servidor Público Municipal, na forma da lei.\n§ 5º - Fica ampliado por mais 60 (sessenta) dias o direito estabelecido no inciso XV deste artigo, para as servidoras públicas municipais, desde que comprovada a permanência da criança nesse período de prorrogação, na companhia da mãe, não podendo a mesma ser mantida ou freqüentar creche ou organização similar, sob pena da perda ao direito de prorrogação da licença.\n"
+      },
+      "art-0076-a": {
+       "label": "Art. 76-A",
+       "kind": "article",
+       "text": "Art. 76-A - O Município institui, no âmbito do Sistema Único de Saúde, os cargos de Agente Comunitário de Saúde e Agente de Combate às Endemias.\n§ 1º - Os Agentes Comunitários de Saúde e os Agentes de Combate às Endemias são regidos por regime jurídico especial, na forma da Lei;\n§ 2º - O Gestor do Sistema Único de Saúde do Município pode admitir Agentes Comunitários de Saúde e Agentes de Combate às Endemias, mediante prévio processo seletivo público, na forma da Lei.\n"
+      },
+      "art-0077": {
+       "label": "Art. 77",
+       "kind": "article",
+       "text": "Art. 77 - O servidor público, eleito Vereador, deve optar entre a remuneração do respectivo cargo e a da vereança, se não houver compatibilidade de horários.\nParágrafo Único - Havendo compatibilidade de horários, perceberá a remuneração do cargo e a inerente ao mandato.\nParágrafo Único - Havendo compatibilidade de horários, perceberá a remuneração do cargo e a inerente ao mandato, obedecidas as normas estabelecidas pelo inciso XI, do artigo 37 da Constituição Federal, alterado pela Emenda nº 19/98.\n"
+      },
+      "art-0078": {
+       "label": "Art. 78",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## DOS SERVIÇOS PÚBLICOS\nArt. 78 - A prestação de serviço público é feita diretamente ou por delegação, seja por concessão, seja por permissão, ou seja por autorização a título precário.\nParágrafo Único - A delegação obedece ao que dispõe a lei, observadas as seguintes regras:\nI - dependerá sempre de prévia licitação e, quando exigido nesta Lei Orgânica ou em lei especial, de autorização ou aprovação da Câmara;\nII - os contratos ou os instrumentos de outorga estabelecem condições que permitam a regulamentação e controle sobre a prestação dos serviços, especialmente:\na) o livre acesso dos funcionários investidos da atribuição de fiscalização a todas as instalações e serviços da empresa ou da pessoa física a quem delegado o serviço;\nb) previsão de penas pecuniárias, intervenção por prazo certo, cassação em caso de contumácia no descumprimento das condições estabelecidas ou das normas protetoras da saúde pública, dos empregados e do meio ambiente;\nIII - no estabelecimento de tarifas, serão considerados o poder aquisitivo dos usuários, a remuneração do capital investido, e o melhoramento e a expansão dos serviços;\nIV - em relação ao serviço de transporte coletivo, deve o regulamento e o instrumento de delegação estabelecer:\na) proibição do monopólio do serviço, que não pode ser explorado por menos de duas empresas;\nb) valor da tarifa e forma de sua aferição;\nc) freqüência da circulação;\nd) itinerário a ser percorrido;\ne) tipos de veículos;\nf) padrões de segurança e de manutenção;\ng) normas de proteção ambiental;\nh) reformas relativas ao conforto e à saúde dos usuários e dos operadores do sistema;\ni) integração do sistema municipal como um todo, e como o sistema federal e estadual;\nV - o pagamento de obra, de serviço e de material pelo Município faz-se respeitando o respectivo contrato, na forma e no limite da lei:\nVI - a criação de cemitério particular será objeto de prévia autorização da Câmara.\n"
+      },
+      "art-0079": {
+       "label": "Art. 79",
+       "kind": "article",
+       "text": "Art. 79 - Compete ao órgão incumbido da fiscalização e do gerenciamento do sistema de transporte coletivo e de táxi a fixação de tarifas, que é feita à vista de planilha de custos, atualizada em períodos certos e determinados, periodicamente divulgada, inclusive em sua metodologia.\n"
+      },
+      "art-0080": {
+       "label": "Art. 80",
+       "kind": "article",
+       "text": "## CAPÍTULO IV\n## DA DEFESA CIVIL, DOS CONSELHOS\n## E COMISSÕES MUNICIPAIS\nArt. 80 - O Município, criará, por lei, a Comissão Municipal de Defesa Civil, com a finalidade de coordenar as medidas permanentes preventivas de defesa, de socorro, de assistência e de recuperação, decorrentes dos eventos desastrosos, previsíveis ou não, de forma a preservar ou a restabelecer o bem-estar da comunidade.\n§ 1º - A Comissão Municipal de Defesa Civil será subordinada ao Prefeito e articulada com a Coordenação Estadual de Defesa Civil do Estado do Rio Grande do Norte.\n§ 2º - A Comissão de Defesa Civil será constituída por até nove membros, sob a presidência do Prefeito, dela participando representantes de segmentos representativos da sociedade local, na forma da lei.\n"
+      },
+      "art-0081": {
+       "label": "Art. 81",
+       "kind": "article",
+       "text": "Art. 81 - Os Conselhos e as Comissões Municipais são órgãos governamentais, que têm por finalidade auxiliar a administração na orientação, no planejamento, na interpretação e no julgamento de matéria de sua competência.\n"
+      },
+      "art-0082": {
+       "label": "Art. 82",
+       "kind": "article",
+       "text": "Art. 82 - A lei especificará as atribuições de cada Conselho ou Comissão, a organização, a composição, o funcionamento, a forma de nomeação de titular e de suplente e o prazo de duração do mandato.\n"
+      },
+      "art-0083": {
+       "label": "Art. 83",
+       "kind": "article",
+       "text": "Art. 83 - Os Conselhos Municipais serão compostos por um número ímpar de membros, observando-se a representatividade da administração, das entidades públicas, das classistas e da sociedade civil organizada, excetuados os casos de órgãos internos da administração, que se comporão, exclusivamente, de servidores.\nArt. 83 - Os Conselhos Municipais serão composto por um número paritário de membros, observando-se a representatividade da administração, das entidades públicas, das classistas e da sociedade civil organizada, excetuados os casos de órgãos internos da administração, que se comporão, exclusivamente, de servidores.\n"
+      },
+      "art-0084": {
+       "label": "Art. 84",
+       "kind": "article",
+       "text": "## TÍTULO V\n## DA TRIBUTAÇÃO E ORÇAMENTO\n## CAPÍTULO I\n## DAS DISPOSIÇÕES GERAIS\nArt. 84 - Constituem recursos financeiros do Município:\nI - a receita tributária própria;\nII - a receita tributária repartida da União e do Estado;\nIII - as multas arrecadadas pelo exercício do Poder de polícia;\nIV - as rendas provenientes de comissões, de cessões ou de permissões instituídas sobre seus bens;\nV - o produto da alienação de bens dominicais na forma desta Lei Orgânica;\nVI - as doações e os legados, com ou sem encargo, desde que aceitos pelo Prefeito;\nVII - outros ingressos de definição legal e eventuais.\n"
+      },
+      "art-0085": {
+       "label": "Art. 85",
+       "kind": "article",
+       "text": "Art. 85 - O exercício financeiro abrange as operações relativas às despesas e receitas autorizadas por lei, dentro do respectivo ano financeiro, bem como todas as variações verificadas no patrimônio municipal, decorrentes da execução do orçamento.\n"
+      },
+      "art-0086": {
+       "label": "Art. 86",
+       "kind": "article",
+       "text": "Art. 86 - A concessão de qualquer vantagem ou de aumento de remuneração, a criação de cargos ou a alteração da estrutura de carreira, bem como a admissão de pessoal, a qualquer título, pelos órgãos e entidades da administração direta ou indireta, inclusive fundações instituídas e mantidas pelo Poder Público, só podem ser feitas, se houver prévia dotação orçamentária, suficiente para atender às projeções de despesas de pessoal e aos acréscimos decorrentes.\n"
+      },
+      "art-0087": {
+       "label": "Art. 87",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DOS TRIBUTOS MUNICIPAIS E PARTICIPAÇÕES TRIBUTÁRIAS\nArt. 87 - São tributos da competência municipal:\nI - Imposto sobre:\na) propriedade predial e territorial urbano (IPTU);\nb) transmissão \"inter vivos\", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos à sua aquisição (ITIV);\nc) venda a varejo de combustíveis líquidos e gasosos, exceto óleo diesel (IVVC);\nd) serviços de qualquer natureza, exceto os de competência estadual definidos em lei complementar federal (ISS);\nII - Taxas, em razão do exercício regular do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos à sua disposição;\nIII - Contribuições de melhoria, decorrentes de obras públicas.\n§ 1º - Compete-lhe, ainda, instituir contribuição cobrada de seus servidores para o custeio, em benefício destes, de Sistema de Previdência e Assistência Social.\n§ 2º - O imposto previsto no inciso I, \"a\", pode ser progressivo, nos termos da lei municipal, de forma a assegurar o cumprimento da função social da propriedade.\n§ 3º - O Município não pode instituir impostos sobre:\nI - patrimônio, renda ou serviço das entidades da União, Estados e Municípios;\nII - templos de qualquer culto;\nIII - patrimônio, renda ou serviços dos partidos políticos, inclusive de suas fundações, das entidades sindicais dos trabalhadores e das instituições de educação, de cultura, e das esportivas amadoras e de assistência social sem fins lucrativos, atendidos os requisitos estabelecidos em lei;\nIV - livros, jornais, periódicos e o papel destinado a sua impressão.\n§ 4º - O imposto previsto no inciso I, \"b\", não incide sobre a transmissão de bens ou de direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transição de bens ou de direitos decorrentes de fusão, de incorporação, de cisão ou de extinção de pessoa jurídica, salvo se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou de direitos, locação de imóveis ou arrendamento mercantil.\n§ 5º - O imposto previsto no inciso I, \"c\", não exclui a incidência do imposto estadual sobre operações relativas à circulação de mercadorias e sobre a prestação de serviços de transporte interestadual ou intermunicipal e de comunicação.\n§ 6º - A fixação das alíquotas máximas dos impostos previstos no inciso I, \"c\", e \"d\", depende de lei complementar federal que pode, ainda, excluir da incidência do imposto previsto na alínea \"d\" do inciso I, exportações de serviços para o exterior.\n§ 7º - A competência tributária do Município é exercida com a observância dos princípios gerais relativos ao sistema tributário municipal.\n"
+      },
+      "art-0088": {
+       "label": "Art. 88",
+       "kind": "article",
+       "text": "Art. 88 - Pertencem ao Município:\nI - o produto da arrecadação do imposto da União sobre renda e sobre proventos de qualquer natureza incidente, na fonte, sobre rendimentos pagos, a qualquer título, por eles, por suas autarquias e pelas fundações que instituírem e mantiverem;\nII - cinquenta por cento do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis neles situados;\nIII - cinquenta por cento do produto da arrecadação do imposto do Estado sobre a propriedade de veículos automotores licenciados em seus territórios.\nIV - a parcela que lhe cabe dos vinte e cinco por cento do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação;\nV - vinte e cinco por cento do que couber ao Estado no produto da arrecadação do imposto sobre produtos industrializados, que lhe seja destinado pela União;\nVI - setenta por cento para o Município, sede da extração mineral, da arrecadação do imposto federal sobre operações de crédito, de câmbio e de seguro, ou relativas a títulos ou valores mobiliários, incidente sobre o ouro, quando definido em lei como ativo financeiro ou instrumento cambial, e devido na operação de origem;\nVII - a quota que lhe couber no Fundo de Participação dos Municípios.\n§ 1º - As parcelas de receitas pertencentes aos Municípios mencionadas no inciso IV:\nI - três quartos, no mínimo, na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços realizados em seu território;\nII - até um quarto, de acordo com o que dispuser a lei estadual.\n§ 2º - É facultado ao Município, na forma de lei complementar federal, acompanhar o cálculo das quotas e da liberação das participações previstas neste artigo.\n"
+      },
+      "art-0089": {
+       "label": "Art. 89",
+       "kind": "article",
+       "text": "Art. 89 - A vedação de retenção ou qualquer restrição à entrega e ao emprego dos recursos atribuídos ao Município, na repartição das receitas tributárias, neles compreendidos adicionais e acréscimos relativos a impostos, não impede à União, para esse efeito, o pagamento prévio de seus créditos.\n"
+      },
+      "art-0090": {
+       "label": "Art. 90",
+       "kind": "article",
+       "text": "Art. 90 - É obrigatória a divulgação, pelo Município, até o último dia do mês subsequente, dos montantes de cada um dos tributos arrecadados e dos recursos recebidos.\n"
+      },
+      "art-0091": {
+       "label": "Art. 91",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## DAS NORMAS FINANCEIRAS E ORÇAMENTÁRIAS\nArt. 91 - A atividade financeira do Município subordina-se às normas gerais estabelecidas em lei complementar da União e à legislação suplementar do Estado.\n"
+      },
+      "art-0092": {
+       "label": "Art. 92",
+       "kind": "article",
+       "text": "Art. 92 - As disponibilidades de caixa do Município, de suas autarquias, das fundações e das empresas sujeitas ao seu controle são depositadas em instituições financeiras oficiais, ressalvados os casos previstos em lei.\n"
+      },
+      "art-0093": {
+       "label": "Art. 93",
+       "kind": "article",
+       "text": "Art. 93 - Leis de iniciativa do Poder Executivo Municipal estabelecerão:\nI - o Plano Plurianual;\nII - as Diretrizes Orçamentárias;\nIII - os Orçamentos Anuais.\n§ 1º - A lei que instituir o Plano Plurianual estabelecerá as diretrizes, objetivos e metas da administração pública municipal para as despesas de capital, outras delas decorrentes e para as relativas aos programas de duração continuada.\n§ 2º - A Lei de Diretrizes Orçamentárias compreenderá as metas e prioridades da administração pública municipal, incluindo as despesas de capital para o exercício financeiro subseqüente, orientará a elaboração da lei orçamentária anual e disporá sobre as alterações na legislação tributária.\n§ 3º - O Poder Executivo deve publicar, até trinta dias após o encerramento de cada bimestre, relatório da execução orçamentária.\n§ 4º - Os planos e programas serão elaborados em consonância com o Plano Plurianual e apreciados pelo Poder Legislativo Municipal.\n§ 5º - A Lei Orçamentária Anual compreenderá:\nI - o orçamento fiscal referente aos poderes do Município, a órgãos e a entidades da Administração Direta e Indireta, inclusive fundações instituídas e mantidas pelo Poder Público Municipal;\nII - o orçamento de investimento das empresas em que o Município, direta ou indiretamente, detenha a maioria do capital social com direito a voto;\nIII - o orçamento da seguridade social.\n§ 6º - O projeto de lei orçamentária será acompanhado de demonstrativo do efeito sobre as receitas e as despesas, decorrente de isenções, de anistias, de remissões, de subsídios e de benefícios de natureza financeira ou tributária.\n§ 7º - A lei orçamentária anual não contém dispositivo estranho à previsão da receita e à fixação da despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e contratação de operações de crédito, inclusive por antecipação de receita, nos termos da lei.\n"
+      },
+      "art-0094": {
+       "label": "Art. 94",
+       "kind": "article",
+       "text": "Art. 94 - Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas decorrentes, podem ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com prévia e específica autorização legislativa.\n"
+      },
+      "art-0094-a": {
+       "label": "Art. 94-A",
+       "kind": "article",
+       "text": "Art. 94-A - As Emendas Parlamentares ao Projeto de Lei Orçamentária Anual, aprovadas pela Câmara Municipal, serão no limite global de 02% (dois por cento) da receita corrente líquida prevista no projeto.\nArt. 94-A - As Emendas Parlamentares ao Projeto de Lei Orçamentária Anual, aprovadas pela Câmara Municipal, serão de 02% (dois por cento) da receita tributária prevista no projeto.\n§ 1º - É obrigatória a execução orçamentária e financeira, de forma isonômica e impositiva, da programação incluída em Lei Orçamentária por Emendas Parlamentas, em montante correspondente a 02% (dois por cento) da receita corrente líquida realizada no exercício anterior.\n§ 1º - É obrigatória a execução orçamentária e financeira, de forma isonômica e impositiva, da programação incluída em Lei Orçamentária por Emendas Parlamentas, em montante correspondente a 02% (dois por cento) da receita tributária realizada no exercício anterior.\n§ 2º - As Emendas Parlamentares serão divulgadas em audiências públicas.\n§ 3º - Se for verificado que a reestimativa da receita e da despesa poderá resultar no não cumprimento da meta de resultado fiscal estabelecida na Lei de Diretrizes Orçamentárias, o montante previsto no § 1º deste artigo, poderá ser reduzido em até a mesma proporção da limitação incidente sobre o conjunto das despesas discricionárias.\n§ 4º - Para fins do disposto no § 1º deste artigo, a execução da programação será :\nI - demonstradas no relatório de que trata o art. 93, § 3º;\nII - objeto de manifestação específica no parecer previsto no art. 47; e\nIII - fiscalizada e avaliada quanto aos resultados obtidos.\n§ 5º - Considera-se obrigatória, nos termos da Lei de Diretrizes Orçamentárias, as transferências constitucionais para execução de programação prevista no § 1º deste artigo.\n"
+      },
+      "art-0095": {
+       "label": "Art. 95",
+       "kind": "article",
+       "text": "Art. 95 - São vedados:\nI - o início de programas ou de projetos não incluídos na lei orçamentária anual;\nII - a realização de despesas ou assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais;\nIII - a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo poder Legislativo por maioria absoluta;\nIV - a vinculação de receita de impostos a órgão, a fundo ou a despesa, ressalvadas a destinação de recursos para a manutenção e o desenvolvimento do ensino e a prestação de garantias às operações de crédito por antecipação de receita;\nV - a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes;\nVI - a transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra, ou de um órgão para outro sem prévia autorização legislativa;\nVII - a concessão ou utilização de créditos ilimitados;\nVIII - a utilização, sem autorização legislativa específica, de recursos do Município para suprir necessidade ou cobrir déficit de empresa ou de qualquer entidade de que o Município participe;\nIX - a instituição de fundos de qualquer natureza, sem prévia autorização legislativa.\n§ 1º - Nenhum investimento cuja execução ultrapasse um exercício financeiro pode ser iniciado sem prévia inclusão no Plano Plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.\n§ 2º - Os créditos especiais e extraordinários têm vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subsequente.\n§ 3º - A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes, como as decorrentes de guerra, de comoção interna ou de calamidade pública, por medida provisória.\n§ 4º - As despesas com pessoal ativo e inativo do Município do Natal, das entidades da Administração Direta e Indireta, inclusive fundações instituídas e mantidas pelo Poder Público, não poderão ser parceladas nem preteridas por outras despesas, excetuadas as aplicações e repasses constitucionais obrigatórios.\n§ 5º - A regra de não parcelamento prevista no parágrafo anterior não se aplica ao 13º (décimo terceiro) salário dos servidores públicos do Município, que poderá ser parcelado em duas vezes, dentro do exercício em que seja devido.\n"
+      },
+      "art-0096": {
+       "label": "Art. 96",
+       "kind": "article",
+       "text": "Art. 96 - As quantias que devem ser dispendidas de uma só vez à Câmara Municipal são entregues no prazo de quinze dias de sua requisição e, até o dia vinte de cada mês, a parcela correspondente ao duodécimo de suas dotações orçamentárias, inclusive créditos especiais e suplementares.\n"
+      },
+      "art-0097": {
+       "label": "Art. 97",
+       "kind": "article",
+       "text": "Art. 97 - As despesas com pessoal ativo e inativo não podem exceder os limites estabelecidos em lei.\nParágrafo Único - A concessão de qualquer vantagem ou de aumento de remuneração, a criação de cargos ou a alteração de estrutura de carreira, bem como a admissão de pessoal, a qualquer título, pelos órgãos ou pelas entidades da Administração Direta ou Indireta, inclusive fundações instituídas e mantidas pelo poder público, só podem ser feitas:\nI - Se houver prévia dotação orçamentária suficiente para atender às projeções de despesa de pessoal e aos acréscimos dela decorrentes;\nII - se houver autorização específica na Lei de Diretrizes Orçamentárias, ressalvadas as empresas públicas e as sociedades de economia mista.\n"
+      },
+      "art-0098": {
+       "label": "Art. 98",
+       "kind": "article",
+       "text": "Art. 98 - As despesas com publicidade dos Poderes do Município devem ser objeto de dotação orçamentária específica.\n"
+      },
+      "art-0099": {
+       "label": "Art. 99",
+       "kind": "article",
+       "text": "Art. 99 - O projeto de lei do Plano Plurianual, e das Diretrizes Orçamentárias e dos Orçamentos Anuais são enviados pelo Prefeito ao Poder Legislativo nos seguintes prazos:\nI - o projeto de lei do Plano Plurianual, até 31 de maio do primeiro ano do mandato do Prefeito;\nII - o projeto da Lei de Diretrizes Orçamentárias até o dia dois de maio de cada ano;\nIII - os projetos de lei dos Orçamentos Anuais, até o dia 30 de setembro de cada ano.\n"
+      },
+      "art-0100": {
+       "label": "Art. 100",
+       "kind": "article",
+       "text": "Art. 100 - Caso o Prefeito não envie o projeto do Orçamento Anual no prazo legal, o Poder Legislativo adota como projeto de lei orçamentária a lei de orçamento em vigor, com a correção das respectivas rubricas pelos índices oficiais da inflação verificada nos doze meses imediatamente anteriores a 30 de setembro.\n"
+      },
+      "art-0101": {
+       "label": "Art. 101",
+       "kind": "article",
+       "text": "## TÍTULO VI\n## DA ORDEM ECONÔMICA SOCIAL\n## CAPÍTULO I\n## DAS DISPOSIÇÕES GERAIS DA ATIVIDADE\n## ECONÔMICA E SOCIAL\nArt. 101 - A ordem econômica e social tem como base o primado do trabalho nos deveres de cada um para com os concidadãos e a comunidade, e como objetivo, o bem-estar, a justiça social, a igualdade perante a lei e o gozo das liberdades democráticas.\n"
+      },
+      "art-0102": {
+       "label": "Art. 102",
+       "kind": "article",
+       "text": "Art. 102 - Na organização de sua economia, em cumprimento do que estabelecem a Constituição Federal e a Constituição Estadual, o Município zela pelos seguintes princípios:\nI - promoção do bem-estar do homem com o fim essencial da produção e do desenvolvimento econômico;\nII - valorização econômica e social do trabalho e do trabalhador, associada a uma política de expansão das oportunidades de emprego e de humanização do processo social de produção, com a defesa dos interesses do povo;\nIII - democratização do acesso à propriedade dos meios de produção;\nIV - planificação do desenvolvimento, determinante para o setor público e indicativo para o setor privado;\nV- integração e descentralização das ações públicas;\nVI - proteção da natureza e ordenação territorial;\nVII - proteção dos direitos dos usuários dos serviços públicos e dos consumidores;\nVIII - condenação dos atos de exploração do homem pelo homem e de exploração predatória da natureza, considerando-se juridicamente ilícito e moralmente indefensável qualquer ganho individual ou social auferido com base em tais atos;\nIX - integração das ações do Município com as da União e do Estado, no sentido de garantir a segurança social, destinadas a tornar efetivos os direitos ao trabalho, à educação, à cultura, ao desporto, ao lazer, à saúde, à habitação e à assistência social;\nX - estímulo à participação da comunidade através de organizações representativas;\nXI - preferência aos projetos de caráter comunitário nos financiamentos públicos e incentivos fiscais;\nXII - garantia da semana inglesa, na forma da lei.\n"
+      },
+      "art-0103": {
+       "label": "Art. 103",
+       "kind": "article",
+       "text": "Art. 103 - A intervenção do Município no domínio econômico dá-se por meios previstos em lei, para orientar e estimular a produção, corrigir distorções da atividade econômica e prevenir abusos do poder econômico.\nParágrafo Único - No caso de ameaça ou efetiva paralização de serviço ou de atividade essencial, por decisão patronal, pode o Município intervir, tendo em vista o direito da população ao serviço ou à atividade, respeitada a legislação federal e estadual e os direitos dos trabalhadores.\n"
+      },
+      "art-0104": {
+       "label": "Art. 104",
+       "kind": "article",
+       "text": "Art. 104 - Na condução de sua política econômica e social, o Município combate a miséria, o analfabetismo, o desemprego, a propriedade improdutiva, a marginalização do indivíduo, o êxodo rural, a economia predatória e todas as formas de degradação da condição humana.\n"
+      },
+      "art-0105": {
+       "label": "Art. 105",
+       "kind": "article",
+       "text": "Art. 105 - Lei municipal definirá normas de incentivo às formas associativas e cooperativas, às pequenas e microunidades econômicas e às empresas que estabelecerem participação dos trabalhadores nos lucros e na sua gestão.\n"
+      },
+      "art-0106": {
+       "label": "Art. 106",
+       "kind": "article",
+       "text": "Art. 106 - Os planos de desenvolvimento econômico do Município têm o objetivo de promover a melhoria da qualidade de vida da população, a distribuição equitativa da riqueza produzida, o estímulo à permanência do homem no campo e o desenvolvimento social e econômico sustentável.\n"
+      },
+      "art-0107": {
+       "label": "Art. 107",
+       "kind": "article",
+       "text": "Art. 107 - Os investimentos do Município atendem, em caráter prioritário, às necessidades básicas da população, e devem estar compatibilizados com os planos de desenvolvimento econômico.\n"
+      },
+      "art-0108": {
+       "label": "Art. 108",
+       "kind": "article",
+       "text": "Art. 108 - O Plano Plurianual do Município e seu Orçamento Anual contemplarão, dentre outros, recursos destinados ao desenvolvimento de uma política habitacional de interesse social, compatível com as suas necessidades em consonância com os programas estaduais dessa área.\n"
+      },
+      "art-0109": {
+       "label": "Art. 109",
+       "kind": "article",
+       "text": "Art. 109 - O Município elabora o seu Plano Diretor considerando em conjunto os aspectos físicos, econômicos, sociais e administrativos, nos seguintes termos:\nI - físico-territorial - com disposição sobre o sistema viário urbano e rural, o zoneamento urbano, ou o loteamento urbano ou para fins urbanos, a edificação e os serviços públicos locais;\nII - econômico - com disposições sobre o desenvolvimento, enfatizando a assistência aos setores econômicos do Município;\nIII - social - com normas destinadas à promoção social da comunidade local e ao bem-estar da população;\nIV - administrativo - com normas de organização institucional que possibilitem permanentemente planejamento das atividades municipais e sua integralização nos planos estadual e nacional.\n"
+      },
+      "art-0110": {
+       "label": "Art. 110",
+       "kind": "article",
+       "text": "Art. 110 - O Município elabora as normas de edificação, de zoneamento urbano ou para fins urbanos, atendidas as peculiaridades locais e a legislação federal e estadual pertinentes.\n"
+      },
+      "art-0111": {
+       "label": "Art. 111",
+       "kind": "article",
+       "text": "Art. 111 - O Município promove programas de interesse social destinados a facilitar o acesso da população à habitação, dando prioridade:\nI - à regularização fundiária;\nII - à dotação de infra-estrutura básica e de equipamentos sociais;\nIII - à implantação de empreendimentos habitacionais.\nParágrafo Único - O Município apóia a construção de moradias populares realizadas pelos próprios interessados, por regime de mutirão, por cooperativas habitacionais, por consórcios habitacionais e por outras formas alternativas.\n"
+      },
+      "art-0112": {
+       "label": "Art. 112",
+       "kind": "article",
+       "text": "Art. 112 - Na elaboração do planejamento e na ordenação de usos, de atividades e de funções de interesse social, o Município visa a:\nI - melhorar a qualidade de vida da população;\nII - promover a definição e a realização da função social e da propriedade urbana;\nIII - promover o ordenamento territorial, integrando as diversas atividades e funções urbanas;\nIV - prevenir e corrigir as distorções do crescimento urbano;\nV - distribuir os benefícios e encargos do processo de desenvolvimento do Município, inibindo a especulação imobiliária, os vazios urbanos e a excessiva concentração urbana;\nVI - promover a integração, racionalização e otimização da infra-estrutura urbana básica, priorizando os aglomerados de maior densidade populacional e as populações de menor renda;\nVII - impedir as agressões ao meio ambiente, estimulando ações preventivas e corretivas, principalmente, na preservação da flora e da fauna;\nVIII - preservar os sítios, as dunas, os manguezais, os arrecifes, as edificações e os monumentos de valor histórico, artístico e cultural;\nIX- promover o desenvolvimento econômico local;\nX - preservar as zonas de proteção de aeródromos.\n"
+      },
+      "art-0113": {
+       "label": "Art. 113",
+       "kind": "article",
+       "text": "Art. 113 - O Município, no desempenho de sua organização econômica, planeja e executa políticas voltadas para a agricultura e para o abastecimento, especialmente quanto:\nI - ao desenvolvimento da propriedade em todas as suas potencialidades, a partir da vocação e da capacidade de uso do solo, levada em conta a proteção ao meio ambiente;\nII - ao fomento à produção agropecuária e à de alimentos de consumo interno;\nIII - ao incentivo à agroindústria;\nIV - à implantação de cinturões verdes;\nV - ao incentivo ao cooperativismo, ao sindicalismo e ao associativismo;\nVI - ao estímulo à criação de centrais de compras para abastecimento de microempresas, de microprodutores rurais e de empresas de pequeno porte, com vistas à diminuição do preço final das mercadorias e produtos na venda ao consumidor;\nVII - ao incentivo à ampliação e à conservação da rede de estradas vicinais e da rede de eletrificação rural.\nArt. - 114 - Lei municipal estabelecerá uma política de turismo para o Município, definindo diretrizes a observar nas ações públicas e privadas, como forma de promover o desenvolvimento social e econômico.\nParágrafo Único - O Poder Executivo elaborará inventário e regulamentação do uso, ocupação e fruição dos bens naturais e culturais de interesse turístico, observadas as competências da União e do Estado.\n"
+      },
+      "art-0115": {
+       "label": "Art. 115",
+       "kind": "article",
+       "text": "Art. 115 - O Município, através de lei, compatibilizará suas ações em defesa do meio ambiente com as do Estado.\n"
+      },
+      "art-0116": {
+       "label": "Art. 116",
+       "kind": "article",
+       "text": "Art. 116 - No que couber ao Poder Municipal, todo empenho será conferido de forma a coibir qualquer espécie de violência e a resguardar a segurança do indivíduo e das famílias.\n"
+      },
+      "art-0117": {
+       "label": "Art. 117",
+       "kind": "article",
+       "text": "Art. 117 - Fica a Prefeitura Municipal do Natal autorizada a conceder carta de aforamento coletivo aos posseiros dos bairros desta capital.\n§ 1º - Para usufruir desse benefício o posseiro deverá dirigir requerimento ao órgão competente do Município.\n§ 2º - O Município estimulará a implantação do usucapião urbano, previsto pelo artigo 183 da Constituição Federal.\n"
+      },
+      "art-0118": {
+       "label": "Art. 118",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DA POLÍTICA URBANA\nArt. 118 - Respeitado o que determina a Constituição Federão, a política urbana a ser formulada no âmbito do processo de planejamento municipal tem por objetivo o pleno desenvolvimento das funções sociais da cidade, o bem-estar e a segurança dos seus habitantes, em consonância com as políticas sociais e econômicas do Município.\n§ 1º - As funções sociais da cidade dependem do acesso de todos os cidadãos aos bens e aos serviços urbanos, assegurando-lhes condições de vida e de moradia compatíveis com o estágio de desenvolvimento do Município.\n§ 2º - Para assegurar as funções sociais da cidade, o Poder Executivo deve utilizar os instrumentos jurídicos, tributários, financeiros e de controle urbanístico existentes à disposição do Município.\n"
+      },
+      "art-0118-a": {
+       "label": "Art. 118-A",
+       "kind": "article",
+       "text": "Art. 118-A - O Município adotará providências para promover a Regularização Fundiária, atendendo aos seguintes objetivos:\nI - Garantia do direito a cidade sustentável, entendido como o direito à terra urbana, à moradia, ao saneamento ambiental, à infra-estrutura urbana, ao transporte e aos serviços públicos, ao trabalho e ao lazer, para as presentes e futuras gerações;\nII - Gestão democrática por meio da participação da população e de associações representativas dos vários segmentos da comunidade na formulação, execução e acompanhamento de planos, programas e projetos de desenvolvimento urbano;\nIII - Planejamento do desenvolvimento da cidade, da distribuição espacial da população e das atividades econômicas do Município e do território sob sua área de influência, de modo a evitar e corrigir as distorções do crescimento urbano e seus efeitos negativos sobre o meio ambiente;\nIV - Oferta de equipamentos urbanos e comunitários, transporte e serviços públicos adequados aos interesses e necessidades da população e às características locais;\nV - ordenação e controle do uso do solo, de forma a evitar:\na) a utilização inadequada dos imóveis urbanos;\nb) a proximidade de usos incompatíveis ou inconvenientes;\nc) o parcelamento do solo, a edificação ou o uso excessivos ou inadequados em relação à infraestrutura urbana;\nd) a instalação de empreendimentos ou atividades que possam funcionar como pólos geradores de tráfego, sem a previsão da infra-estrutura correspondente;\ne) a retenção especulativa de imóvel urbano, que resulte na sua subutilização ou não utilização;\nf) a deterioração das áreas urbanizadas;\ng) a poluição e a degradação ambiental.\nParágrafo Único - A definição dos limites das áreas de intervenção para fins de Regularização Fundiária será estabelecida em Lei Complementar, que desde sua proposição contará com planta de localização da respectiva área, a caracterização e diagnóstico da área, bem como a definição dos índices urbanísticos a serem observados.\n"
+      },
+      "art-0119": {
+       "label": "Art. 119",
+       "kind": "article",
+       "text": "Art. 119 - O Plano Diretor, aprovado pela Câmara Municipal, é o instrumento básico da política urbana a ser executada pelo Município, visando a reduzir as desigualdades de acesso aos equipamentos e aos serviços públicos, observando os princípios desta lei.\n§ 1º - O Plano Diretor fixa critérios que asseguram a função social da propriedade, cujo uso e ocupação devem respeitar a legislação urbanísticas, a proteção do patrimônio ambiental natural e construído, e o interesse da coletividade, observando:\nI - a participação das entidades representativas da comunidade no processo de elaboração, de alteração e de execução do Plano Diretor;\nII - a definição de áreas especiais de interesse social, urbanístico e ambiental, para as quais será exigido aproveitamento adequado;\nIII - a definição de diretrizes adequadas para o uso e para ocupação do solo urbano.\n§ 2º - Importa em crime de responsabilidade administrativa a concessão de licença de parcelamento, de loteamento e de localização, expedidas em desacordo com o Plano Diretor.\n"
+      },
+      "art-0119-a": {
+       "label": "Art. 119-A",
+       "kind": "article",
+       "text": "Art. 119-A - Para ações de Regularização Fundiária utilizar-se-ão os seguintes instrumentos:\nI - Concessão de Uso Especial para fins de Moradia;\nII - Usucapião Especial de Imóvel Urbano;\nIII - Desapropriação;\nIV - Direito de preempção;\nV - Transferência de direito de construir;\nVI - Assistência Técnica e Jurídica gratuita para as comunidades e grupos sociais menos favorecidos;\nVII - Compensação Tributária.\n§ 1º - A concessão especial para fins de moradia será concedida através de Lei, que definirá a área concedida e as obrigações e limitações do direito de uso aos beneficiários;\n§ 2º - A desapropriação por necessidade pública é condicionada a existência de dotação orçamentária para este fim.\n§ 3º - A compensação tributária destinar-se-á a instrumentalizar as indenizações aos proprietários de imóveis urbanos, podendo ser utilizado o crédito tributário existente contra o proprietário ou crédito existente contra terceiro, mediante termo em que este assuma a obrigação do Município, com a necessária anuência do proprietário do imóvel objeto de Desapropriação.\n§ 4º - A compensação tributária poderá ser feita com créditos tributários dos exercícios vencidos há mais de três (03) anos, desde que não comprometa as metas fiscais do exercício em que for procedida, nem dos dois (02) exercícios seguintes, através de termo celebrado entre o sujeito passivo da relação tributária e o Município.\n"
+      },
+      "art-0120": {
+       "label": "Art. 120",
+       "kind": "article",
+       "text": "Art. 120 - Na promoção do desenvolvimento urbano, cabe ao Município do Natal:\nI - exercer competência em comum acordo com a União e com o Estado para:\na) proteger o meio ambiente e combater a degradação ambiental em qualquer das suas formas;\nb) promover programas de construção de moradias e a melhoria das condições habitacionais e de saneamento básico;\nc) implantar o sistema de planejamento municipal;\nII - suplementar a legislação federal e a estadual, no que couber, aos interesses do Município;\nIII - organizar e prestar, diretamente ou sobe regime de permissão ou de concessão, os serviços públicos de interesse municipal, especialmente os de transporte coletivo e de limpeza urbana;\nIV - garantir o adequado ordenamento territorial, mediante planejamento e controle da ocupação do espaço municipal, atendo-se aos princípios fundamentais desta lei;\nV - promover a proteção do patrimônio histórico-cultural do Município, observadas a legislação e a ação fiscalizadora federal e estadual;\nVI - regularizar os limites de bairros e de logradouros e manter um sistema de toponímia de fácil acesso à população.\n"
+      },
+      "art-0121": {
+       "label": "Art. 121",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## DA HABITAÇÃO, DO TRANSPORTE E SERVIÇOS PÚBLICOS\nArt. 121 - A política habitacional, a de transporte e a de serviços públicos constituem parte integrante da política urbana.\n"
+      },
+      "art-0122": {
+       "label": "Art. 122",
+       "kind": "article",
+       "text": "Art. 122 - As políticas e os projetos habitacionais são implementados pelo Município de forma descentralizada, cabendo o controle direto da aplicação dos recursos à população, através de suas entidades representativas.\n"
+      },
+      "art-0123": {
+       "label": "Art. 123",
+       "kind": "article",
+       "text": "Art. 123 - O Município define as competências das agências sociais de habitação, saneamento, transporte e meio ambiente para implementar as respectivas políticas setoriais com as atribuições específicas de:\nI - definir prioridade de alocação de recursos e gerir sua aplicação em programas municipais de construção de moradia, equipamentos e de serviços urbanos;\nII - realizar estudos e oferecer suporte técnico aos programas de habitação, de saneamento e de transporte quanto a materiais, a tecnologia e a outros insumos necessários para tornar mais acessíveis os bens urbanos;\nIII - gerenciar os programas municipais de habitação popular e de saneamento básico.\n"
+      },
+      "art-0124": {
+       "label": "Art. 124",
+       "kind": "article",
+       "text": "Art. 124 - Na organização e exploração dos serviços de transportes urbanos e de limpeza urbana, deve o Município:\nI - instituir e manter estrutura específica no âmbito da administração municipal, para a execução do planejamento, para gerência e para operação dos sistemas de transporte urbano e de limpeza urbana;\nII - assegurar a gestão democrática dos sistemas garantindo a participação da sociedade organizada no planejamento e no controle;\nIII - delegar, se conveniente, a exploração de serviço de transporte e de limpeza urbana a empresa operadora, através de concessão, de permissão de uso ou de outros mecanismos, dependendo de cada situação, nos termos da lei.\n"
+      },
+      "art-0125": {
+       "label": "Art. 125",
+       "kind": "article",
+       "text": "Art. 125 - O Município, na prestação de serviço de transporte público coletivo, fará obedecer aos seguintes princípios básicos:\nI - segurança, tratamento digno e conforto aos passageiros, garantindo, em especial, acesso às pessoas portadoras de deficiência física;\nII - garantia de gratuidade aos maiores de sessenta e cinco anos;\nIII - no reajuste de tarifas, a ampla divulgação dos elementos inerentes ao cálculo tarifário;\nIV - integração entre sistemas e meios de transporte e racionalização de itinerários;\nV - as vias servidas por transportes coletivos têm prioridade para pavimentação e manutenção, em benefício dos veículos e usuários;\nVI - proteção ambiental contra a poluição atmosféricas e sonora;\nVII - garantia da participação da comunidade, através de suas entidades representativas, na fiscalização dos serviços.\nParágrafo Único - A comercialização de passagens, compreendidos o vale transporte e a passagem com abatimento, será feita pelas próprias empresas permissionárias ou pelo órgão representativo do setor, sendo os custos do serviço e da confecção assumidos pelas permissionárias, vedado o repasse às tarifas.\nParágrafo Único - A comercialização de passagens, a \"inteira\", \"vale transporte\", a \"com abatimento\" será operada pelo Poder Executivo Municipal, podendo esta atividade ser delegada às entidades representativas das categorias do setor de transporte coletivo de passageiros por ônibus e do transporte de passageiros opcional de Natal, assegurando-se a unificação do uso das referidas passagens junto ao sistema automatizado de bilhetagem eletrônica de Natal. .\n"
+      },
+      "art-0126": {
+       "label": "Art. 126",
+       "kind": "article",
+       "text": "Art. 126 - A concessão ou a permissão de exploração de serviço de táxi são conferidas, exclusivamente, a motorista profissional.\n"
+      },
+      "art-0127": {
+       "label": "Art. 127",
+       "kind": "article",
+       "text": "Art. 127 - Fica vedada a exploração de ponto de táxi no Município do Natal ao veículo licenciado para idêntico serviço em outros Municípios.\n"
+      },
+      "art-0128": {
+       "label": "Art. 128",
+       "kind": "article",
+       "text": "Art. 128 - A lei dispõe sobre a isenção do pagamento de tarifas no sistema de transporte coletivo, assegurada a gratuidade para o deficiente físico, portador de doença crônica que exija tratamento continuado e seu respectivo acompanhante, comprovada a carência de recursos financeiros.\n"
+      },
+      "art-0129": {
+       "label": "Art. 129",
+       "kind": "article",
+       "text": "Art. 129 - Os imóveis públicos, condomínios e conjuntos residenciais, construídos em Natal, devem obrigatoriamente contar com espaços físicos adequados para a prática do esporte, do lazer e da cultura.\n"
+      },
+      "art-0130": {
+       "label": "Art. 130",
+       "kind": "article",
+       "text": "Art. 130 - A concessão de qualquer gratuidade ou de benefício na utilização dos serviços de transporte coletivo depende de lei, na qual seja indicada a fonte de custeio e a forma de pagamento, excetuando-se as já existentes até a data de publicação desta Lei e as nela constantes.\n"
+      },
+      "art-0131": {
+       "label": "Art. 131",
+       "kind": "article",
+       "text": "## CAPÍTULO IV\n## DO SISTEMA DE PLANEJAMENTO URBANO\n## E DA GESTÃO DEMOCRÁTICA DA CIDADE\nArt. 131 - O Sistema de Planejamento Municipal deve ser administrado pela Prefeitura, por intermédio de órgão próprio.\n§ 1º - O Executivo Municipal institui uma estrutura administrativa para o planejamento urbano, com nível hierárquico capaz de garantir a execução do Plano Diretor e a institucionalização do planejamento urbano como processo permanente.\n§ 2º - Cabe ao sistema de planejamento urbano do Município elaborar, implementar, fiscalizar, avaliar e realimentar o Plano Diretor, bem como apresentar ao poder decisório as propostas anuais de orçamento para as ações de desenvolvimento urbano.\n"
+      },
+      "art-0132": {
+       "label": "Art. 132",
+       "kind": "article",
+       "text": "Art. 132 - Na implantação do sistema de planejamento urbano de Natal é assegurada a participação da sociedade organizada nas diversas formas do exercício da cidadania, garantindo, assim, a gestão democrática da cidade.\n§ 1º - O exercício da cidadania dá-se através da participação do Legislativo e das entidades representativas da sociedade.\n§ 2º - Lei ordinária tratará da constituição do Conselho Municipal de Planejamento Urbano e Meio Ambiente, sendo assegurada a representatividade dos diversos segmentos que compõem a sociedade, com igual direito de participação e de voto.\n"
+      },
+      "art-0133": {
+       "label": "Art. 133",
+       "kind": "article",
+       "text": "## SEÇÃO I\n## DO PLANO DIRETOR\nArt. 133 - O Plano Diretor e os planos municipais de desenvolvimento urbano são elaborados pelo poder executivo do Município, e, ouvido o Conselho Municipal de Planejamento Urbano e Maio Ambiente, submetidos à apreciação da Câmara de Vereadores, que os aprovará pelo voto de dois terços de seus membros, só podendo modificá-los com o mesmo quorum.\n"
+      },
+      "art-0134": {
+       "label": "Art. 134",
+       "kind": "article",
+       "text": "Art. 134 - Como elemento principal do processo de planejamento urbano, o Plano Diretor deve gerar os componentes que apóiem seu caráter processual, na forma de:\nI - banco de dados e sistema de informações com a respectiva base cartográfica;\nII - órgão técnico permanente;\nIII - sistema formal de integração com as organizações da sociedade civil;\nIV - Conselho Municipal de Planejamento Urbano e Meio Ambiente representativo da comunidade local.\n"
+      },
+      "art-0135": {
+       "label": "Art. 135",
+       "kind": "article",
+       "text": "## SEÇÃO II\n## DO MEIO AMBIENTE\nArt. 135 - A política do meio ambiente, no Município do Natal, orienta-se pelos dispositivos constitucionais, federais e estaduais e demais leis pertinentes.\nParágrafo Único - Para assegurar-lhe a efetividade política, incumbe ao Poder Público:\nI - preservar e restaurar os processos ecológicos essenciais e prover o manejo ecológico das espécies e ecossistemas;\nII - preservar a diversidade e a integridade do patrimônio genético do Município e fiscalizar, nos limites de sua competência, as entidades dedicadas à pesquisa e à manipulação de material genético;\nIII - colaborar com a União e com o Estado na definição de espaços territoriais e de seus componentes especialmente protegidos, na forma do artigo 225, § 1º, III, da Constituição Federal;\nIV - promover a educação ambiental e a conscientização pública para a preservação do meio ambiente;\nV - definir o uso e a ocupação do solo, do subsolo e da água, através de planejamento que englobe diagnóstico, análise técnica e definição de diretrizes de gestão dos espaços, com a participação de entidades representativas das comunidades afetadas;\nVI - informar, sistemática e amplamente, a população sobre os níveis de poluição, sobre a qualidade do meio ambiente, sobre as situações danosas à saúde na água potável, nos alimentos, nas águas fluviais e na orla marítima do Município;\nVII - controlar, através de normas disciplinadoras, a exploração dos mananciais subterrâneos;\nVIII - executar plano de saneamento básico, de forma a atender às necessidades de toda a população;\nIX - controlar e fiscalizar a emissão de gases dos veículos automotores, nos limites previstos por lei;\nX - controlar e fiscalizar a emissão de ruídos e sons acima dos limites estabelecidos em lei;\nXI - incluir, nos projetos rodoviários, o plantio de essências florestais, preferentemente nativas, à margem das estradas, obrigando-se ao mesmo procedimento naquelas já existentes;\nXII - delimitar as áreas, itinerários e horários para o trânsito de veículos de carga, transportadores de substâncias prejudiciais à saúde;\nXIII - elaborar o Código do Meio Ambiente, que define a política de preservação e adequação ecológica do Município.\n"
+      },
+      "art-0136": {
+       "label": "Art. 136",
+       "kind": "article",
+       "text": "Art. 136 - O Código de Meio Ambiente estabelecerá severas penas contra os que abaterem árvores públicas e privadas, sem a devida licença.\n"
+      },
+      "art-0137": {
+       "label": "Art. 137",
+       "kind": "article",
+       "text": "Art. 137 - Não será permitida a urbanização que impeça o livre acesso público às praias e ao mar.\n"
+      },
+      "art-0138": {
+       "label": "Art. 138",
+       "kind": "article",
+       "text": "Art. 138 - A indústria poluidora ou potencialmente poluidora, situada na área urbana, que não disponha de sistema de tratamento será punida na forma prevista no Código do Meio Ambiente.\n"
+      },
+      "art-0139": {
+       "label": "Art. 139",
+       "kind": "article",
+       "text": "Art. 139 - As bacias de acumulação das águas pluviais devem ter controle sanitário sistemático e efetivo.\n"
+      },
+      "art-0140": {
+       "label": "Art. 140",
+       "kind": "article",
+       "text": "## CAPÍTULO V\n## DA SAÚDE\nArt. 140 - A saúde é direito de todos os munícipes e dever do Poder Público, assegurada mediante políticas sociais e econômicas que visem à eliminação do risco de doenças e ao acesso universal e igualitário às ações e aos serviços, para a promoção, proteção e recuperação.\n"
+      },
+      "art-0141": {
+       "label": "Art. 141",
+       "kind": "article",
+       "text": "Art. 141 - As ações e serviços de saúde do Município são gerenciados por serviços próprios, criados por lei, com os recursos repassados da União, do Estado, do Orçamento próprio ou de terceiros, em serviço unificado de saúde, que constituem o Fundo Municipal de Saúde.\n§ 1º - Visando à satisfação do direito à saúde, garantido na Constituição Federal, o Município, no âmbito de sua competência, assegura:\nI - acesso da população a todas as informações de interesse para a saúde;\nII - participação de entidades especializadas na elaboração de políticas, na definição de estratégias de implementação e no controle de atividades de impacto, referentes à saúde da população;\nIII - dignidade e qualidade de atendimento.\n§ 2º - As ações e serviços de saúde integram uma rede regionalizada e hierarquizada e constituem o nível municipal do Sistema Único de Saúde, organizado de acordo com as seguintes diretrizes:\nI - distritalização dos recursos, das técnicas e das práticas;\nII - integralidade na proteção das ações de saúde adequadas às realidades epidemiológicas;\nIII - participação, em nível de decisão de entidades representativas dos usuários e de profissionais de saúde, na formulação, na gestão e no controle da política municipal e das ações de saúde, acatando as diretrizes emanadas da Conferência Municipal de Saúde.\n"
+      },
+      "art-0142": {
+       "label": "Art. 142",
+       "kind": "article",
+       "text": "Art. 142 - As instituições privadas podem participar do Sistema Municipal de Saúde, mediante contrato de Direito Público ou mediante convênio, dando-se prioridade às entidades filantrópicas sem fins lucrativos e aos sindicatos.\nParágrafo Único - É vedada a destinação de recursos públicos para auxílios ou para subvenções às instituições privadas com fins lucrativos.\n"
+      },
+      "art-0143": {
+       "label": "Art. 143",
+       "kind": "article",
+       "text": "Art. 143 - É dever do Município, dentro de sua integração no sistema unificado de saúde, promover:\nI - atividades de implementação de medidas de proteção à saúde da população da população, mediante o controle de doenças infecto-contagiosas e nutricionais;\nII - atividades de fiscalização e de controle das condições sanitárias, de higiene, de saneamento, de qualidade de alimentos e de medicamentos, e da destinação adequada de resíduos e de dejetos;\nIII - atividades de estudo, de pesquisa e de avaliação da demanda do atendimento médico;\nIV - campanhas educacionais e informativas, visando a preservação e à melhoria da saúde da população;\nV - prestação de assistência à saúde de forma integral e permanente à população, especialmente aos portadores de deficiências, com garantia de opções alternativas de terapia, desde que reconhecidas pela Associação Médica Brasileira;\nVI - fiscalização de departamentos médicos de órgãos e de empresas;\nVII - formulação e implementação da política de recursos humanos na esfera municipal, de acordo com as políticas nacional e estadual de desenvolvimento de recursos humanos para a saúde, de modo a garantir aos profissionais da área planos de carreira, isonomia salarial, admissão através de concurso público, incentivo à dedicação exclusiva e tempo integral, capacitação e reciclagem permanentes, além de condições de trabalho para a execução de suas atividades, em todos os níveis;\nVIII - coordenar a política municipal de medicamentos, de equipamentos imunobiológicos, de hemoderivados e de outros insumos de interesse para a saúde, bem como o controle da doação de órgãos;\nIX - organizar e coordenar as atividades relacionadas à saúde do trabalhador no âmbito do Município;\nX - planejar e executar as ações de vigilância sanitária, nutricional e epidemiológica no âmbito do Município em articulação com o nível estadual do Sistema Único de Saúde;\nXI - controle de medicamentos, como bem social, garantindo e assegurando sua dimensão técnico-científica e social quando do acesso à população, quer na rede pública, quer na rede privada, quer na rede beneficente ou em qualquer outro tipo de serviço.\n"
+      },
+      "art-0144": {
+       "label": "Art. 144",
+       "kind": "article",
+       "text": "Art. 144 - O Município define formas de participação na política de combate ao uso de entorpecentes, objetivando a educação preventiva, a assistência e a recuperação dos dependentes dessas substâncias entorpecentes ou de outros que determinem dependência física ou psíquica.\n"
+      },
+      "art-0145": {
+       "label": "Art. 145",
+       "kind": "article",
+       "text": "Art. 145 - Cabe ao Município a definição de uma política de saúde e de saneamento básico, interligada com os programas da União e do Estado, com objeto de preservar a saúde individual e coletiva.\nParágrafo Único - Os recursos repassados ao Município, destinados à saúde não poderão ser utilizados em outras áreas.\n"
+      },
+      "art-0146": {
+       "label": "Art. 146",
+       "kind": "article",
+       "text": "Art. 146 - Ao Conselho Municipal da Saúde, constituído na forma da lei, competirá formular e avaliar a política de saúde do Município e convocar a Conferência Municipal de Saúde a cada dois anos.\nParágrafo Único - A Câmara Municipal substitui o Conselho Municipal de Saúde na obrigação da convocação da Conferência Municipal de Saúde.\n"
+      },
+      "art-0147": {
+       "label": "Art. 147",
+       "kind": "article",
+       "text": "Art. 147 - Cabe ao Município, nos termos da lei, dispor sobre a regulamentação, a fiscalização e o controle de ações e de serviços públicos de saúde.\nParágrafo Único - É vedado cobrar do usuário pela prestação das ações e dos serviços de saúde.\n"
+      },
+      "art-0148": {
+       "label": "Art. 148",
+       "kind": "article",
+       "text": "## CAPÍTULO VI\n## DA ASSISTÊNCIA E DA AÇÃO COMUNITÁRIA\n## SEÇÃO I\n## DA ASSISTÊNCIA SOCIAL\nArt. 148 - A assistência social é prestada pelo Município a quem dela necessitar, mediante articulação com os serviços federais e estaduais congêneres, tendo por objetivo:\nI - a proteção à maternidade, à infância, à adolescência e à velhice;\nII - a ajuda aos desamparados e às famílias numerosas desprovidas de recursos;\nIII - a proteção e encaminhamento de menores abandonados para as organizações públicas e privadas que cuidem do problema;\nIV - a habilitação e a reabilitação das pessoas portadoras de deficiências e a promoção de sua integração na vida comunitária;\nV - a ajuda específica em decorrência de calamidade pública.\nParágrafo Único - É facultado ao Município, no estrito interesse público:\nI - conceder subvenções a entidades assistenciais privadas, declaradas de utilidade pública por lei municipal;\nII - firmar convênio com entidades públicas ou privadas, para prestação de serviços de assistências social;\nIII - estabelecer consórcios com outros Municípios, visando ao desenvolvimento de serviços comuns de assistência social.\n"
+      },
+      "art-0148-a": {
+       "label": "Art. 148-A",
+       "kind": "article",
+       "text": "Art. 148-A - O Município estabelecerá ações de inclusão digital voltado para o fortalecimento da participação popular aos meios modernos de comunicação.\n§ 1º - As ações de inclusão digital poderão ser formalizadas através de parcerias com a iniciativa privada.\n§ 2º - Os parceiros das ações de inclusão digital receberão Certificado emitido pelo Poder Legislativo, onde constará o valor da participação da empresa que poderá ser utilizado junto ao Executivo para pagamento de tributos municipais.\n§ 3º - O Certificado de que trata o inciso anterior poderá ser considerado para pagamento dos tributos vencidos há mais de 03 (três) anos e que não afetem as metas fiscais para o exercício corrente.\n§ 4º - O Poder Legislativo poderá implantar projeto de inclusão digital através de Resolução, voltando sua atuação para formação da cidadania.\n"
+      },
+      "art-0149": {
+       "label": "Art. 149",
+       "kind": "article",
+       "text": "Art. 149 - A ação comunitária tem por objetivo estimular a participação das populações ou das organizações da sociedade civil no planejamento e na fiscalização dos serviços e das atividades do Executivo:\nI - garantindo, junto às comissões permanentes e temporárias da Câmara Municipal, a indicação das prioridades locais relativas aos serviços, às obras e às atividades a serem realizados nos diversos bairros, que serão contemplados pelo Plano Diretor e pelos Planos Plurianuais;\nII - fiscalizando e acompanhado as ações setoriais da Prefeitura, no que tange a:\na) saneamento, assistência médica e educação;\nb) obra pública de infra-estrutura de pequeno porte;\nc) serviço de iluminação, de limpeza pública e de coleta de lixo;\nd) manutenção de equipamentos urbanos;\ne) utilização de áreas livres para esportes e para lazer;\nf) defesa do consumidor;\ng) preservação do meio ambiente e do patrimônio histórico e cultural da cidade.\n"
+      },
+      "art-0150": {
+       "label": "Art. 150",
+       "kind": "article",
+       "text": "Art. 150 - A ação comunitária deve ser estimulada pelo Município, visando, exclusivamente, à formação de lideranças locais efetivas e independentes.\n"
+      },
+      "art-0151": {
+       "label": "Art. 151",
+       "kind": "article",
+       "text": "Art. 151 - As ações municipais na área da assistência social e da ação comunitária são realizadas com recursos do orçamento da Seguridade Social, nos termos do artigo 195 da Constituição Federal, além de outras fontes.\n"
+      },
+      "art-0152": {
+       "label": "Art. 152",
+       "kind": "article",
+       "text": "## SEÇÃO II\n## DA ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE\nArt. 152 - Fica criado o Conselho Municipal de Promoção dos Direitos e da Defesa da Criança e do Adolescente.\n§ 1º - O Conselho responderá pela implantação de prioridade absoluta aos direitos da Criança e do Adolescente, nos termos do artigo 227 da Constituição Federal.\n§ 2º - Para o cumprimento efetivo e pleno de sua missão institucional, o Conselho deverá ser:\nI - deliberativo;\nII - paritário, composto de representantes das políticas públicas e das entidades representativas da população;\nIII - formulador das políticas, através de cooperação no planejamento municipal;\nIV - controlador das ações em todos os níveis;\nV - definidor do emprego dos recursos do Fundo Municipal da Criança e do Adolescente.\n§ 3º - O Fundo Municipal da Criança e do Adolescente mobilizará recursos do orçamento municipal, das transferências estaduais e federais e de outras fontes.\n"
+      },
+      "art-0153": {
+       "label": "Art. 153",
+       "kind": "article",
+       "text": "## CAPÍTULO VII\n## DA EDUCAÇÃO\nArt. 153 - A educação, direito de todos e dever do Poder Público e da sociedade, será promovida e incentivada com base nos princípios da democracia, da liberdade de expressão, da solidariedade e do respeito aos direitos humanos, visando a constituir-se em instrumento do desenvolvimento da capacidade de elaboração e de reflexão crítica da realidade e do pleno exercício da cidadania.\n"
+      },
+      "art-0154": {
+       "label": "Art. 154",
+       "kind": "article",
+       "text": "Art. 154 - O sistema de ensino do Município, observadas as diretrizes e bases da educação nacional e as disposições suplementares da legislação estadual, compreende, em caráter de obrigatoriedade e de gratuidade:\nI - ensino fundamental, inclusive para os que a ele não tiverem acesso em idade própria;\nII - atendimento, em creche e em pré-escola, às crianças de zero a seis anos de idade;\nIII - atendimento educacional especializado aos portadores de deficiência física, mental ou sensorial, através da rede regular de ensino municipal;\nIV - oferta de ensino noturno regular, adequado às condições de vida dos educandos;\nV - programas de erradicação do analfabetismo.\nParágrafo Único - O não oferecimento das atividades educacionais ou sua oferta irregular importarão em responsabilidade da autoridade competente.\n"
+      },
+      "art-0155": {
+       "label": "Art. 155",
+       "kind": "article",
+       "text": "Art. 155 - O Município, em articulação com a União e o Estado, incentiva as iniciativas visando ao atendimento educacional dos superdotados.\n"
+      },
+      "art-0156": {
+       "label": "Art. 156",
+       "kind": "article",
+       "text": "Art. 156 - O Município assegura os meios necessários para o funcionamento do seu sistema de ensino em condições físicas, materiais, financeiras e pedagógicas adequadas.\n§ 1º - O espaço físico das unidades escolares deve seguir um processo de padronização, a ser efetuado por meio de projeto básico, escolhido por concurso aberto aos profissionais habilitados, tendo em vista adequar a escola às condições climáticas e culturais locais.\n§ 2º - Programas suplementares de alimentação e de assistência à saúde constituem-se em componente obrigatório do atendimento ao educando.\n"
+      },
+      "art-0157": {
+       "label": "Art. 157",
+       "kind": "article",
+       "text": "Art. 157 - Ao pessoal do magistério é garantido, na forma da lei, plano de carreira, com piso salarial profissional e com ingresso exclusivamente por concurso público de provas ou de provas e títulos, assegurado o regime jurídico único para todas as instituições mantidas pelo Município.\nParágrafo Único - O aperfeiçoamento e a atualização profissional são considerados experiências inerentes à carreira do magistério, sendo-lhes favorecidas as condições para tanto.\n"
+      },
+      "art-0158": {
+       "label": "Art. 158",
+       "kind": "article",
+       "text": "Art. 158 - O Município aplica anualmente nunca menos do que vinte e cinco por cento da receita resultante de impostos, compreendida, inclusive, a proveniente de transferências, na manutenção e no desenvolvimento do ensino fundamental e da educação pré-escolar.\n§ 1º - Estes recursos públicos municipais são destinados, prioritariamente, às escolas e às creches mantidas pelo Município.\n§ 2º - O emprego de recursos públicos destinados à educação, faz-se de acordo com plano de aplicação que atenda às diretrizes estabelecidas no Plano Municipal de Educação.\n"
+      },
+      "art-0159": {
+       "label": "Art. 159",
+       "kind": "article",
+       "text": "Art. 159 - O Município assegura os meios para o aperfeiçoamento do princípio constitucional da gestão democrática do ensino público, na forma da lei.\n§ 1º - A atribuição de autonomia financeira às escolas, a integração com a comunidade e a eleição direta da administração escolar e do conselho de escola são entendidas como essenciais à efetivação do princípio a que se refere o artigo.\n§ 2º - Para a eleição direta da administração escolar e dos conselhos de escola, é assegurada a participação dos corpos docente e discente, dos servidores e dos pais de alunos de cada estabelecimento de ensino municipal.\n"
+      },
+      "art-0160": {
+       "label": "Art. 160",
+       "kind": "article",
+       "text": "Art. 160 - O Município, em regime de colaboração com o Estado, contribui para o recenseamento dos educandos no ensino fundamental, assegurando-lhes o acesso a permanência na escola.\n"
+      },
+      "art-0161": {
+       "label": "Art. 161",
+       "kind": "article",
+       "text": "Art. 161 - No âmbito do Município, o livro didático para o ensino terá, tanto quanto possível, a validade mínima de cinco anos, podendo, após esse período, ser substituído, quando recomendado pelos conselhos de escola e referendado pelos órgãos competentes da administração educacional.\n"
+      },
+      "art-0162": {
+       "label": "Art. 162",
+       "kind": "article",
+       "text": "Art. 162 - Lei complementar definirá a organização do Conselho Municipal de Educação e suas atribuições, a ser composto, paritariamente, por representantes da administração, do pessoal do magistério e de outras entidades representativas da sociedade civil.\n"
+      },
+      "art-0163": {
+       "label": "Art. 163",
+       "kind": "article",
+       "text": "Art. 163 - É vedada a cobrança de taxa, de preço ou de contribuições de qualquer espécie ou título, pela matrícula ou pela freqüência a escolas públicas, excetuada a destinada à caixa escolar, na forma regulada em lei.\n"
+      },
+      "art-0164": {
+       "label": "Art. 164",
+       "kind": "article",
+       "text": "Art. 164 - É proibida a exigência de fardamento ou de roupa especial como condição para a frequência a escolas públicas.\n"
+      },
+      "art-0165": {
+       "label": "Art. 165",
+       "kind": "article",
+       "text": "Art. 165 - É assegurada aos deficientes matrícula na rede municipal, na escola mais próxima de sua residência em turmas comuns, ou, quando especiais, conforme critérios determinados para o tipo de deficiência.\n"
+      },
+      "art-0166": {
+       "label": "Art. 166",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII\n## DA CULTURA\nArt. 166 - Ao Município compete implementar uma política cultural com a finalidade de aprofundar a consciência da população sobre o patrimônio cultural da comunidade e estimular a produção e o enriquecimento das manifestações culturais, resguardando-os de qualquer espécie de censura, direta ou indireta, através de:\nI - apoio às diferentes formas de manifestações culturais;\nII - proteção, por todos os meios a seu alcance, de obras, de objetos, de documentos e de imóveis de valor histórico, artístico, cultural, paisagístico, ecológico, arquitetônico, paleontológico, social e científico;\nIII - criação e manutenção de espaços públicos culturais devidamente equipados;\nIV - valorização dos profissionais da produção e da difusão cultural, mediante programas de formação e de aperfeiçoamento.\n"
+      },
+      "art-0167": {
+       "label": "Art. 167",
+       "kind": "article",
+       "text": "Art. 167 - É competência da escola fomentar atitudes responsáveis do aluno, no que concerne à valorização e à conservação do bem público e comunitário, e zelar para que o espaço escolar seja um ambiente democrático, com direitos e com deveres perfeitamente caracterizados.\n"
+      },
+      "art-0168": {
+       "label": "Art. 168",
+       "kind": "article",
+       "text": "Art. 168 - O Município pode recorrer aos meios de comunicação social para promover campanhas que difundam e estimulem as atitudes adequadas à convivência social.\n"
+      },
+      "art-0169": {
+       "label": "Art. 169",
+       "kind": "article",
+       "text": "Art. 169 - O Plano Diretor dedicará capítulo especial à proteção do patrimônio histórico e cultural, definindo responsabilidades e prerrogativas, além de indicar as áreas adequadas para a criação, na medida das possibilidades financeiras do Município, de espaços culturais livres e abertos à comunidade.\nParágrafo Único - A produção e a difusão dos objetos, dos programas, dos eventos e das ações culturais do Poder Público devem ser submetidos ao controle social e democrático da comunidade, garantindo-se a representatividade dos diferentes pontos de vista, respeitadas as especialidades regionais.\n"
+      },
+      "art-0170": {
+       "label": "Art. 170",
+       "kind": "article",
+       "text": "## CAPÍTULO IX\n## DO DESPORTO E DO LAZER\nArt. 170 - O Município tem o dever de fomentar as práticas esportivas de competição, formais, não formais e de lazer, como direito de todos, enfatizando o atletismo como atividade básica, com vistas à emulação e à integração entre os bairros, mediante:\nI - criação, ampliação e manutenção de áreas destinadas à prática esportiva e ao lazer comunitário;\nII - provimento de áreas esportivas e de lazer nos conjuntos habitacionais;\nIII - promoção prioritária ao desporto educacional, em termos de recursos humanos, financeiros e materiais, em suas atividades meio e atividades fins;\nIV - registro, supervisão e orientação normativa do Município, na forma da lei, dos estabelecimentos especializados em atividades corporais, esportivas e de lazer;\nV - elaboração de programas específicos de apoio sistemático às atividades de esporte e de lazer, desenvolvidas e coordenadas pelas federações amadoras;\nVI - incentivo e apoio às ações voltadas para a melhoria da qualidade do ensino-aprendizagem de educação física;\nVII - promoção da prática desportiva e de lazer nas escolas, com atividade extracurricular e sem prejuízo das atividades escolares regulares;\nVIII - integração dos centros desportivos e das áreas de lazer com as escolas da rede municipal;\nIX - desenvolvimento de programas de reciclagem dos profissionais da área de esporte e de lazer;\nX - celebração de convênios com as federações amadoras de esporte e com o Comitê Olímpico Brasileiro, no sentido de colocar à disposição das entidades locais profissionais habilitados para a orientação técnica e pedagógica da prática desportiva, ensejando o intercâmbio de informações e de meios para a elevação dos níveis de capacitação dos atletas locais;\nXI - criação do Fundo Municipal do Desporto e do Lazer;\nXII - a garantia de acesso da comunidade às instituições esportivas e de lazer das escolas públicas municipais.\n"
+      },
+      "art-0171": {
+       "label": "Art. 171",
+       "kind": "article",
+       "text": "Art. 171 - O Município criará, na forma da lei, um Pólo Municipal de Esporte Amador, sem prejuízo do estímulo das atividades esportivas de cada bairro.\n"
+      },
+      "art-0172": {
+       "label": "Art. 172",
+       "kind": "article",
+       "text": "Art. 172 - A Fundação de Esportes de Natal dá assistência permanente aos clubes e às associações vinculadas a centros desportivos, consistente no fornecimento anual de material e de apoio a promoções a eles destinados ou por eles promovidos.\n"
+      },
+      "art-0173": {
+       "label": "Art. 173",
+       "kind": "article",
+       "text": "Art. 173 - A iniciativa privada poderá participar do custeio dos programas desportivos e de lazer do Município, obedecendo às diretrizes político-filosóficas do Sistema Municipal de Esporte e Lazer Públicos, de conformidade com a Lei de Incentivo Fiscal do Desporto e Lazer, a ser criada por lei complementar.\n"
+      },
+      "art-0174": {
+       "label": "Art. 174",
+       "kind": "article",
+       "text": "Art. 174 - O Conselho Municipal de Esporte e Lazer Públicos será composto por representantes da Administração Municipal, das Federações Amadoras de Esporte e das entidades vinculadas à educação física, aos desportos e ao lazer.\nParágrafo Único - As entidades comunitárias organizadas são consideradas vinculadas ao lazer público, as quais, embora seus propósitos imediatos sejam distintos de atividades culturais, constituem expansão de lazer público.\n"
+      },
+      "art-0175": {
+       "label": "Art. 175",
+       "kind": "article",
+       "text": "## CAPÍTULO X\n## DO TURISMO\nArt. 175 - O Município promove e incentiva o turismo, fator de desenvolvimento sócio-econômico e cultural, como atividade prioritária que tem por finalidade assegurar-lhe o crescimento e a continuidade, sem danificar o meio ambiente local, cabendo-lhe:\nI - dar prioridade às áreas de interesse turístico, intensificando sua limpeza e mantendo em boas condições as vias de acesso às mesmas, particularmente na temporada de verão;\nII - incentivar, pelos meios de comunicação social, a formação de uma mentalidade favorável ao turismo e receptiva ao turista, especialmente naqueles segmentos que tenham contato direto com este;\nIII - viabilizar a criação de áreas especiais de interesse turístico, na forma da lei;\nIV - promover a interação turística intermunicipal, visando ao desenvolvimento de ações conjuntas na região litorânea;\nV - conscientizar a população sobre a importância da atividade turística e sobre a necessidade de ser efetivamente implementada, de forma a não prejudicar a natureza;\nVI - desenvolver, junto à rede escolar municipal, programas de turismo escolar, como atividade extracurricular;\nVII - treinar profissionais envolvidos com essa atividade;\nVIII - revitalizar as festas populares, incluindo-as no calendário turístico da cidade;\nIX - proceder a padronização dos equipamentos de praia, bem como localizá-los adequadamente, de acordo com as normas de higiene e dentro de condições ecologicamente equilibradas;\nX - desenvolver estudos, no mínimo bianuais, que propiciem o diagnóstico da oferta e da demanda turísticas no Município;\nXI - exercer o controle de qualidade da oferta turística, através de fiscalização regular do cumprimento das normas cabíveis, no tocante à higiene e à segurança, em todos os recintos públicos e privados ligados à atividade turística;\nXII - realizar programas de sinalização turística exclusiva, com o objetivo de indicar as principais vias de acesso, os locais de interesse, bem como assinalar os eventuais riscos ao turista;\nXIII - possibilitar a realização de cursos de treinamento básico em línguas estrangeiras para os motoristas de táxi e para os demais interessados, tendo em vista prepará-los para atender ao turista do exterior;\nXIV - regulamentar a atividade dos motoristas de veículos especiais para tráfego sobre áreas arenosas, que explorem o circuito turístico sobre as dunas de Natal e arredores.\n§ 1º - Lei Complementar que disponha sobre o turismo, definirá o Conselho Municipal de Turismo com função deliberativa para formular a política de turismo do Município e gerir os recursos do Fundo Municipal de Turismo.\n§ 2º - Lei municipal caracterizará os diferentes tipos de estabelecimentos comerciais que oferecem serviços ao turista e regulamentará a licença e as normas de funcionamento, prescrevendo multas crescentes até o cancelamento do alvará para o seu descumprimento.\n"
+      },
+      "art-0176": {
+       "label": "Art. 176",
+       "kind": "article",
+       "text": "Art. 176 - Será elaborado o Plano Diretor Integrado de Turismo com objetivo de nortear a ação e o desenvolvimento nesta área.\n"
+      },
+      "art-0177": {
+       "label": "Art. 177",
+       "kind": "article",
+       "text": "Art. 177 - A circulação de transporte de excursões turísticas, dentro dos limites do município, não é feita sem a presença do Guia de Turismo local, devidamente cadastrado pela Associação de Guias de Turismo do Brasil - secção RN.\n"
+      },
+      "art-0178": {
+       "label": "Art. 178",
+       "kind": "article",
+       "text": "## TÍTULO VII\n## DAS DISPOSIÇÕES FINAIS\nArt. 178 - Todos têm direito a receber dos órgãos públicos municipais informações de seu interesse particular ou interesse coletivo ou geral, que serão prestadas no prazo de quinze dias úteis, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade ou das instituições públicas.\nParágrafo Único - São assegurados a todos, independentemente do pagamento de taxas:\nI - o direito de petição aos Poderes Públicos municipais para defesa de direitos e para esclarecimentos de situações de interesse pessoal;\nII - a obtenção de certidões referentes ao inciso anterior.\n"
+      },
+      "art-0179": {
+       "label": "Art. 179",
+       "kind": "article",
+       "text": "Art. 179 - Na erradicação do analfabetismo são utilizadas as escolas municipais, durante o tempo em que permaneçam ociosas, e preferencialmente em horário noturno, para adultos e jovens, mediante a participação de voluntariado, profissional ou não.\n"
+      },
+      "art-0180": {
+       "label": "Art. 180",
+       "kind": "article",
+       "text": "Art. 180 - O Poder Executivo, anualmente e sempre que possível, realiza Fórum Público de avaliação das atividades referentes aos diversos campos de sua competência.\nParágrafo Único - A falta de iniciativa do Executivo poderá ser suprida pela ação do Poder Legislativo ou das entidades representativas da sociedade civil.\n"
+      },
+      "art-0181": {
+       "label": "Art. 181",
+       "kind": "article",
+       "text": "Art. 181 - A defesa dos interesses municipalistas é assegurada por meio de associação ou de convênio com outros Municípios ou com entidades representativas do Município.\nNatal, 3 de abril de 1990.\nVereador SID MARQUES FONSECA Presidente Vereador NELSON NEWTON DE FARIA Vice-Presidente Vereadora ANA CATARINA ALVES WANDERLEY Relatora Vereador ALUÍSIO MACHADO CUNHA Vereador ANTÔNIO JÁCOME DE LIMA JÚNIOR Vereador BERNARDO JOSÉ DA GAMA Vereador CÍCERO BATISTA DA SILVA Vereador CLÓVIS BATISTA DA SILVA Vereador DICKSON RICARDO NASSER DOS SANTOS Vereador EDMILSON FERREIRA DE LIMA Vereador ENILDO ALVES Vereador FERNANDO WANDERLEY VARGAS DA SILVA Vereadora GILDA MEDEIROS DE SOUZA Vereador LEÔNCIO AUGUSTO QUEIROZ DA SILVA Vereadora LINDALVA SANTOS MAIA NÉO Vereador MARCÍLIO MONTE CARRILHO DE OLIVEIRA Vereador PIO MARINHEIRO DE SOUZA FILHO Vereador URUBATAN BARTOLOMEU MAIA Vereadora VERÔNICA MARIA DOS SANTOS NOGUEIRA Vereador WALTER PINHEIRO BARBOSA Vereador WOBER LOPES PINHEIRO JÚNIOR\n"
+      },
+      "adt-0001": {
+       "label": "ADT Art. 1º",
+       "kind": "article",
+       "text": "## ATO DAS DISPOSIÇÕES TRANSITÓRIAS\nArt. 1º - São considerados estáveis os servidores públicos municipais cujo ingresso não seja conseqüente de concurso público e que, à data da promulgação da Constituição Federal, tiverem completado, pelo menos, cinco anos continuados no exercício de função pública municipal.\n§ 1º - O tempo de serviço dos servidores referidos neste artigo será contado como título, quando se submeterem a concurso público, para fins de efetivação na forma da lei.\n§ 2º - Excetuados os servidores admitidos a outro título, não se aplica o disposto neste artigo aos nomeados para cargos em comissão ou admitidos para funções de confiança, nem aos que a lei declare de livre exoneração.\n§ 3º - Os servidores estáveis, enquanto não efetivados, integrarão um quadro de cargos em extinção, à medida que vagarem, a ser criado até trinta de junho do ano de mil novecentos e noventa.\n"
+      },
+      "adt-0002": {
+       "label": "ADT Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A isonomia salarial de que trata o artigo 76, inciso I, vigora a partir da promulgação desta Lei Orgânica.\n"
+      },
+      "adt-0003": {
+       "label": "ADT Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Em caso de falecimento de servidor municipal, é assegurada aos dependentes pensão correspondente aos vencimentos e vantagens integrais, assim como a totalidade de proventos.\n"
+      },
+      "adt-0004": {
+       "label": "ADT Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Dentro de cento e oitenta dias da promulgação desta Lei, proceder-se-á à revisão dos direitos dos servidores públicos municipais inativos e pensionistas e à atualização dos proventos e das pensões a eles devidos, a fim de ajustá-los ao novo disciplinamento legal.\n"
+      },
+      "adt-0005": {
+       "label": "ADT Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Em prazo idêntico ao estabelecido no artigo anterior, a lei estabelecerá a compatibilização dos servidores municipais ao regime jurídico estatutário.\n"
+      },
+      "adt-0006": {
+       "label": "ADT Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - O Código do Meio Ambiente será regulamentado no prazo de um ano, a contar da promulgação desta Lei.\n"
+      },
+      "adt-0007": {
+       "label": "ADT Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Todos os Conselhos previstos nesta lei serão formados ou reformados no mesmo prazo do artigo anterior.\n"
+      },
+      "adt-0008": {
+       "label": "ADT Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Lei Complementar estabelecerá a organização e o funcionamento da Procuradoria Geral do Município, devendo ser o projeto respectivo apresentado no prazo de cento e oitenta dias, para entrar em vigor no dia primeiro de janeiro de mil novecentos e noventa e um.\n"
+      },
+      "adt-0009": {
+       "label": "ADT Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - A Assessoria Jurídica Municipal, de que trata o artigo 64 desta Lei, será organizada em cento e vinte dias nos termos da lei, que fixará os critérios pertinentes aos atuais ocupantes de cargos, de empregos ou de funções de Assessor Jurídico, de Advogado ou de natureza técnica com atuação na área jurídica.\n"
+      },
+      "adt-0010": {
+       "label": "ADT Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - A Prefeitura Municipal do Natal terá prazo de três anos, a partir da data da promulgação desta Lei, para elaborar seu novo Plano Diretor, sendo o primeiro ano destinado à avaliação do Plano Diretor vigente.\n"
+      },
+      "adt-0011": {
+       "label": "ADT Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - O Poder Executivo reavaliará todos os incentivos fiscais de natureza setorial ora em vigor, propondo ao Poder Legislativo as medidas cabíveis.\n§ 1º - Considerar-se-ão revogados, a partir do exercício de mil novecentos e noventa e um, os incentivos que não forem confirmados por lei.\n§ 2º - A revogação não prejudicará o direito adquirido, àquela data, em relação a incentivos concedidos sob condição com prazo.\n"
+      },
+      "adt-0012": {
+       "label": "ADT Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - Até a entrada em vigor da lei complementar a que se refere o § 9º do artigo 165 da Constituição Federal, o projeto do Plano Plurianual, para vigência até o final do primeiro exercício financeiro do mandato do Prefeito subsequente, será encaminhado até quatro meses antes do encerramento da sessão legislativa.\n"
+      },
+      "adt-0013": {
+       "label": "ADT Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - O Poder Executivo enviará à Câmara Municipal, até o dia cinco de maio do ano de mil novecentos e noventa, projeto de lei definindo a política municipal de transporte coletivo, corrigindo as atuais distorções.\n"
+      },
+      "adt-0014": {
+       "label": "ADT Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - O Município, articulado com a União e com o Estado, deve equacionar os seguintes problemas ecológicos:\nI - preservação das dunas arborizadas do Parque das Dunas e do Morro do Careca;\nII - implantação de unidade de tratamento de esgotos, para reduzir a poluição do rio Potengi;\nIII - preservação dos manguezais do rio Potengi;\nIV - controle de poluição nas águas da orla marítima metropolitana;\nV - controle do alto nível de poluição sonora da cidade.\n"
+      },
+      "adt-0015": {
+       "label": "ADT Art. 15",
+       "kind": "article",
+       "text": "Art. 15 - A Câmara Municipal criará, no prazo de trinta dias da data da promulgação desta Lei, uma Comissão Especial para proceder à revisão do Regimento Interno.\nParágrafo Único - A Comissão referida no caput deste artigo terá prazo máximo de três meses para conclusão de seus trabalhos.\n"
+      },
+      "adt-0016": {
+       "label": "ADT Art. 16",
+       "kind": "article",
+       "text": "Art. 16 - O Prefeito da Cidade do Natal e os membros da Câmara Municipal prestarão o compromisso de manter, defender e cumprir esta Lei Orgânica, no ato e na data de sua promulgação.\nNatal, 3 de abril de 1990.\n"
+      }
+     },
+     "note": "Text in force as updated by the Câmara Municipal do Natal; its notes cite amendments of 34 dates, the latest 2020-12-23."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "The Lei Orgânica is given only as the Câmara's updated edition in its SAPL, credited to the Câmara as the oldest version available and dated by the latest date among the amendments its notes cite. The text as promulgated on 3 April 1990 and the wordings the amendments replaced are not reconstructed.",
+  "Only the Lei Orgânica is taken from the PDF: from \"PREÂMBULO\" to the \"Natal, 3 de abril de 1990.\" that closes the transitional provisions (the signatures after the main text stay with its last article); the cover, the table of contents, page numbers, the signatures at the end and the texts of the amendments and court decisions printed after it are left out, as are the notes in parentheses (\"(Redação conferida pela Emenda à Lei Orgânica nº ...)\", \"(Incluído pela ...)\", \"(*Invalidado pela ADI ...)\" and other notes starting with \"*\"). Provisions a court invalidated stay in the text as the edition prints them.",
+  "Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; headings stand above the first article under them; the Ato das Disposições Transitórias, numbered from 1 again, is adt-*."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's PDF."
+ ]
+}
