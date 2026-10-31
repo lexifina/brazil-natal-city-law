@@ -11,7 +11,7 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 | --- | --- | ---: |
 | `lei-organica/` | Lei Orgânica do Município do Natal (1990), as updated by the Câmara | 1 |
 
-**Lei Orgânica only, for now.** The text is given **only as the Câmara's updated edition**, credited to the Câmara as the oldest version available. State law of Rio Grande do Norte is in [brazil-rio-grande-do-norte-law](https://github.com/lexifina/brazil-rio-grande-do-norte-law) when published; federal law in [brazil-law](https://github.com/lexifina/brazil-law).
+**Lei Orgânica only, for now.** The text is given **only as the Câmara's updated edition**, credited to the Câmara as the oldest version available. Federal law is in [brazil-law](https://github.com/lexifina/brazil-law).
 
 ## Source
 
