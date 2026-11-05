@@ -1,0 +1,2462 @@
+{
+ "country": {
+  "code": "BR-RN-NATAL",
+  "name": "Natal",
+  "slug": "brazil-natal-city",
+  "lang": "pt",
+  "tz": "America/Fortaleza",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Natal (SAPL)",
+   "email": "sapl@natal.rn.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Natal, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.natal.rn.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Natal, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.natal.rn.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Natal, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.natal.rn.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "39 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-08131": {
+   "label": "Lei nº 8.131, de 3 de junho de 2026",
+   "title": "Declara a Festa de São José de Anchieta, promovida anualmente pela Paróquia São José de Anchieta, como Patrimônio Cultural Imaterial do Município de Natal/RN, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-03",
+   "published": "2026-06-05",
+   "url": "https://sapl.natal.rn.leg.br/norma/9296",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08130": {
+   "label": "Lei nº 8.130, de 1 de junho de 2026",
+   "title": "INSTITUI, NO ÂMBITO DO MUNICÍPIO DE NATAL, A SEMANA MUNICIPAL DO EDUCADOR INFANTIL, A SER COMEMORADA ANUALMENTE NA SEMANA DO DIA 25 DE AGOSTO.",
+   "kind": "law",
+   "enacted": "2026-06-01",
+   "published": "2026-06-02",
+   "url": "https://sapl.natal.rn.leg.br/norma/9294",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08129": {
+   "label": "Lei nº 8.129, de 1 de junho de 2026",
+   "title": "Altera a Lei nº 344, de 20 de outubro de 2011, que \"concede desconto de 50% (cinquenta por cento) em eventos culturais e artísticos para doadores de sangue no âmbito do Município do Natal, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-06-01",
+   "published": "2026-06-02",
+   "url": "https://sapl.natal.rn.leg.br/norma/9293",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08128": {
+   "label": "Lei nº 8.128, de 1 de junho de 2026",
+   "title": "Institui o \"Programa de Educação e Conscientização sobre o Câncer nas Escolas Municipais\", no âmbito da rede municipal de ensino de Natal/RN.",
+   "kind": "law",
+   "enacted": "2026-06-01",
+   "published": "2026-06-02",
+   "url": "https://sapl.natal.rn.leg.br/norma/9292",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08127": {
+   "label": "Lei nº 8.127, de 1 de junho de 2026",
+   "title": "Dispõe sobre criação de um canal de atendimento telefônico em todas as empresas prestadoras de serviço por aplicativos no âmbito do Município de Natal e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-01",
+   "published": "2026-06-02",
+   "url": "https://sapl.natal.rn.leg.br/norma/9291",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08126": {
+   "label": "Lei nº 8.126, de 1 de junho de 2026",
+   "title": "\"Institui o programa \"Comércio do Bem\" no município de Natal, a fim de possibilitar a comercialização de produtos em espaços públicos municipais.\"",
+   "kind": "law",
+   "enacted": "2026-06-01",
+   "published": "2026-06-02",
+   "url": "https://sapl.natal.rn.leg.br/norma/9290",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08125": {
+   "label": "Lei nº 8.125, de 1 de junho de 2026",
+   "title": "Dispõe sobre a criação do Selo Escola Sustentável para escolas públicas e privadas no Município de Natal e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-01",
+   "published": "2026-06-02",
+   "url": "https://sapl.natal.rn.leg.br/norma/9289",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08124": {
+   "label": "Lei nº 8.124, de 26 de maio de 2026",
+   "title": "Institui o Mês de Incentivo ao Aleitamento Humano \"Agosto Dourado\" e a Semana Municipal do Aleitamento Humano no Calendário Oficial do Município do Natal, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-26",
+   "published": "2026-05-27",
+   "url": "https://sapl.natal.rn.leg.br/norma/9286",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08123": {
+   "label": "Lei nº 8.123, de 26 de maio de 2026",
+   "title": "DISPÕE SOBRE A PROIBIÇÃO DA FIXAÇÃO DE PROPAGANDAS EM POSTES DE ILUMINAÇÃO PÚBLICA NO MUNICÍPIO DE NATAL E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-05-26",
+   "published": "2026-05-27",
+   "url": "https://sapl.natal.rn.leg.br/norma/9285",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08122": {
+   "label": "Lei nº 8.122, de 26 de maio de 2026",
+   "title": "Institui no Calendário Oficial de Eventos do Município do Natal, o \"Dia de Conscientização sobre o Climatério e a Menopausa\".",
+   "kind": "law",
+   "enacted": "2026-05-26",
+   "published": "2026-05-27",
+   "url": "https://sapl.natal.rn.leg.br/norma/9284",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08121": {
+   "label": "Lei nº 8.121, de 26 de maio de 2026",
+   "title": "Institui a Semana de Valorização do Advogado Criminalista no âmbito do Município de Natal/RN, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-26",
+   "published": "2026-05-27",
+   "url": "https://sapl.natal.rn.leg.br/norma/9283",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08120": {
+   "label": "Lei nº 8.120, de 26 de maio de 2026",
+   "title": "Institui e inclui no Calendário Oficial de Eventos do Município de Natal o \"Dia Municipal do Psicopedagogo\", a ser comemorado anualmente no dia 12 novembro e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-26",
+   "published": "2026-05-27",
+   "url": "https://sapl.natal.rn.leg.br/norma/9282",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08118": {
+   "label": "Lei nº 8.118, de 26 de maio de 2026",
+   "title": "\"Institui, no âmbito do Município de Natal, a Campanha Municipal \"Infância Livre - Um Dia pela Cidadania\", a ser realizada anualmente no dia 12 de junho, em alusão ao Dia Mundial de Combate ao Trabalho Infantil, e dá outras providências.\".",
+   "kind": "law",
+   "enacted": "2026-05-26",
+   "published": "2026-05-27",
+   "url": "https://sapl.natal.rn.leg.br/norma/9280",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08117": {
+   "label": "Lei nº 8.117, de 22 de maio de 2026",
+   "title": "INSTITUI O PROGRAMA \"NATAL POR UM TRÂNSITO SEGURO\", VOLTADO À PARTICIPAÇÃO POPULAR NA IDENTIFICAÇÃO DE INFRAÇÕS DE TRÂNSITO PARA FINS EDUCATIVOS, ESTATÍSTICOS E DE PLANEJAMENTO, NO ÂMBITO DO MUNICÍPIO DE NATAL/RN.",
+   "kind": "law",
+   "enacted": "2026-05-22",
+   "published": "2026-05-26",
+   "url": "https://sapl.natal.rn.leg.br/norma/9279",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08116": {
+   "label": "Lei nº 8.116, de 22 de maio de 2026",
+   "title": "Denomina de \"Campo Isaias Batista da Cruz\" o Campo atualmente conhecido como Campo do Cajueiro, situado na Avenida dos Xavantes com a Rua Rio Tatuapé, Segunda Etapa do Conjunto Cidade Satélite, Bairro Pitimbu, Natal/RN.",
+   "kind": "law",
+   "enacted": "2026-05-22",
+   "published": "2026-05-26",
+   "url": "https://sapl.natal.rn.leg.br/norma/9278",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08115": {
+   "label": "Lei nº 8.115, de 22 de maio de 2026",
+   "title": "\"Institui o Programa de Esportes nos Bairros em Áreas Verdes Públicas no âmbito do Município do Natal, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-05-22",
+   "published": "2026-05-26",
+   "url": "https://sapl.natal.rn.leg.br/norma/9277",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08114": {
+   "label": "Lei nº 8.114, de 22 de maio de 2026",
+   "title": "Institui, o \"Dia Municipal do Detetive, Agente de Investigação e Perito Particular\", no Calendário Oficial do Município de Natal.",
+   "kind": "law",
+   "enacted": "2026-05-22",
+   "published": "2026-05-26",
+   "url": "https://sapl.natal.rn.leg.br/norma/9276",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08112": {
+   "label": "Lei nº 8.112, de 20 de maio de 2026",
+   "title": "\"Dispõe sobre o reconhecimento de Utilidade Pública Municipal da ASSOCIAÇÃO JUNIOR ACHIEVEMENT DO ESTADO DO RIO GRANDE DO NORTE.\"",
+   "kind": "law",
+   "enacted": "2026-05-20",
+   "published": "2026-05-20",
+   "url": "https://sapl.natal.rn.leg.br/norma/9271",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08111": {
+   "label": "Lei nº 8.111, de 14 de maio de 2026",
+   "title": "Institui o Programa Educador Social Voluntário no Município do Natal, conforme mensagem 072/2026.",
+   "kind": "law",
+   "enacted": "2026-05-14",
+   "published": "2026-05-15",
+   "url": "https://sapl.natal.rn.leg.br/norma/9267",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08110": {
+   "label": "Lei nº 8.110, de 14 de maio de 2026",
+   "title": "Cria o Fundo de Desenvolvimento Urbano do Município do Natal, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-14",
+   "published": "2026-05-15",
+   "url": "https://sapl.natal.rn.leg.br/norma/9266",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08107": {
+   "label": "Lei nº 8.107, de 11 de maio de 2026",
+   "title": "INSTITUI, NO ÂMBITO DO MUNICÍPIO DE NATAL/RN, A PREMIAÇÃO ANUAL \"ALUNO DESTAQUE DA EJA\" E \"EDUCADOR TRANSFORMADOR DA EJA\", COMO FORMA DE RECONHECIMENTO SIMBÓLICO A ESTUDANTES E PROFISSIONAIS DA EDUCAÇÃO DE JOVENS E ADULTOS.",
+   "kind": "law",
+   "enacted": "2026-05-11",
+   "published": "2026-05-12",
+   "url": "https://sapl.natal.rn.leg.br/norma/9263",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08106": {
+   "label": "Lei nº 8.106, de 30 de abril de 2026",
+   "title": "Dispõe sobre a inclusão, no Calendário Oficial de Eventos do Município de Natal, do \"Dia do Cuidador do Idoso\" e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-30",
+   "published": "2026-05-05",
+   "url": "https://sapl.natal.rn.leg.br/norma/9258",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08105": {
+   "label": "Lei nº 8.105, de 30 de abril de 2026",
+   "title": "Denomina 'Campo de Futebol Ramilson Freire' o campo de futebol localizado na Rua dos Campos, esquina com a Rua Santa Amélia, no bairro Felipe Camarão, zona Oeste do Município do Natal/RN, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-30",
+   "published": "2026-05-05",
+   "url": "https://sapl.natal.rn.leg.br/norma/9259",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08104": {
+   "label": "Lei nº 8.104, de 30 de abril de 2026",
+   "title": "Dispõe sobre a acessibilidade digital nos portais e plataformas online da administração pública municipal para pessoas com Transtorno do Espectro Autista - TEA, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-30",
+   "published": "2026-05-04",
+   "url": "https://sapl.natal.rn.leg.br/norma/9257",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08103": {
+   "label": "Lei nº 8.103, de 30 de abril de 2026",
+   "title": "Autoriza o Poder Executivo a oferecer curso básico de inglês gratuitamente para profissionais envolvidos com o turismo.",
+   "kind": "law",
+   "enacted": "2026-04-30",
+   "published": "2026-05-04",
+   "url": "https://sapl.natal.rn.leg.br/norma/9256",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08102": {
+   "label": "Lei nº 8.102, de 30 de abril de 2026",
+   "title": "INSTITUI O PROGRAMA MUNICIPAL DE PREVENÇÃO À VIOLÊNCIA SEXUAL NAS REDES SOCIAIS CONTRA CRIANÇAS E ADOLESCENTES, NO ÂMBITO DAS ESCOLAS DA REDE PÚBLICA DE ENSINO DE NATAL, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-04-30",
+   "published": "2026-05-04",
+   "url": "https://sapl.natal.rn.leg.br/norma/9255",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08101": {
+   "label": "Lei nº 8.101, de 30 de abril de 2026",
+   "title": "Dispõe sobre a criação do Canil da Guarda Civil - Grupamento de Operações com Cães - \"G.O.C.\" do Município de Natal e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-04-30",
+   "published": "2026-05-04",
+   "url": "https://sapl.natal.rn.leg.br/norma/9254",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08100": {
+   "label": "Lei nº 8.100, de 30 de abril de 2026",
+   "title": "Dispõe sobre a possibilidade de empresas adquirirem direitos de Naming Rights de praças no município de Natal e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-30",
+   "published": "2026-05-04",
+   "url": "https://sapl.natal.rn.leg.br/norma/9253",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08099": {
+   "label": "Lei nº 8.099, de 29 de abril de 2026",
+   "title": "Dispõe sobre a alteração do nome da Rua São Jose, situado no bairro de Mãe Luiza, nesta capital, que passa a ser denominada de \"Rua Jose de Souza Cruz\", e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-29",
+   "published": "2026-04-30",
+   "url": "https://sapl.natal.rn.leg.br/norma/9251",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08098": {
+   "label": "Lei nº 8.098, de 29 de abril de 2026",
+   "title": "Dispõe sobre a instalação de placas com os dizeres \"EU FREIO PARA ANIMAIS\" em vias públicas de grande circulação no Município de Natal e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-29",
+   "published": "2026-04-30",
+   "url": "https://sapl.natal.rn.leg.br/norma/9250",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08097": {
+   "label": "Lei nº 8.097, de 29 de abril de 2026",
+   "title": "Reconhece como Patrimônio Cultural Imaterial do Município do Natal o \"Luau do Alan Persa\".",
+   "kind": "law",
+   "enacted": "2026-04-29",
+   "published": "2026-04-30",
+   "url": "https://sapl.natal.rn.leg.br/norma/9249",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08096": {
+   "label": "Lei nº 8.096, de 29 de abril de 2026",
+   "title": "Reconhece de Utilidade Pública Municipal a Associação Comunitária e Cultural Marlindo Pompeu - A.C.M.P, e dá outras providências",
+   "kind": "law",
+   "enacted": "2026-04-29",
+   "published": "2026-04-30",
+   "url": "https://sapl.natal.rn.leg.br/norma/9247",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08094": {
+   "label": "Lei nº 8.094, de 23 de abril de 2026",
+   "title": "Altera a Lei nº 7.973, de 16 de outubro de 2025, para ampliar a autorização de contratação de operação de crédito a outras instituições financeiras públicas nacionais ou multilaterais internacionais, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-23",
+   "published": "2026-04-24",
+   "url": "https://sapl.natal.rn.leg.br/norma/9103",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08092": {
+   "label": "Lei nº 8.092, de 23 de abril de 2026",
+   "title": "Reconhece de Utilidade Pública Municipal a Federação de Esportes Náuticos do Rio Grande do Norte - FENRN.",
+   "kind": "law",
+   "enacted": "2026-04-23",
+   "published": "2026-04-24",
+   "url": "https://sapl.natal.rn.leg.br/norma/9101",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08091": {
+   "label": "Lei nº 8.091, de 23 de abril de 2026",
+   "title": "Institui no Calendário Oficial de Eventos do Município de Natal, o Dia do \"Presbítero Evangélico\", e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-23",
+   "published": "2026-04-24",
+   "url": "https://sapl.natal.rn.leg.br/norma/9100",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08090": {
+   "label": "Lei nº 8.090, de 23 de abril de 2026",
+   "title": "Dispõe sobre a alteração do nome da Rua 21 de Julho para 'Rua Doutor Vicente Feijó'",
+   "kind": "law",
+   "enacted": "2026-04-23",
+   "published": "2026-04-24",
+   "url": "https://sapl.natal.rn.leg.br/norma/9099",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08089": {
+   "label": "Lei nº 8.089, de 15 de abril de 2026",
+   "title": "Institui o regime jurídico dos benefícios tarifários no âmbito do Sistema de Transporte Público de Passageiros (STPP) do Município do Natal e dispõe sobre política pública de garantia de acesso e permanência na educação básica, mediante apoio ao deslocamento de estudantes da rede pública, e dá outras providências, conforme mensagem 044/2026.",
+   "kind": "law",
+   "enacted": "2026-04-15",
+   "published": "2026-04-17",
+   "url": "https://sapl.natal.rn.leg.br/norma/9095",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08088": {
+   "label": "Lei nº 8.088, de 15 de abril de 2026",
+   "title": "Reconhece como de utilidade pública a Comunidade Católica Adorai e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-15",
+   "published": "2026-04-15",
+   "url": "https://sapl.natal.rn.leg.br/norma/9094",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-08087": {
+   "label": "Lei nº 8.087, de 15 de abril de 2026",
+   "title": "Dispõe sobre o reconhecimento da Utilidade Pública Municipal do Lar da Vovozinha.",
+   "kind": "law",
+   "enacted": "2026-04-15",
+   "published": "2026-04-15",
+   "url": "https://sapl.natal.rn.leg.br/norma/9093",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-08131",
+   "short": "Lei 8131/2026",
+   "title": "Lei nº 8.131, de 3 de junho de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9296",
+   "first_law": "lei-2026-08131",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-05",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9296/lei_no_8.131_2026.pdf",
+     "sha256": "568c37118f0cbacad9d4f45a9d7ce9858cba4deb574faca8849fc066dc205bd9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.131, de 03 de junho de 2026 Declara a Festa de São José de Anchieta, promovida anualmente pela Paróquia São José de Anchieta, como Patrimônio Cultural Imaterial do Município de Natal/RN, e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada a Festa de São José de Anchieta, promovida anualmente pela Paróquia São José de Anchieta, como Patrimônio Cultural Imaterial do Município de Natal/RN.\nParágrafo único. Integram o Patrimônio Cultural Imaterial, a que se refere o caput, as manifestações religiosas e comunitárias que compõem a festividade, tais como: missas, novenas, procissão, celebrações eucarísticas, apresentações culturais, quermesses, bazares, ações sociais, eventos esportivos e demais atividades de convivência comunitária realizadas no âmbito da Paróquia durante o período festivo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fins do disposto nesta Lei, o Poder Executivo Municipal procederá aos registros necessários nos livros próprios dos órgãos competentes de tutela do patrimônio cultural.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 2 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.131, de 3 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08130",
+   "short": "Lei 8130/2026",
+   "title": "Lei nº 8.130, de 1 de junho de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9294",
+   "first_law": "lei-2026-08130",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-02",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9294/lei_no_8.130_2026.pdf",
+     "sha256": "2c8dd58eea645dd26d153c8a5715280b1d27e056dfb9fe0a65c4dc1e4e1ffea8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.130, de 01 de junho de 2026 Institui, no âmbito do Município de Natal, a Semana Municipal do Educador Infantil, a ser comemorada anualmente na semana do dia 25 de agosto.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do Município de Natal, a Semana Municipal do Educador Infantil, a ser comemorada anualmente na semana em que recair o dia 25 de agosto, em alusão ao Dia Nacional da Educação Infantil.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal do Educador Infantil terá por objetivos:\nI - promover ações de valorização e reconhecimento do trabalho dos educadores da educação infantil da rede pública municipal;\nII - estimular a oferta de atividades de formação continuada, debates, rodas de conversa e seminários sobre temas relevantes da área;\nIII - promover campanhas de conscientização sobre a importância da educação infantil e seus profissionais;\nIV - fomentar ações voltadas à saúde mental e ao bem-estar dos educadores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As ações alusivas à Semana poderão ser organizadas como apoio de instituições públicas e privadas, universidades, entidades representativas da educação e organizações da sociedade civil.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A implementação da presente Lei poderá ser regulamentada pelo Poder Executivo, respeitada a disponibilidade orçamentária e a legislação vigente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 13 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.130, de 1 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08129",
+   "short": "Lei 8129/2026",
+   "title": "Lei nº 8.129, de 1 de junho de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9293",
+   "first_law": "lei-2026-08129",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-02",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9293/lei_no_8.129_2026.pdf",
+     "sha256": "5439f1869281bbca09906ddefa8bbdf5e4696ba05879aaf6078f17a3fc63dd83",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.129, de 01 de junho de 2026 Altera a Lei nº 344, de 20 de outubro de 2011, que \"concede desconto de 50% (cinquenta por cento) em eventos culturais e artísticos para doadores de sangue no âmbito do Município do Natal e dá outras providências\".\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 3º da Lei nº 344, de 20 de outubro de 2011, passa a vigorar com a seguinte redação:\n\"Art. 3º Para os fins previstos nesta Lei, considera-se doadores regulares de sangue aqueles que comprovarem, por documento oficial expedido pela instituição, terem feito, nos últimos 12 (doze) meses, 04 (quatro) doações de sangue, nos casos de indivíduos masculinos, e 03 (três) doações para os do sexo feminino.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data da sua publicação.\nSala das Sessões, em Natal, 13 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.129, de 1 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08128",
+   "short": "Lei 8128/2026",
+   "title": "Lei nº 8.128, de 1 de junho de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9292",
+   "first_law": "lei-2026-08128",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-02",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9292/lei_no_8.128_2026.pdf",
+     "sha256": "7543d4d0f66d878f8c18160ff52b47325463bde17d778d1af450ce92de7209b5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.128, de 01 de junho de 2026 Institui o \"Programa de Educação e Conscientização sobre o Câncer nas Escolas Municipais\", no âmbito da rede municipal de ensino de Natal/RN.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa de Educação e Conscientização sobre o Câncer nas Escolas Municipais, com o objetivo de promover a prevenção, a detecção precoce e a adoção de hábitos saudáveis para a prevenção do câncer, no âmbito de todos os níveis de ensino da rede municipal de educação de Natal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O programa será desenvolvido de forma contínua e integrado às atividades curriculares, com a seguinte abordagem:\nI - ensino sobre fatores de risco para o câncer, incluindo hábitos alimentares inadequados, tabagismo, sedentarismo e exposição excessiva ao sol;\nII - conscientização sobre a importância do autoexame, como o de mama e o de pele;\nIII - promoção de hábitos saudáveis, como alimentação equilibrada, prática regular de atividades físicas e abandono do tabagismo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O programa deverá conter ações específicas e adaptadas às faixas etárias de cada ciclo escolar, a fim de garantir a adequada compreensão e o engajamento dos alunos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As escolas municipais poderão contar com a colaboração de Organizações Não Governamentais (ONGs), profissionais de saúde e demais entidades interessadas para apoiar e fortalecer as ações previstas neste programa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 12 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.128, de 1 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08127",
+   "short": "Lei 8127/2026",
+   "title": "Lei nº 8.127, de 1 de junho de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9291",
+   "first_law": "lei-2026-08127",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-02",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9291/lei_no_8.127_2026.pdf",
+     "sha256": "1f9ac90639a48227d607127e5a28932703189b5b1e809b7162fe6db47c265053",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.127, de 01 de junho de 2026 Dispõe sobre criação de um canal de atendimento telefônico em todas as empresas prestadoras de serviço por aplicativos no âmbito do Município de Natal e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º As empresas prestadoras de serviço, inclusive por aplicativos, que atuarem no Município de Natal deverão instituir um canal de atendimento ao cliente por meio de telefone, correio eletrônico, inteligência artificial (chatbots) ou caixa de mensagens, desde que o meio escolhido seja eficiente e capaz de solucionar toda e qualquer questão.\n§ 1º O canal a que se refere o caput do artigo anterior deverá estar disponível em local visível dentro do aplicativo, em local de fácil acesso a seus usuários.\n§ 2º O atendimento deve estar disponível 24 (vinte e quatro) horas por dia, todos os dias da semana.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As empresas terão o prazo de 120 (cento e vinte) dias para se adequar após a promulgação desta lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O descumprimento do disposto no caput do art. 1º desta lei implicará nas seguintes consequências:\nI - notificação da empresa para regularização e implantação do(s) canal(is) escolhido(s) para comunicação e atendimento no prazo de 30 (trinta) dias;\nII - VETADO\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 7 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.127, de 1 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08126",
+   "short": "Lei 8126/2026",
+   "title": "Lei nº 8.126, de 1 de junho de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9290",
+   "first_law": "lei-2026-08126",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-02",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9290/lei_no_8.126_2026.pdf",
+     "sha256": "8b5f36a143cbd8d419f8557a94a8494eb1478f2fa5c91f4d87536aa5e1313d53",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.126, de 01 de junho de 2026 Institui o programa \"Comércio do Bem\" no Município de Natal, a fim de possibilitar a comercialização de produtos em espaços públicos municipais.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Natal, o programa Comércio do Bem, a fim de possibilitar a comercialização de produtos em espaços públicos municipais.\n§ 1º O programa Comércio do Bem é destinado apenas a entidades assistenciais declaradas de utilidade pública municipal.\n§ 2º Os locais destinados à comercialização de produtos serão definidos em regulamento específico.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° As atividades do programa Comércio do Bem poderão ser implementadas uma vez por semestre e em locais previamente estabelecidos pela Administração Pública Municipal, por meio do órgão competente definido em regulamento próprio.\n§ 1° A Administração Pública Municipal concederá autorização mediante análise de viabilidade da exposição e/ou comercialização do produto, definindo o espaço a ser ocupado pela entidade autorizada no espaço público municipal destinado ao programa Comércio do Bem.\n§ 2° A utilização do espaço público municipal será por meio de autorização, como ato administrativo unilateral, gratuito, discricionário, revogável, a título precário, que não gere qualquer direito ao autorizado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São proibidas a exposição e a comercialização de produtos que atentem contra a saúde pública, especialmente bebidas alcoólicas, derivados do tabaco e medicamentos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo Municipal regulamentará esta Lei no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 5 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.126, de 1 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08125",
+   "short": "Lei 8125/2026",
+   "title": "Lei nº 8.125, de 1 de junho de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9289",
+   "first_law": "lei-2026-08125",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-02",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9289/lei_no_8.125_2026.pdf",
+     "sha256": "3406ab7d45e97690b6453b294911f535020e2f2f09e886c917d6a5b9c8bb3084",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.125, de 01 de junho de 2026 Dispõe sobre a criação do Selo Escola Sustentável no âmbito do Município de Natal e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Natal, o Selo Escola Sustentável, a ser concedido às escolas públicas e privadas que promovam ações concretas e eficazes de sustentabilidade e preservação do meio ambiente, conforme os critérios estabelecidos nesta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Selo Escola Sustentável tem por objetivo reconhecer, incentivar e promover boas práticas ambientais no ambiente escolar, fomentando a educação ambiental, a economia circular, o consumo consciente e a adoção de medidas inovadoras para a redução do impacto ambiental.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para a obtenção do Selo Escola Sustentável, as instituições de ensino deverão comprovar a adoção de pelo menos três das seguintes iniciativas de sustentabilidade:\nI - implementação de biodigestores para o tratamento e reaproveitamento de resíduos orgânicos, visando à redução da geração de lixo e à produção de biogás e biofertilizantes para uso interno da unidade escolar;\nII - adoção de sistema de captação e reuso de águas pluviais, objetivando a redução do consumo de água potável e o uso sustentável dos recursos hídricos;\nIII - implantação de hortas escolares ecológicas, utilizando compostagem e práticas agroecológicas, para fins pedagógicos e de alimentação saudável;\nIV - desenvolvimento de projetos de reciclagem, incluindo a separação e destinação correta de resíduos sólidos, em parceria com cooperativas de catadores de materiais recicláveis:\nV - promoção de campanhas de educação ambiental e conscientização sobre sustentabilidade, envolvendo a comunidade escolar e as famílias dos estudantes;\nVI - utilização de fontes de energia renováveis, como painéis solares fotovoltaicos, para suprir parte da demanda energética da escola;\nVII - redução do uso de materiais plásticos descartáveis e adoção de medidas para a substituição por alternativas biodegradáveis ou reutilizáveis;\nVIII - implementação de espaços verdes e arborização nos ambientes escolares, contribuindo para a melhoria da qualidade do ar e a redução do efeito de ESTADO DO RIO GRANDE DO NORTE CÂMARA MUNICIPAL DE NATAL PALÁCIO PADRE MIGUELINHO ilhas de calor urbano.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° A certificação será concedida anualmente por órgão competente a ser definido em regulamento, com base em anáIise técnica e comprovação das práticas sustentáveis adotadas pelas escolas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° As escolas certificadas com o Selo Escola Sustentável poderão divulgar conquista em materiais institucionais, eventos e campanhas educativas, além de participarem de programas de incentivo e capacitação promovidos pelo Município.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° O Poder Executivo regulamentará esta Lei, no que couber, incluindo os critérios específicos para avaliação e concessão do SeIo Escola Sustentável.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 12 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.125, de 1 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08124",
+   "short": "Lei 8124/2026",
+   "title": "Lei nº 8.124, de 26 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9286",
+   "first_law": "lei-2026-08124",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-27",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9286/lei_no_8.124_2026.pdf",
+     "sha256": "e29609cd5729191189874d8af9691a65173180b5d2cefdfdb35e5d2cc4f7a728",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.124, de 26 de Maio de 2026 Institui o Mês de Incentivo ao Aleitamento Humano \"Agosto Dourado\" e a Semana Municipal do Aleitamento Humano no Calendário Oficial do Município do Natal, e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Calendário Oficial de Eventos do Município do Natal o Mês de Incentivo ao Aleitamento Humano, denominado \"Agosto Dourado\".\nParágrafo único. Dentro do \"Agosto Dourado\", fica instituída a Semana Municipal do Aleitamento Humano, a ser celebrada anualmente na primeira semana do mês de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º VETADO\nI - VETADO\nII - VETADO\nIII - VETADO\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As ações previstas nesta Lei poderão ser realizadas em parceria com hospitais, organizações da sociedade civil, empresas e outras entidades interessadas em apoiar a causa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 6 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.124, de 26 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08123",
+   "short": "Lei 8123/2026",
+   "title": "Lei nº 8.123, de 26 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9285",
+   "first_law": "lei-2026-08123",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-27",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9285/lei_no_8.123_2026.pdf",
+     "sha256": "bb67931f9217858c63afa5c0c5e0201c25553bfba5588cf0f28041782dd62e7e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.123, de 26 de Maio de 2026 Dispõe sobre a proibição da fixação de propagandas em postes de iluminação pública no Município de Natal e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica proibida a fixação de qualquer tipo de material publicitário, seja impresso, adesivo, eletrônico ou de qualquer outra natureza, nos postes de iluminação pública situados no município de Natal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A proibição estabelecida no artigo 1º inclui, mas não se limita a:\nI - cartazes, banners, faixas, placas e painéis publicitários;\nII - adesivos e colantes de qualquer dimensão;\nIII - dispositivos eletrônicos ou luminosos utilizados para fins publicitários;\nIV - qualquer outro meio de comunicação visual com finalidade comercial ou promocional.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O descumprimento desta Lei sujeitará o infrator às seguintes penalidades:\nI - multa no valor de R$ 1.500,00 por peça publicitária instalada, dobrada em caso de reincidência;\nII - remoção imediata do material, sob pena de sanções adicionais para o responsável.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° A fiscalização e aplicação das penalidades caberá ao órgão municipal competente, que poderá atuar de ofício ou mediante denúncia de cidadãos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 6 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.123, de 26 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08122",
+   "short": "Lei 8122/2026",
+   "title": "Lei nº 8.122, de 26 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9284",
+   "first_law": "lei-2026-08122",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-27",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9284/lei_no_8.122_2026.pdf",
+     "sha256": "f6d93731670c5f11f35024b93c86687bb437fb7955e3d74a9998d9f14cd3c4df",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.122, de 26 de Maio de 2026 Institui, no Calendário Oficial de Eventos do Município do Natal, o \"Dia de Conscientização sobre o Climatério e a Menopausa\".\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no Calendário Oficial de Eventos do Município do Natal, o \"Dia de Conscientização sobre o Climatério e a Menopausa\", a ser celebrado, anualmente, em 18 de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Na data mencionada no artigo anterior poderão ser realizados eventos públicos municipais voltados à disseminação de informações claras e acessíveis à população sobre o climatério e a menopausa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 6 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.122, de 26 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08121",
+   "short": "Lei 8121/2026",
+   "title": "Lei nº 8.121, de 26 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9283",
+   "first_law": "lei-2026-08121",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-27",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9283/lei_no_8.121_2026.pdf",
+     "sha256": "cdacf19ced1fc86fb0361876daa4071e6f2ecbfb07a4ee1c390f25ab8de0d1f7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.121, de 26 de Maio de 2026 Institui a Semana de Valorização do Advogado Criminalista no âmbito do Município de Natal/RN e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no calendário oficial de eventos do Município de Natal/RN, a Semana de Valorização do Advogado Criminalista no âmbito do Município de Natal/RN, a ser realizada anualmente na semana que incluir o dia 2 de dezembro, data em que o Brasil celebra o Dia do Advogado Criminalista, uma data que exalta a importância desse profissional na garantia dos direitos fundamentais e na manutenção da justiça.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Durante a Semana Municipal de Valorização do Advogado Criminalista, poderão ser promovidas, em parceria com a Ordem dos Advogados do Brasil (OAB/RN), universidades, entidades de classe e órgãos públicos, as seguintes atividades:\nI - palestras, debates, audiências públicas e seminários sobre o papel do advogado criminalista e suas prerrogativas profissionais;\nII - campanhas de conscientização junto à população sobre a importância da advocacia criminal para a proteção dos direitos e garantias fundamentais;\nIII - exposições, eventos culturais e ações educativas voltadas para estudantes, profissionais da área jurídica e sociedade em geral;\nIV - reconhecimento público de profissionais que se destacaram na defesa das prerrogativas da advocacia criminal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo poderá, para a realização das atividades mencionadas no artigo anterior, firmar parcerias com entidades públicas e privadas, sem prejuízo das ações próprias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° O Poder Executivo Municipal, querendo, poderá regulamentar esta Lei, no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 6 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.121, de 26 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08120",
+   "short": "Lei 8120/2026",
+   "title": "Lei nº 8.120, de 26 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9282",
+   "first_law": "lei-2026-08120",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-27",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9282/lei_no_8.120_2026.pdf",
+     "sha256": "c2f409bf7e8ee3dcf727d964a51c1b56bc16d9a51b2220915d61f11fe9920b46",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.120, de 26 de Maio de 2026 Institui e inclui no Calendário Oficial de Eventos do Município de Natal o \"Dia Municipal do Psicopedagogo\", a ser comemorado anualmente no dia 12 novembro e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído e incluído no Calendário Oficial de Eventos do Município de Natal o \"Dia Municipal do Psicopedagogo\", a ser comemorado anualmente no dia 12 de novembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data a que se refere o art. 1° desta lei poderá ser comemorada anualmente com reuniões, palestras, seminários ou outros eventos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos necessários para atender as despesas com a execução desta Lei serão obtidos mediante doações, campanhas e parcerias com entidades públicas e privadas, sem acarretar ônus para o Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 5 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.120, de 26 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08118",
+   "short": "Lei 8118/2026",
+   "title": "Lei nº 8.118, de 26 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9280",
+   "first_law": "lei-2026-08118",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-27",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9280/lei_no_8.118_2026.pdf",
+     "sha256": "d4d0798ccba53d9035eb21390083bd5ecf92eff45a633bb41451861d09f6f09e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.118, de 26 de Maio de 2026 Institui, no âmbito do Município de Natal, a Campanha Municipal \"Infância Livre - Um Dia pela Cidadania\", a ser realizada anualmente no dia 12 de junho, em alusão ao Dia Mundial de Combate ao Trabalho Infantil, e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do Município de Natal, a Campanha Municipal \"Infância Livre - Um Dia pela Cidadania\", a ser realizada anualmente no dia 12 de junho, data em que se celebra o Dia Mundial de Combate ao Trabalho Infantil.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A campanha tem por objetivo:\nI - promover a conscientização de estudantes, professores, famílias e comunidade sobre os prejuízos do trabalho infantil;\nII - estimular o conhecimento sobre os direitos da infância previstos no Estatuto da Criança e do Adolescente (ECA);\nIll - valorizar o papel da educação, da escola e da cidadania como elementos de proteção da infância;\nIV - incentivar o engajamento das redes de proteção social e órgãos públicos no combate a toda forma de exploração infantil.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A campanha poderá será composta por ações educativas, culturais e interativas, a serem desenvolvidas conforme definição do Poder Executivo, podendo incluir atividades como oficinas, rodas de conversa, exibição de vídeos, atos simbólicos, entre outras, respeitada a autonomia pedagógica e administrativa da rede municipal de ensino e dos demais agentes envolvidos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A implementação da campanha poderá ser realizada, a critério do Poder Executivo, pela Secretaria Municipal de Educação (SME), em articulação com a Secretaria Municipal de Trabalho e Assistência Social (SEMTAS) e a Secretaria Municipal de Segurança Pública e Defesa Social (SEMDES), respeitadas as disponibilidades orçamentárias e operacionais.\nParágrafo único. Poderão ser firmadas parcerias com organizações da sociedade civil, conselhos tutelares, universidades, Ministério Público e demais órgãos do Sistema de Garantia de Direitos, conforme discricionariedade do Poder ESTADO DO RIO GRANDE DO NORTE CÂMARA MUNICIPAL DE NATAL PALÁCIO PADRE MIGUELINHO Executivo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, podendo ser suplementadas, se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 5 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.118, de 26 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08117",
+   "short": "Lei 8117/2026",
+   "title": "Lei nº 8.117, de 22 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9279",
+   "first_law": "lei-2026-08117",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-26",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9279/lei_no_8.117_2026.pdf",
+     "sha256": "667c45d847ec664b9a92cf4bb01883b2d921a99e1bb621e37a7a5cf113440551",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.117, de 26 de Maio de 2026 Institui o programa \"Natal por um Trânsito Seguro\", voltado à participação popular na identificação de infrações de trânsito para fins educativos, estatísticos e de planejamento, no âmbito do Município de Natal/RN.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Natal, o Programa \"Natal por um Trânsito Seguro\", com o objetivo de estimular a participação da população na identificação e registro de infrações de trânsito, para fins educativos, estatísticos e de planejamento de políticas públicas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Secretaria Municipal de Mobilidade Urbana (STTU) disponibilizará um canal digital oficial - como aplicativo, site ou plataforma integrada - para o recebimento de denúncias voluntárias, contendo imagens, vídeos e descrições de condutas imprudentes de trânsito.\nParágrafo único. As informações encaminhadas pelos cidadãos terão caráter estritamente educativo e informativo, não sendo utilizadas como base exclusiva para aplicação de penalidades, em consonância com a legislação vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As informações recebidas serão organizadas em um banco de dados georreferenciado e utilizadas para os seguintes fins:\nI - identificação de locais e condutas com maior índice de imprudência;\nII - planejamento de ações de fiscalização e campanhas educativas específicas;\nIII - envio de notificações aos condutores, quando possível, com objetivo de orientação e conscientização;\nIV - elaboração de relatórios periódicos para subsidiar políticas públicas de segurança no trânsito.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Prefeitura poderá firmar parcerias com universidades, ONGs, instituições públicas e empresas de tecnologia para desenvolver, implantar e manter o sistema digital e promover ações educativas vinculadas ao programa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O tratamento dos dados coletados observará integralmente as disposições da Lei Federal nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais - LGPD), assegurando o anonimato dos denunciantes ESTADO DO RIO GRANDE DO NORTE CÂMARA MUNICIPAL DE NATAL PALÁCIO PADRE MIGUELINHO e a proteção da identidade dos envolvidos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 29 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.117, de 22 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08116",
+   "short": "Lei 8116/2026",
+   "title": "Lei nº 8.116, de 22 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9278",
+   "first_law": "lei-2026-08116",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-26",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9278/lei_no_8.116_2026.pdf",
+     "sha256": "dbb4e708e19fb81b1e80a59fa86066431e043a9b359b79e2ac8d55ba3deb7cc3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.116, de 26 de Maio de 2026 Denomina de \"Campo Isaias Batista da Cruz\" o Campo atualmente conhecido como Campo do Cajueiro, situado na Avenida dos Xavantes com a Rua Rio Tatuapé, Segunda Etapa do Conjunto Cidade Satélite, Bairro Pitimbu, Natal/RN.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Campo de futebol situado na Avenida dos Xavantes com a rua Rio Tatuapé, Segunda Etapa do Conjunto Cidade Satélite, Bairro Pitimbu, Natal/RN, atualmente conhecido por Campo do Cajueiro, passa a ser denominado de \"Campo Isaias Batista da Cruz\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação, revogando as disposições em contrário.\nSala das Sessões, em Natal, 29 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.116, de 22 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08115",
+   "short": "Lei 8115/2026",
+   "title": "Lei nº 8.115, de 22 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9277",
+   "first_law": "lei-2026-08115",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-26",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9277/lei_no_8.115_2026.pdf",
+     "sha256": "306bdd24046efbb05f598e3bf62c03d0a0163c16be975203393fc150d4afc6df",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.115, de 22 de Maio de 2026 Institui o Programa de Esportes nos Bairros em Áreas Verdes Públicas no âmbito do Município do Natal e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa de Esportes nos Bairros em Áreas Verdes Públicas no Município de Natal, com o objetivo de promover a prática esportiva, o lazer e a integração comunitária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As áreas verdes públicas, devidamente identificadas, serão disponibilizadas para a realização de atividades esportivas pela população mediante a apresentação de um projeto simples e autorização conjunta da Secretaria Municipal de Meio Ambiente e Urbanismo (SEMURB) e da Secretaria Municipal de Esporte e Lazer.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os projetos apresentados deverão contemplar a natureza da atividade esportiva, os horários de realização, o número estimado de participantes, as medidas de segurança e de preservação ambiental, ficando a cargo das secretarias mencionadas a avaliação e a aprovação das propostas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Secretaria Municipal de Esporte e Lazer, em parceria com as associações de moradores, promoverá a divulgação do programa, estimulando a participação da comunidade e fornecendo suporte técnico quando necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Eventuais danos causados às áreas verdes durante as práticas esportivas serão de responsabilidade dos organizadores, que deverão adotar medidas para o reparo ou a compensação ambiental.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A realização das atividades esportivas nos termos desta Lei será gratuita para a população.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação, revogando as disposições em contrário.\nSala das Sessões, em Natal, 29 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.115, de 22 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08114",
+   "short": "Lei 8114/2026",
+   "title": "Lei nº 8.114, de 22 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9276",
+   "first_law": "lei-2026-08114",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-26",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9276/lei_no_8.114_2026.pdf",
+     "sha256": "da2310d35e970b065fb9ed76ed5e5a6fa3fd499d06093af79fc2e4fa0018a7e1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.114, de 22 de Maio de 2026 Institui o \"Dia Municipal do Detetive, do Agente de Investigação e do Perito Particular\" no Calendário Oficial do Município de Natal.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no Calendário Oficial do Município de Natal, o \"Dia Municipal do Detetive, do Agente de Investigação e do Perito Particular\", a ser celebrado anualmente no dia 11 de abril.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Na semana que compreende o \"Dia Municipal do Detetive, do Agente de Investigação e do Perito Particular\" poderão ser realizados eventos, palestras e oficinas de conscientização sobre a investigação privada e a relevância desses profissionais na manutenção da ordem pública.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° As secretarias específicas que se fizerem necessárias deverão tomar as medidas imprescindíveis para aplicação desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° As despesas resultantes da execução desta Lei serão custeadas por dotações orçamentárias próprias, podendo ser suplementadas, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° O Poder Executivo regulamentará a presente Lei no que for cabível.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Esta Lei entrará em vigor a partir da data de sua publicação.\nSala das Sessões, em Natal, 29 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.114, de 22 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08112",
+   "short": "Lei 8112/2026",
+   "title": "Lei nº 8.112, de 20 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9271",
+   "first_law": "lei-2026-08112",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-20",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9271/lei_no_8.112_2026.pdf",
+     "sha256": "e559cad496da053596280daa0fd2fd1e53cde162cf37f9ab05223e320c851e4d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.112, de 20 de Maio de 2026 Dispõe sobre o reconhecimento de Utilidade Pública Municipal da Associação Junior Achievement do Estado do Rio Grande do Norte.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecido como Utilidade Pública Municipal a Associação Junior Achievement do Estado do Rio Grande do Norte, pessoa jurídica de direito privado, inscrita no CNPJ de número 07.849.765/0001-40.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 23 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.112, de 20 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08111",
+   "short": "Lei 8111/2026",
+   "title": "Lei nº 8.111, de 14 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9267",
+   "first_law": "lei-2026-08111",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-15",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9267/lei_no_8.111_2026.pdf",
+     "sha256": "61875b4429637d74a397122c4c83c137ab04600c05a9cde5e798158b0cdeeba8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.111, de 14 de Maio de 2026 Institui o Programa Educador Social Voluntário no Município do Natal.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito da Secretaria Municipal de Educação do Município do Natal, o Programa Educador Social Voluntário, destinado à atuação complementar de voluntários no apoio às atividades de vida diária e ao acompanhamento das práticas pedagógicas de estudantes com deficiência e com Transtorno do Espectro Autista (TEA), matriculados na Rede Municipal de Ensino.\nParágrafo único. A atuação de que trata o caput terá caráter acessório e complementar, vedada sua utilização para substituição de servidores públicos, profissionais da educação ou empregados públicos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O serviço voluntário de que trata esta Lei não gera vínculo empregatício, nem obrigação de natureza trabalhista, previdenciária ou afim, nos termos da Lei Federal nº 9.608, de 18 de fevereiro de 1998.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O serviço voluntário será formalizado mediante a celebração de Termo de Adesão entre o Município do Natal, por intermédio da Secretaria Municipal de Educação, e o do serviço voluntário, observado o disposto na Lei Federal nº 9.608, de 18 de fevereiro de 1998, não implicando relação de emprego nem gerando obrigações de natureza trabalhista, previdenciária ou afim, constituindo atividade de caráter espontâneo e não oneroso.\nParágrafo único. O Termo de Adesão deverá conter, no mínimo:\nI - a qualificação completa das partes;\nII - a descrição das atividades a serem desempenhadas pelo voluntário;\nIII - a indicação da unidade escolar ou setor de atuação;\nIV - a definição da carga horária e dos períodos de atuação, com caráter flexível, observado o interesse das partes e a natureza não obrigatória da atividade;\nV - o prazo de duração da atividade voluntária, admitida prorrogação mediante acordo entre as partes;\nVI - a previsão expressa da natureza não remunerada da atividade;\nVII - a possibilidade de ressarcimento de despesas com transporte e alimentação, quando houver, nos termos desta Lei;\nVIII - os direitos, deveres e responsabilidades das partes;\nIX - as hipóteses de desligamento, inclusive por iniciativa de qualquer das partes, a qualquer tempo, mediante comunicação prévia;\nX - a previsão de participação em capacitação prévia e formação continuada;\nXI - declaração do voluntário de que não incorre nas vedações previstas nesta Lei;\nXII - cláusula de ciência e compromisso quanto ao cumprimento das normas institucionais da unidade escolar e da Secretaria Municipal de Educação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A participação no Programa Educador Social Voluntário será precedida de chamada pública, com critérios objetivos de seleção definidos em regulamento, observados os princípios da publicidade, impessoalidade e transparência.\n§ 1º Constituem requisitos mínimos para o desempenho da atividade voluntária:\nI - possuir, no mínimo, ensino médio completo;\nII - apresentar disponibilidade para atuação nas atividades previstas nesta Lei;\nIII - participação em formação continuada com carga horária mínima de 180 (cento e oitenta) horas, voltada à educação inclusiva, ao atendimento de estudantes com deficiência e Transtorno do Espectro Autista (TEA), às práticas de apoio à vida diária e ao suporte pedagógico.\n§ 2º A Secretaria Municipal de Educação poderá promover ações de formação continuada, de caráter orientativo, aos participantes do Programa.\n§ 3º O disposto neste artigo observará as diretrizes da Lei Federal nº 13.146/2015 e da regulamentação federal pertinente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O quantitativo de voluntários do Programa Educador Social Voluntário será definido em regulamento, de acordo com a necessidade das unidades escolares da Rede Municipal de Ensino, observado o limite máximo de até 1.000 (mil) participantes em atuação simultânea.\nParágrafo único. A fixação e a distribuição das vagas deverão observar o caráter complementar da atividade voluntária, vedada sua utilização para suprir carência de pessoal permanente ou para substituição de servidores públicos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Educador Social Voluntário poderá ser ressarcido pelas despesas com transporte e alimentação eventualmente realizadas para o desempenho de suas atividades, nos termos da Lei Federal nº 9.608, de 18 de fevereiro de 1998.\n§ 1º O ressarcimento de que trata o caput terá natureza estritamente indenizatória, não constituindo remuneração e não gerando vínculo empregatício, previdenciário ou de qualquer outra natureza.\n§ 2º Para fins de operacionalização, poderá ser adotado valor de referência de até R$ 45,00 (quarenta e cinco reais) por turno de 4 (quatro) horas de atividade voluntária efetivamente prestada, observado o limite máximo mensal de R$ 900,00 (novecentos reais).\n§ 3º O pagamento será efetuado mensalmente, de forma proporcional ao número de turnos efetivamente realizados, vedado o pagamento de valores fixos, antecipados ou previamente assegurados.\n§ 4º A atuação do voluntário não poderá exceder 20 (vinte) horas semanais, sendo vedado o cômputo, para fins de ressarcimento, de turnos que ultrapassem esse limite.\n§ 5º A definição dos turnos, dias e horários de atuação constará do Termo de Adesão, podendo ser ajustada conforme a necessidade do serviço e o interesse das partes, observado o caráter facultativo, eventual e não oneroso da atividade voluntária.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os critérios de seleção, as atribuições dos Educadores Sociais Voluntários e os mecanismos de acompanhamento e controle das atividades serão definidos em regulamento a ser editado pelo Poder Executivo Municipal, no prazo de até 60 (sessenta) dias, contados da publicação desta Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A atuação dos Educadores Sociais Voluntários deverá observar o Plano de Atendimento Educacional Especializado (PAEE), quando existente, e o Plano Educacional Individualizado (PEI) do estudante acompanhado.\n§ 1º Os instrumentos previstos no caput orientarão as ações de apoio pedagógico e de suporte às atividades de vida diária, com vistas à promoção da autonomia, participação e aprendizagem dos estudantes.\n§ 2º A atuação do Educador Social Voluntário ocorrerá de forma articulada com a equipe pedagógica da unidade escolar, respeitadas as diretrizes estabelecidas nos referidos planos.\n§ 3º O disposto neste artigo observará as diretrizes da Lei Federal nº 13.146/2015 e da regulamentação federal pertinente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A atividade de Educador Social Voluntário observará o disposto na Lei Federal nº 9.608, de 18 de fevereiro de 1998.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. São vedações aplicáveis ao Educador Social Voluntário no âmbito do Programa instituído por esta Lei:\nI - atuar em unidade escolar na qual possua filho, enteado, tutelado ou qualquer dependente regularmente matriculado;\nII - participar do Programa quando ocupar cargo, emprego ou função pública ativa, em qualquer esfera da Administração Pública direta ou indireta, de qualquer dos Poderes da União, dos Estados, do Distrito Federal ou dos Municípios, ressalvada a participação de servidores públicos aposentados;\nIII - exercer atividades que importem substituição de servidor público ou empregado público no desempenho de atribuições que lhes sejam próprias, especialmente aquelas de natureza pedagógica, técnica, administrativa ou de apoio permanente.\n§ 1º O descumprimento das vedações previstas neste artigo implicará o imediato desligamento do voluntário, sem prejuízo da apuração de eventuais responsabilidades administrativas, civis e penais cabíveis.\n§ 2º A Secretaria Municipal de Educação poderá estabelecer mecanismos de controle e verificação das condições previstas neste artigo, inclusive mediante declaração formal do voluntário no ato de adesão ao Programa.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. É vedado aos gestores públicos utilizar o Programa Educador Social Voluntário para suprir necessidades permanentes de pessoal, inclusive nos casos de licença, afastamentos legais, vacâncias ou criação de novas demandas estruturais, sob pena de responsabilização administrativa.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias, consignadas no orçamento vigente, podendo ser suplementadas, se necessário, bem como consignadas nos orçamentos dos exercícios subsequentes.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 14 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.111, de 14 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08110",
+   "short": "Lei 8110/2026",
+   "title": "Lei nº 8.110, de 14 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9266",
+   "first_law": "lei-2026-08110",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-15",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9266/lei_no_8.110_2026.pdf",
+     "sha256": "08e02c888ef4e1879a2234422d58596ca6e4ff0ce3bd8aa3740ef47f87a8741e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.110, de 14 de Maio de 2026 Cria o Fundo de Desenvolvimento Urbano do Município do Natal e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Fundo de Desenvolvimento Urbano do Município do Natal - FDU, de natureza contábil e financeira, com a finalidade de captar, gerir, controlar e aplicar recursos destinados exclusivamente a projetos e obras de infraestrutura urbana, especialmente voltados a equipamentos públicos de uso coletivo, vedada sua utilização para custeio.\nParágrafo único. Para fins desta Lei, considera-se custeio toda despesa de manutenção administrativa e operacional não diretamente vinculada à execução de obra ou aquisição de bem de capital.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O FDU será administrado por um Conselho Gestor, presidido pelo Prefeito Municipal, composto por:\nI - Prefeito Municipal;\nII - Secretário Municipal de Governo;\nIII - Procurador-Geral do Município;\nIV - Secretário Municipal de Planejamento;\nV - Secretário Municipal de Meio Ambiente e Urbanismo;\nVI - Secretário Municipal de Infraestrutura;\nVII - Secretário Municipal de Finanças;\nVIII - Controlador-Geral do Município.\nParágrafo Único. Os membros do Conselho Gestor não serão remunerados a qualquer título, sendo, entretanto, as atividades desenvolvidas consideradas como serviços públicos relevantes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Constituem objetivos do FDU:\nI - captar, controlar e aplicar recursos financeiros para a execução de projetos e obras de infraestrutura urbana municipal;\nII - apoiar intervenções estruturais em áreas urbanas prioritárias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Compete ao Conselho Gestor do FDU:\nI - aprovar e autorizar os projetos e obras financiados pelo FDU e acompanhar as suas execuções;\nII - administrar e executar a aplicação dos recursos financeiros;\nIII - prestar contas da gestão financeira;\nIV - elaborar e aprovar relatório anual de atividades e resultados do FDU.\nV - desenvolver outras atividades atribuídas pelo Chefe do Executivo e que sejam compatíveis com os objetivos do FDU.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Constituem recursos do FDU:\nI - dotações orçamentárias consignadas anualmente no Orçamento Geral do Município e os créditos adicionais que lhe forem atribuídos;\nII - recursos transferidos pela União, Estado e Município, sejam eles de natureza legal, voluntária ou decorrentes de convênios, contratos de repasse ou termos de cooperação vinculados às finalidades desta Lei;\nIII - auxílios, dotações, subvenções e contribuições de instituições públicas ou privadas, nacional ou estrangeiras;\nIV - recursos provenientes de doação e contribuições de pessoas físicas e jurídicas;\nV - saldos apurados no exercício anterior;\nVI - produto de alienação de imóveis dominiais públicos cadastrados no SIPAT ou equipamentos inservíveis, observado o disposto no art. 6º desta Lei;\nVII - remuneração decorrente de aplicação no mercado financeiro;\nVIII - saldos dos créditos extraordinários e especiais, abertos para atendimento de situação anormal caracterizada como situação de emergência ou estado de calamidade pública, desde que vinculados à finalidade desta Lei.\nIX - emendas parlamentares;\nX - valores obtidos por meio de parcerias público-privadas, termos de compromisso e ajustamentos de conduta que destinem recursos à infraestrutura urbana;\nXI - rendimentos resultantes de suas aplicações financeiras;\nXII - demais receitas que, por lei ou ato administrativo, venham a ser destinadas ao FDU.\n§ 1° Os recursos do FDU serão movimentados em conta corrente de instituição financeira estatal pelo Presidente do Conselho Gestor, ou delegatário integrante do Conselho Gestor.\n§ 2º Para adequado cumprimento dos objetivos do FDU, fica o Executivo Municipal autorizado a desafetar e alienar os imóveis cadastrados no Sistema de Patrimônio Imobiliário - SIPAT, observado o disposto no art. 6º.\n§ 3º Fica autorizada a alienação dos imóveis que compõem o patrimônio imobiliário dominial do Município do Natal cadastrados no SIPAT.\n§ 4º O saldo positivo do FDU, apurado em balanço, em cada exercício financeiro, será transferido para o exercício seguinte, a crédito do mesmo Fundo.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A alienação de imóveis destinados ao FDU observará os seguintes requisitos:\nI - avaliação prévia oficial, podendo ser instituído convênio com órgão oficial;\nII - realização de licitação ou chamamento público;\nIII - indicação prévia, pelo Conselho Gestor, do projeto ou obra a que se destinará o produto da alienação;\nIV - incorporação obrigatória do produto da venda ao FDU, vedada sua destinação para qualquer outro fim.\nParágrafo único. As alienações de imóveis públicos vinculadas ao FDU dependerão de autorização legislativa específica da Câmara Municipal do Natal, acompanhada da indicação do projeto estruturante ao qual os recursos obtidos serão destinados.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O FDU terá escrituração contábil própria, ficando a aplicação de seus recursos sujeita à prestação de contas ao Tribunal de Contas do Estado do Rio Grande do Norte, nos prazos previstos na legislação pertinente.\nParágrafo único: O Município publicará, anualmente, no Portal da Transparência, relatório detalhado contendo saldos, receitas e despesas do FDU.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias, definindo, no mínimo:\nI - procedimentos para elaboração e aprovação de projetos;\nII - forma e frequência das reuniões do Conselho Gestor;\nIII - rotina de movimentação financeira do Fundo.\n§ 1º O FDU será implementado no ano de 2026 e suas dotações orçamentárias consignadas anualmente no orçamento geral do Município.\n§ 2º Para adequado cumprimento dos objetivos do FDU, fica o Executivo Municipal desde já autorizado a desafetar e alienar os imóveis cadastrados no Sistema de Patrimônio Imobiliário - SIPAT, observado o disposto no art. 6º.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º As atribuições relativas ao patrimônio imobiliário cadastrado no Sistema de Patrimônio Imobiliário - SIPAT, atualmente sob responsabilidade da Secretaria Municipal de Administração, ficam transferidas ao FDU apenas quanto aos imóveis destinados à sua finalidade específica, observado o disposto nesta Lei e na legislação administrativa vigente.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 14 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.110, de 14 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08107",
+   "short": "Lei 8107/2026",
+   "title": "Lei nº 8.107, de 11 de maio de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9263",
+   "first_law": "lei-2026-08107",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9263/lei_no_8.107_2026.pdf",
+     "sha256": "1c5498aabe8291fbf74fd04f46fab709f8e45b42adaaae0c90c8f34e7a1f237b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.107, de 11 de Maio de 2026 Institui, no âmbito do Município de Natal/RN, a premiação anual \"Aluno Destaque da EJA\" e \"Educador Transformador da EJA\", como forma de reconhecimento simbólico a estudantes e profissionais da Educação de Jovens e Adultos.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do Município de Natal/RN, a premiação anual \"Aluno Destaque da EJA\" e \"Educador Transformador da EJA\", como forma de reconhecimento simbólico às trajetórias de superação e de dedicação à Educação de Jovens e Adultos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A premiação será conferida anualmente, preferencialmente durante a Semana Municipal da EJA, ou em outro período definido pelo Poder Executivo, conforme regulamentação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A escolha dos homenageados será feita com base em critérios objetivos a serem definidos pelo Poder Executivo, por meio de regulamentação, podendo incluir:\nI - para alunos: assiduidade, desempenho, participação comunitária e superação de obstáculos;\nII - para educadores: práticas pedagógicas inovadoras, impacto na trajetória dos estudantes, e atuação proativa na redução da evasão escolar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A premiação consistirá na entrega de certificado de menção honrosa, diploma simbólico e divulgação institucional dos homenageados em veículos oficiais do Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Caberá ao Poder Executivo regulamentar esta Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 15 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.107, de 11 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08106",
+   "short": "Lei 8106/2026",
+   "title": "Lei nº 8.106, de 30 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9258",
+   "first_law": "lei-2026-08106",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9258/lei_no_8.106_2026.pdf",
+     "sha256": "de20a60aebba464dd143632f245577ffa3ee607ff652a8ca44d6dd69aae7dc22",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.106, de 30 de abril de 2026 Dispõe sobre a inclusão, no Calendário Oficial de Eventos do Município de Natal, do \"Dia do Cuidador do Idoso\" e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído no Calendário Oficial de Eventos do Município de Natal o \"Dia do Cuidador do Idoso\", a ser comemorado, anualmente, no dia 20 de março.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data instituída no artigo anterior tem por objetivos:\nI - reconhecer e valorizar o trabalho desempenhado pelos cuidadores de idosos no âmbito familiar, institucional ou domiciliar;\nII - estimular ações de conscientização e valorização dessa profissão;\nIII - promover debates e campanhas educativas sobre o papel do cuidador de idosos na sociedade;\nIV - incentivar a capacitação profissional e a melhoria das condições de trabalho dos cuidadores de idosos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo Municipal poderá, por meio dos órgãos competentes, apoiar e promover eventos comemorativos, educativos e de valorização da data.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 9 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.106, de 30 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08105",
+   "short": "Lei 8105/2026",
+   "title": "Lei nº 8.105, de 30 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9259",
+   "first_law": "lei-2026-08105",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9259/lei_no_8.105_2026.pdf",
+     "sha256": "67c222ad5b89b93f312401ba189a533abba166b76f08a3382f2664333cb72fe8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.105, de 30 de abril de 2026 Denomina 'Campo de Futebol Ramilson Freire' o campo de futebol localizado na Rua dos Campos, esquina com a Rua Santa Amélia, no bairro Felipe Camarão, zona Oeste do Município do Natal/RN, e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado \"Campo de Futebol Ramilson Freire\" o campo de futebol situado na Rua dos Campos, esquina com a Rua Santa Amélia, bairro Felipe Camarão, zona Oeste do Município do Natal, Estado do Rio Grande do Norte, CEP 59072-103.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A nova denominação deverá constar em todos os cadastros, registros oficiais, documentos públicos e sistemas de geolocalização utilizados pela administração pública municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias do Município, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 9 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.105, de 30 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08104",
+   "short": "Lei 8104/2026",
+   "title": "Lei nº 8.104, de 30 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9257",
+   "first_law": "lei-2026-08104",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-04",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9257/lei_no_8.104_2026.pdf",
+     "sha256": "9f8a95bce786aedea0113ae7f1bb0c8002174a07996615e99f1caaa0ab4bfc30",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.104, de 30 de abril de 2026 Dispõe sobre a acessibilidade digital nos portais e plataformas online da Administração Pública Municipal para pessoas com Transtorno do Espectro Autista - TEA, e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os sites, aplicativos, portais e demais plataformas digitais da administração pública direta e indireta do Município deverão ser adaptados para garantir acessibilidade a pessoas com Transtorno do Espectro Autista (TEA).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As adaptações devem contemplar, no mínimo:\nI - design limpo, com fundo neutro e contraste visual adequado;\nII - navegação simplificada e uso de ícones ilustrativos;\nIII - evitar estímulos visuais intermitentes e sons automáticos;\nIV - opções de leitura com pictogramas ou linguagem alternativa - Comunicação Aumentativa e Alternativa - CAA;\nV - versões com texto ampliado e estrutura linear.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo poderá firmar parcerias com instituições de ensino e pesquisa, desenvolvedores de tecnologia assistiva e associações de pessoas com deficiência para a implementação desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º VETADO.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O descumprimento das diretrizes poderá implicar na suspensão temporária do serviço digital até que seja feita a adequação necessária.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 8 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.104, de 30 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08103",
+   "short": "Lei 8103/2026",
+   "title": "Lei nº 8.103, de 30 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9256",
+   "first_law": "lei-2026-08103",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-04",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9256/lei_no_8.103_2026.pdf",
+     "sha256": "73a5fba9589d096edf4b44a476c97c93f6b118f0cd0fd59cc43a8e7ccf09d377",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.103, de 30 de abril de 2026 Autoriza o Poder Executivo a oferecer curso básico de inglês gratuitamente para profissionais envolvidos com o turismo.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a oferecer curso básico de inglês gratuitamente para profissionais envolvidos com o turismo.\n§ 1º Para fins de aplicação desta lei, consideram-se profissionais envolvidos com o turismo aqueles que atuam nas áreas de hotelaria, transporte, gastronomia e lazer, como recepcionistas, porteiros, taxistas, motoristas, garçons, guias, entre outros.\n§ 2º VETADO.\n§ 3º Para viabilizar o oferecimento dos cursos, fica autorizada a celebração de parcerias com organizações da sociedade civil organizada, entidades do setor, como a ABIH e ABRASEL, por exemplo, e empresas privadas diversas, para fins de custeio e operacionalização.\n§ 4º VETADO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 8 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.103, de 30 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08102",
+   "short": "Lei 8102/2026",
+   "title": "Lei nº 8.102, de 30 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9255",
+   "first_law": "lei-2026-08102",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-04",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9255/lei_no_8.102_2026.pdf",
+     "sha256": "754ece5e41d9dedbacf6c129cde7041b905fba911c8fa57cc930eab9f8a973ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.102, de 30 de abril de 2026 Institui o Programa Municipal de Prevenção à Violência Sexual nas Redes Sociais contra Crianças e Adolescentes, no âmbito das escolas da Rede Pública de Ensino de Natal, e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa Municipal de Prevenção à Violência Sexual nas Redes Sociais, com foco na proteção de crianças e adolescentes matriculados nas escolas públicas do Município de Natal, por meio de ações de orientação, educação digital, prevenção e notificação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O programa terá como objetivos:\nI - promover a educação digital segura, orientando sobre o uso consciente das redes sociais;\nII - alertar sobre os riscos de aliciamento, abuso e exploração sexual online;\nIII - capacitar profissionais da educação para identificar sinais de violência sexual virtual;\nIV - criar canais seguros e acessíveis de escuta e denúncia nas escolas;\nV - estimular a participação dos pais e responsáveis no acompanhamento da vida digital dos filhos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A implementação e a execução das ações previstas neste Programa poderão ser realizadas pelo Poder Executivo Municipal, que definirá, por meio de seus órgãos e entidades competentes, a forma de atuação e as parcerias necessárias à sua efetivação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As escolas deverão manter afixado em local visível o cartaz com orientações sobre como denunciar violência sexual na internet, incluindo canais como: Disque 100, Conselho Tutelar, CREAS e Delegacia Especializada de Proteção à Criança e ao Adolescente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica instituída, no calendário oficial de eventos do Município de Natal, a Jornada Municipal de Educação Digital Segura, a ser realizada, preferencialmente, no mês de maio, com o objetivo de promover ações educativas e de conscientização sobre o uso seguro das redes sociais e a prevenção da violência sexual virtual contra crianças e adolescentes.\nESTADO DO RIO GRANDE DO NORTE CÂMARA MUNICIPAL DE NATAL PALÁCIO PADRE MIGUELINHO\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 7 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.102, de 30 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08101",
+   "short": "Lei 8101/2026",
+   "title": "Lei nº 8.101, de 30 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9254",
+   "first_law": "lei-2026-08101",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-04",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9254/lei_no_8.101_2026.pdf",
+     "sha256": "1e91ab4711da3531aaefd3ad01b15e0f19b02bda7b3b352df0121e10cd73edc0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.101, de 30 de abril de 2026 Dispõe sobre a criação do Canil da Guarda Civil - Grupamento de Operações com Cães - \"G.O.C\" do Município de Natal e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a criar o Canil da Guarda Civil - Grupamento de Operações com Cães - G.O.C. do Município de Natal, diretamente subordinado à direção da Guarda Municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Canil tem por finalidade possibilitar a utilização de cães adestrados com objetivo de auxiliar os Guardas Municipais na proteção dos bens, serviços, instalações do Município e em outras situações relacionadas com as atividades e atribuições da Guarda Municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Observadas a Legislação Federal específica, as posturas municipais e procedimentos adotados pela Guarda Civil - Grupamento de Operações com Cães - G.O.C., que trata esta Lei, os animais poderão ser empregados em:\nI - patrulhamento diário em passeios públicos, feiras e praças e em eventos em geral;\nII - operações de busca, resgate e salvamento, operações de socorro, com o apoio à Defesa Civil;\nIII - demonstrações recreativas e educacionais;\nIV - formaturas e desfiles de caráter cívico-militar;\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As instalações, as atividades e o efetivo de cães serão supervisionados e avaliados por uma Comissão Examinadora, designada pelo Comando da Guarda Civil Municipal.\nParágrafo Único. Farão parte da Comissão Examinadora, obrigatoriamente e sem acréscimo em seus respectivos vencimentos, o Comandante da Guarda Civil Municipal, o responsável pelo adestramento de cães e um membro da Secretaria Municipal da Saúde ligado ao Centro de Controle de Zoonoses.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Secretaria Municipal da Saúde, através do Centro de Controle de Zoonoses, indicará um médico-veterinário que realizará visitas técnicas periódicas ao canil a fim de prestar apoio e orientação profissional preventiva, sendo as ações clínicas e cirúrgicas realizadas por serviço veterinário a ser contratado pela Prefeitura ESTADO DO RIO GRANDE DO NORTE CÂMARA MUNICIPAL DE NATAL PALÁCIO PADRE MIGUELINHO municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O canil será composto por quatro cães, número que poderá ser aumentado mediante parecer favorável da Comissão Examinadora.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os Guardas Civis Municipais designados para a manutenção do canil deverão possuir curso de adestrador e de condutor de cães, realizado pela Guarda Civil Municipal ou por órgão oficial específico da matéria.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Os cães integrantes do canil se constituem em patrimônio do Município.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º As despesas com a execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0010": {
+       "label": "Art.10",
+       "kind": "article",
+       "text": "Art.10. Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nSala das Sessões, em Natal, 7 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.101, de 30 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08100",
+   "short": "Lei 8100/2026",
+   "title": "Lei nº 8.100, de 30 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9253",
+   "first_law": "lei-2026-08100",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-04",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9253/lei_no_8.100_2026.pdf",
+     "sha256": "ce06e47b79a8b7a04034821d1e8f00b4dab7a9d79b389f8113fdd17239602685",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.100, de 30 de abril de 2026 Dispõe sobre a possibilidade de empresas adquirirem direitos de Naming Rights de praças no município de Natal e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Município de Natal a celebração de contratos de naming rights, por meio dos quais empresas privadas poderão adquirir o direito de dar nome a praças públicas em troca de apoio financeiro para sua manutenção, melhorias e/ou revitalização.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O contrato de naming rights deverá ser celebrado entre a empresa interessada e o Poder Executivo Municipal, mediante processo de seleção pública e aprovação da Câmara Municipal de Natal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O contrato de naming rights deverá conter, no mínimo, as seguintes cláusulas:\nI - o nome da praça a ser adotado pela empresa, respeitando os valores culturais e históricos do local, acrescentando ao final do nome já existente o sugerido pela empresa, o qual deverá ser previamente aprovado pelo Poder Executivo Municipal;\nII - o período de vigência do contrato, que não poderá ser superior a 10 (dez) anos, podendo ser renovado por igual período, desde que haja interesse mútuo das partes;\nIII - as obrigações da empresa quanto à manutenção, conservação, revitalização e/ou melhorias da praça, incluindo um plano detalhado de ações e investimentos;\nIV - a contrapartida financeira ou em serviços a ser oferecida pela empresa em favor da praça;\nV - disposições sobre a rescisão do contrato, em caso de descumprimento das obrigações estabelecidas;\nVI - a obrigação da empresa em incentivar o uso da praça pela comunidade, por meio de atividades culturais, esportivas ou de lazer, de forma gratuita ou com custos acessíveis à população.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O processo de seleção pública para a celebração de contratos de ESTADO DO RIO GRANDE DO NORTE CÂMARA MUNICIPAL DE NATAL PALÁCIO PADRE MIGUELINHO naming rights será regulamentado por decreto do Poder Executivo Municipal, estabelecendo os critérios, prazos e condições para a participação das empresas interessadas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A empresa selecionada deverá assumir os custos associados à implementação da nova sinalização e identificação da praça, de acordo com as diretrizes estabelecidas pelo Poder Executivo Municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os recursos obtidos com os contratos de naming rights serão destinados exclusivamente para a manutenção, conservação, revitalização e/ou melhorias da praça, bem como para a promoção de atividades culturais e de lazer no local.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Revogam-se as disposições em contrário.\nSala das Sessões, em Natal, 8 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.100, de 30 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08099",
+   "short": "Lei 8099/2026",
+   "title": "Lei nº 8.099, de 29 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9251",
+   "first_law": "lei-2026-08099",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-30",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9251/lei_no_8.099_2026.pdf",
+     "sha256": "f68a1756cf6a8af9cffe181ebc7bb02b963c889f03ad7bd999a6a194111985ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.099, de 29 de abril de 2026 Dispõe sobre a alteração do nome da Rua São Jose, situada no bairro de Mãe Luiza, nesta capital, que passa a ser denominada de \"Rua Jose de Souza Cruz\" e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterada para \"Rua José de Souza Cruz\" a nomenclatura do logradouro público anteriormente denominado de \"Rua São Jose\", situada no bairro de Mãe Luiza, nesta Capital.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete ao Poder Executivo Municipal dar publicidade dos dispositivos deste diploma legal, bem como comunicar aos órgãos constituídos do Município e providenciar a confecção e instalação de placa de identificação da referida rua de que trata o artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As eventuais despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entra em vigor na data de sua publicação, revogando as disposições em contrário.\nSala das Sessões, em Natal, 1º de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.099, de 29 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08098",
+   "short": "Lei 8098/2026",
+   "title": "Lei nº 8.098, de 29 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9250",
+   "first_law": "lei-2026-08098",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-30",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9250/lei_no_8.098_2026.pdf",
+     "sha256": "ed2d55969e034ef04c3de58a6754e5768020859417ce4b22764506a6e96044f4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.098, de 29 de abril de 2026 Dispõe sobre a instalação de placas com os dizeres \"EU FREIO PARA ANIMAIS\" em vias públicas de grande circulação no Município de Natal e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a instalar placas com os dizeres \"EU FREIO PARA ANIMAIS\" em vias públicas de grande circulação no Município de Natal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As placas de que trata esta Lei têm por objetivo conscientizar os motoristas quanto à importância da preservação da vida animal e à adoção de práticas responsáveis no trânsito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A instalação das placas poderá ser realizada:\nI - diretamente pelo Município, com recursos próprios já previstos nas dotações orçamentárias destinadas à sinalização viária;\nII - por meio de parcerias público-privadas ou convênios com empresas e entidades privadas, que poderão inserir publicidade institucional nas placas, nos termos de regulamento a ser editado pelo Poder Executivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As parcerias referidas no inciso II do art. 3º poderão incluir cláusulas que autorizem a veiculação de publicidade institucional das entidades parceiras, desde que não descaracterizem a finalidade educativa da sinalização.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará esta Lei no prazo de 60 (sessenta) dias, contados da data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nSala das Sessões, em Natal, 1º de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.098, de 29 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08097",
+   "short": "Lei 8097/2026",
+   "title": "Lei nº 8.097, de 29 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9249",
+   "first_law": "lei-2026-08097",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-30",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9249/lei_no_8.097_2026.pdf",
+     "sha256": "b1d1bc14f3f6040227f12128a5ef7a4edbf23183f048e6057e29affb935924b9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.097, de 29 de abril de 2026 Reconhece como Patrimônio Cultural Imaterial do Município do Natal o \"Luau do Alan Persa\".\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecido como Patrimônio Cultural Imaterial do Município do Natal o \"Luau do Alan Persa\", em razão de sua relevância como expressão artística e manifestação da identidade cultural local.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nSala das Sessões, em Natal, 1º de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.097, de 29 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08096",
+   "short": "Lei 8096/2026",
+   "title": "Lei nº 8.096, de 29 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9247",
+   "first_law": "lei-2026-08096",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-30",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9247/lei_no_8.096_2026.pdf",
+     "sha256": "49d8f566d04c341533010e765aa41e6e178a101f9e8eef03276b7290d8fec26b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.096, de 29 de abril de 2026 Reconhece de Utilidade Pública Municipal a Associação Comunitária e Cultural Marlindo Pompeu - A.C.M.P, e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecida de Utilidade Pública Municipal a Associação Comunitária e Cultural Marlindo Pompeu - A.C.M.P, associação civil, de caráter filantrópico, sem fins lucrativos, inscrita no CNPJ sob o nº 47.973.640/0001-41, com sede e foro nesta Capital.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nSala das Sessões, em Natal, 1º de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.096, de 29 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08094",
+   "short": "Lei 8094/2026",
+   "title": "Lei nº 8.094, de 23 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9103",
+   "first_law": "lei-2026-08094",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-24",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9103/lei_no_8.094_2026.pdf",
+     "sha256": "73fbe9e0a21d359ca068223d42ebe011f3c86724e92b903a59eb44dec7621d53",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.094, de 23 de abril de 2026 Altera a Lei nº 7.973, de 16 de outubro de 2025, para ampliar a autorização de contratação de operação de crédito a outras instituições financeiras públicas nacionais ou multilaterais internacionais, e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 1º da Lei nº 7.973, de 16 de outubro de 2025, passa a vigorar com a seguinte redação:\n\"Art. 1º Fica o Poder Executivo autorizado a contratar operações de crédito junto a instituições financeiras públicas nacionais ou internacionais, organismos multilaterais ou bilaterais de crédito, com valor total de até US$ 50.000.000,00 (cinquenta milhões de dólares dos Estados Unidos da América), cujos recursos serão aplicados, obrigatoriamente, na execução total ou parcial do Projeto 'Natal Integra - Desenvolvimento Social e Econômico Integrado do Município de Natal', no âmbito do Plano de Promoção do Equilíbrio Fiscal, com amparo no art. 17, inciso III da Lei Complementar nº 178/2021, observada a legislação vigente, em especial as disposições da Lei Complementar Federal nº 101/2000.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os demais dispositivos da Lei nº 7.973, de 16 de outubro de 2025, permanecem inalterados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nSala das Sessões, em Natal, 22 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.094, de 23 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08092",
+   "short": "Lei 8092/2026",
+   "title": "Lei nº 8.092, de 23 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9101",
+   "first_law": "lei-2026-08092",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-24",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9101/lei_no_8.092_2026.pdf",
+     "sha256": "eb3c497160eff067268adbe0582abfb99731480bf57cc7460f2f881a9dd979f3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.092, de 23 de abril de 2026 Reconhece de Utilidade Pública Municipal a Federação de Esportes Náuticos do Rio Grande do Norte - FENRN.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica declarada de Utilidade Pública Municipal a Federação de Esportes Náuticos do Rio Grande do Norte - FENRN, entidade civil sem fins lucrativos, dotada de personalidade jurídica própria, regularmente constituída, com sede no Município de Natal/RN.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Federação de Esportes Náuticos do Rio Grande do Norte - FENRN possui como finalidades estatutárias a promoção do esporte, do lazer, da cidadania, da educação, da saúde, da preservação ambiental e do desenvolvimento sustentável, por meio do incentivo, da organização, da orientação, da fiscalização e da representação institucional das práticas de esportes náuticos no Estado do Rio Grande do Norte.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 26 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.092, de 23 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08091",
+   "short": "Lei 8091/2026",
+   "title": "Lei nº 8.091, de 23 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9100",
+   "first_law": "lei-2026-08091",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-24",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9100/lei_no_8.091_2026.pdf",
+     "sha256": "c10fb1376e67284e330d461b6ae5daee97d7f16f1204d474711363c634b0fb01",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.091, de 23 de abril de 2026 Institui, no Calendário Oficial de Eventos do Município de Natal, o \"Dia do Presbítero Evangélico\" e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no Calendário Oficial de Eventos do Município de Natal, o \"Dia do Presbítero Evangélico\", a ser comemorado, anualmente, no terceiro domingo do mês de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 26 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.091, de 23 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08090",
+   "short": "Lei 8090/2026",
+   "title": "Lei nº 8.090, de 23 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9099",
+   "first_law": "lei-2026-08090",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-24",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9099/lei_no_8.090_2026.pdf",
+     "sha256": "5a09e9a72626deeddd3c956c884beaa63822b457fce181fed49310cc86e52de0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.090, de 23 de abril de 2026 Dispõe sobre a alteração do nome da Rua 21 de Julho para \"Rua Doutor Vicente Feijó\".\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o nome da Rua 21 de Julho, no bairro de Tirol, que passa a ser denominada \"Rua Doutor Vicente Feijó\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete ao Poder Executivo Municipal providenciar a substituição das placas de nomenclatura que trata esta Lei, bem como informar à população acerca da alteração.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor a partir da data de sua publicação.\nSala das Sessões, em Natal, 26 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.090, de 23 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08089",
+   "short": "Lei 8089/2026",
+   "title": "Lei nº 8.089, de 15 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9095",
+   "first_law": "lei-2026-08089",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-17",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9095/lei_no_8.089_2026.pdf",
+     "sha256": "d0c25ee467f7a8353143c2547f23640a326ae2432a5201c43998bf71a37c2227",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.089, de 15 de abril de 2026 Institui o regime jurídico dos benefícios tarifários no âmbito do Sistema de Transporte Público de Passageiros (STPP) do Município do Natal e dispõe sobre política pública de garantia de acesso e permanência na educação básica, mediante apoio ao deslocamento de estudantes da rede pública, e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei dispõe sobre o regime jurídico dos benefícios tarifários aplicáveis no âmbito do Sistema de Transporte Público de Passageiros (STPP) do Município do Natal e sobre a política pública de garantia de acesso e permanência na educação básica, mediante apoio ao deslocamento de estudantes da rede pública.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DOS BENEFÍCIOS TARIFÁRIOS E DAS POLÍTICAS DE APOIO AO DESLOCAMENTO\n## Seção I Disposições gerais\nArt. 2º Os estudantes de instituições de ensino sediadas no Município do Natal farão jus aos seguintes benefícios:\nI - meia-tarifa sobre o valor da tarifa pública;\nII - gratuidade, para os estudantes da rede pública municipal e da rede pública estadual, exceto os do ensino superior e do ensino exclusivamente técnico, no deslocamento de ida e volta da escola, como instrumento de garantia de acesso e permanência na educação básica pública.\nParágrafo único. A gestão dos benefícios de que trata este artigo caberá:\nI - à Secretaria Municipal de Mobilidade Urbana - STTU, quanto ao benefício previsto no inciso I deste artigo;\nII - à Secretaria Municipal de Educação - SME, quanto ao benefício previsto no inciso II deste artigo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os benefícios de que trata este Capítulo observarão o limite de 120 (cento e vinte) passagens por mês.\n§ 1º A aquisição de passagens em quantidade inferior à prevista no caput deste artigo não altera o limite de aquisição para os meses subsequentes.\n§ 2º O estudante que comprovadamente necessitar de acréscimo na quantidade de passagens definida no caput deste artigo deverá apresentar requerimento junto ao órgão gestor do benefício, que avaliará a necessidade do acréscimo.\n§ 3º Para os fins do disposto no caput, também serão computadas no limite mensal as passagens disponibilizadas gratuitamente ao estudante nos termos do Capítulo II.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA POLÍTICA DE GARANTIA DE ACESSO E PERMANÊNCIA NA EDUCAÇÃO BÁSICA\n## Seção I Da Gratuidade Estudantil\nArt. 4º O benefício de gratuidade estudantil constitui instrumento de garantia de acesso e permanência na educação básica pública e será concedido aos estudantes regularmente matriculados e com frequência comprovada na rede pública municipal e na rede pública estadual, excetuados os do ensino superior e do ensino exclusivamente técnico, para utilização no deslocamento de ida e volta entre a residência e a unidade escolar, no limite de 2 (duas) passagens por dia, observado o limite mensal previsto no art. 3º desta Lei.\n§ 1º O benefício para estudantes da rede estadual será aplicado exclusivamente a estudantes de escolas sediadas no Município do Natal.\n§ 2º O benefício somente poderá ser utilizado de segunda-feira a sexta-feira, exceto em feriados, feriados escolares e pontos facultativos, salvo quando houver atividade escolar.\n§ 3º O benefício poderá, excepcionalmente, ser utilizado aos sábados, domingos, feriados, feriados escolares e pontos facultativos quando houver reposição de aulas ou realização de atividades extracurriculares, devendo a escola informar tal situação à SME, com a devida justificativa.\n§ 4º O benefício não será concedido durante o período de férias escolares.\n§ 5º Nos deslocamentos diversos do trajeto de ida e volta à escola, bem como durante as férias escolares, o estudante utilizará o benefício previsto no Capítulo III,\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## Seção I.\nArt. 5º As escolas das redes municipal e estadual devem informar mensalmente, na forma definida em regulamento, a lista de estudantes aptos a receber o benefício.\n§ 1º Para avaliar se o estudante é elegível, a escola deve verificar se o estudante:\nI - reside a mais de 500 (quinhentos) metros de caminhada do estabelecimento de ensino;\nII - frequentou, no mínimo, 75% (setenta e cinco por cento) do total de horas letivas, nos termos da Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional).\n§ 2º A SME utilizará o calendário escolar de cada rede para definir a quantidade de dias gratuitos que serão concedidos.\n§ 3º As alterações e adaptações ao calendário escolar da rede que forem realizadas por cada escola, em função de suas especificidades, devem ser informadas à SME, com a devida justificativa, para realização dos ajustes necessários à concessão do benefício.\n§ 4º O estudante que usufruir do transporte escolar disponibilizado pela escola não fará jus ao benefício da gratuidade estudantil, sendo mantido, contudo, o direito ao benefício previsto na Seção I do Capítulo III.\n§ 5º É de responsabilidade do estudante a gestão do uso do benefício, de forma a assegurar o acesso a todas as atividades escolares previstas para o período letivo.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O benefício de gratuidade estudantil será operacionalizado e custeado pela Secretaria Municipal de Educação, como ação de apoio ao acesso e à permanência do estudante na educação básica pública, nos termos do art. 212 da Constituição Federal e da legislação aplicável, mediante os instrumentos administrativos necessários.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DOS BENEFÍCIOS TARIFÁRIOS\n## Seção I Da Meia-tarifa\nArt. 7º O benefício da meia-tarifa no STPP será concedido aos estudantes regularmente matriculados e com frequência comprovada em instituições de ensino públicas ou privadas sediadas no Município do Natal.\n§ 1º Para os fins deste artigo, consideram-se estudantes aqueles regularmente matriculados:\nI - no ensino fundamental;\nII - no ensino médio;\nIII - no ensino superior;\nIV - na pós-graduação;\nV - no ensino técnico;\nVI - nos cursos preparatórios para vestibular e/ou Exame Nacional do Ensino Médio (ENEM);\nVII - nos cursos de línguas.\n§ 2º Os cursos listados no § 1º deste artigo devem ter duração mínima de 6 (seis) meses, com periodicidade mínima de 3 (três) aulas presenciais por semana, para assegurar ao estudante o direito ao benefício da meia-tarifa.\n§ 3º Para manter o benefício, o estudante deve frequentar, no mínimo, 75% (setenta e cinco por cento) do total de horas letivas, nos termos da Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional).\n§ 4º O benefício terá duração:\nI - de 1º de abril a 31 de março do ano subsequente, para os cursos previstos nos incisos I, II, III e IV do § 1º deste artigo;\nII - durante o período do curso, para os cursos previstos nos incisos V, VI e VII do § 1º deste artigo.\n§ 5º A matrícula em mais de um curso, mesmo que em estabelecimentos de ensino diferentes, não gera direito automático a limite superior ao previsto no art. 3º desta Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O benefício da meia-tarifa é pessoal e intransferível, sendo o beneficiário titular do direito e das obrigações dele decorrentes.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º As instituições de ensino são responsáveis por informar, em ambiente eletrônico, os estudantes com direito ao benefício da meia-tarifa.\n§ 1º A instituição apresentará, junto à STTU, requerimento de credenciamento para acesso ao ambiente eletrônico, acompanhado, no mínimo, da seguinte documentação:\nI - Cartão do Cadastro Nacional de Pessoas Jurídicas (CNPJ) da instituição, onde conste o número, nome fantasia e razão social;\nII - ato de autorização de funcionamento da instituição por órgão federal, estadual ou municipal;\nIII - alvará de funcionamento emitido pelo Município do Natal;\nIV - Cadastro de Pessoa Física (CPF) do representante legal da instituição;\nV - grade de cursos, na forma definida no regulamento.\n§ 2º A STTU homologará quais cursos da instituição atendem aos critérios para concessão da meia-tarifa, devendo a instituição informar, no ambiente eletrônico, apenas os estudantes dos cursos homologados.\n§ 3º O credenciamento da instituição de ensino terá validade de dois anos para os cursos apresentados no ato de credenciamento, devendo o procedimento ser repetido, em caso de criação de novos cursos.\n§ 4º A instituição deverá informar a frequência dos estudantes:\nI - trimestralmente, nos cursos com duração igual ou superior a 12 (doze) meses;\nII - bimestralmente, nos cursos com duração inferior a 12 (doze) meses.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## Seção II Dos Benefícios para Estímulo a Deslocamentos para Regiões e Áreas Específicas\nArt. 10. O Poder Executivo poderá instituir benefício tarifário de gratuidade aos passageiros do Sistema de Transporte Público de Passageiros (STPP), com a finalidade de promover o desenvolvimento econômico e social, incentivar a dinamização urbana, a ocupação de espaços públicos e o acesso a serviços em regiões ou áreas específicas da cidade, voltadas ao comércio, ao turismo e à cultura, desde que observado o interesse público e a disponibilidade orçamentária.\n§ 1º A concessão do benefício deverá observar, no mínimo:\nI - a justificativa técnica e econômica da medida;\nII - a delimitação objetiva da área beneficiada;\nIII - a indicação do público-alvo, quando for o caso;\nIV - a definição de critérios de monitoramento e avaliação dos resultados.\n§ 2º O benefício será operacionalizado mediante utilização dos cartões do sistema de bilhetagem eletrônica.\n§ 3º A área de aplicação, os horários, as condições de acesso e demais regras operacionais serão definidos em regulamento, observado o disposto neste artigo.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A STTU apurará, na periodicidade definida em regulamento, a quantidade de passageiros beneficiados e procederá à aquisição dos créditos correspondentes, no valor da tarifa técnica, observado o limite orçamentário e os critérios estabelecidos no art. 10 desta Lei.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## Seção III Dos Benefícios para Domingos e Feriados\nArt. 12. O Poder Executivo poderá conceder gratuidade integral aos passageiros aos domingos, nas viagens iniciadas entre 00h00 e 23h59, independentemente da área e do deslocamento, desde que utilizem os cartões do sistema de bilhetagem eletrônica.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A STTU apurará, na periodicidade definida em regulamento, a quantidade de quilômetros rodados nos dias de aplicação do benefício, ressarcindo as empresas operadoras pela operação gratuita no valor do quilômetro rodado, descontado o valor da receita tarifária.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Nos feriados municipais, estaduais e federais, será aplicada a tarifa social, em que todos os passageiros com cartões do sistema de bilhetagem eletrônica pagarão 50% (cinquenta por cento) da tarifa pública.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## Seção IV Dos Benefícios às Pessoas com Deficiência ou com Doença Crônica Invalidante\nArt. 15. As pessoas com deficiência ou com doença crônica invalidante terão direito à gratuidade no STPP quando estiverem, comprovadamente:\nI - em atendimento especializado na escola;\nII - em programas de capacitação laboral;\nIII - em tratamento continuado de saúde, seja em função da deficiência ou da doença crônica invalidante;\nIV - incapacitadas para o trabalho.\nParágrafo único. O beneficiário terá direito a um acompanhante:\nI - quando indicado por médico, nos termos do art. 17 desta Lei;\nII - de forma automática, quando se tratar de criança, conforme definição do art.2º da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Para os fins desta Lei, considera-se:\nI - deficiência física: a alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando comprometimento da função física, apresentando-se sob a forma de paraplegia, paraparesia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiparesia, amputação ou ausência de membro e paralisia cerebral;\nII - deficiência auditiva: a perda parcial ou total das possibilidades auditivas sonoras, variando de graus e níveis na seguinte forma:\na) de 25 (vinte e cinco) a 40 (quarenta) decibéis: surdez leve;\nb) de 41 (quarenta e um) a 55 (cinquenta e cinco) decibéis: surdez moderada;\nc) de 56 (cinquenta e seis) a 70 (setenta) decibéis: surdez acentuada;\nd) de 71 (setenta e um) a 90 (noventa) decibéis: surdez severa;\ne) acima de 91 (noventa e um) decibéis: surdez profunda; e\nf) anacusia.\nIII - deficiência visual: a acuidade visual igual ou inferior a 20/200 no melhor olho, após a melhor correção, ou campo visual inferior a 20 (vinte) graus, ou a ocorrência simultânea de ambas as situações;\nIV - deficiência mental: funcionamento intelectual significativamente inferior à média, com manifestação antes dos dezoito anos e limitações associadas a duas ou mais áreas de habilidades adaptativas, tais como:\na) comunicação;\nb) autocuidado;\nc) habilidades sociais;\nd) utilização de recursos da comunidade;\ne) saúde e segurança;\nf) habilidades acadêmicas;\ng) lazer;\nh) trabalho.\nV - doença crônica invalidante: a patologia de curso prolongado que, em razão de seu grau de comprometimento, acarrete limitações funcionais significativas e duradouras, exigindo tratamento continuado, devendo tal condição ser atestada por laudo médico e pericial que evidencie o impacto na autonomia do indivíduo ou em sua capacidade laborativa.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. O requerente do benefício deverá apresentar, no ato do requerimento:\nI - quando for o caso, laudo ou atestado médico fornecido por médico especialista na patologia ou deficiência, da rede pública ou privada, contendo, no mínimo:\na) o diagnóstico do paciente;\nb) o tipo da deficiência, quando for o caso;\nc) o número da Classificação Estatística Internacional de Doenças e Problemas Relacionados com a Saúde (CID);\nd) o tratamento ao qual deve ser submetido;\ne) os dias de tratamento, bem como a previsão de duração;\nf) a necessidade de acompanhante no deslocamento, quando o requerente não se enquadrar na hipótese estabelecida no inciso II do parágrafo único do art. 15 desta Lei.\nII - declaração de hipossuficiência, acompanhada dos documentos listados no art. 18, § 2º desta Lei;\nIII - documento oficial com foto;\nIV - comprovante de Cadastro de Pessoa Física (CPF-MF);\nV - comprovante de residência em Natal;\nVI - quando for o caso, declaração pela autoridade competente de que está em atendimento especializado na escola, com dias de atividade e data de término;\nVII - quando for o caso, declaração pela autoridade competente de que está em programa de capacitação laboral, com dias de atividade e data de término.\n§ 1º Excepcionalmente, o atestado previsto no inciso I deste artigo poderá ser emitido por médicos que realizam atendimento em serviços especializados das instituições vinculadas à rede pública que prestam serviços de reabilitação voltados ao atendimento de pessoas com deficiência ou com doenças crônicas invalidantes, desde que comprovadamente responsáveis pelo acompanhamento do paciente.\n§ 2º A concessão do benefício ficará condicionada à submissão do requerente à avaliação médica e pericial realizada ou validada pela STTU, destinada à verificação da condição alegada, da necessidade do benefício e da adequação da documentação apresentada.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. O benefício de que trata esta Seção será concedido às pessoas com renda per capita familiar igual ou inferior a 1 (um) salário mínimo, apurada pela divisão da soma dos rendimentos auferidos mensalmente pelos membros da família que vivam sob o mesmo teto pelo número de integrantes do núcleo familiar.\n§ 1º A avaliação da renda familiar será realizada pela STTU.\n§ 2º A comprovação da renda familiar será realizada pelo requerente por meio da apresentação dos seguintes documentos, de toda a família:\nI - Carteira de Trabalho e Previdência Social (CTPS), física ou digital, com as anotações necessárias à comprovação da renda;\nII - contracheque de pagamento ou documento equivalente emitido pelo empregador;\nIII - carnê de contribuição para o Instituto Nacional do Seguro Social (INSS);\nIV - extrato de pagamento de benefício ou declaração fornecida pelo INSS ou outro regime de previdência público ou privado.\n§ 3º A comprovação de renda de pessoa que exerça atividade informal será feita por meio de declaração firmada pelo beneficiário, sob as penas da Lei, e sujeita à fiscalização da STTU.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. A STTU calculará, com base nas informações prestadas, a quantidade de passagens que será disponibilizada mensalmente ao beneficiário, as quais poderão ser compradas pela STTU, no valor da tarifa técnica, ao gestor da bilhetagem eletrônica.\nParágrafo único. É de responsabilidade do beneficiário a gestão do uso do benefício, de forma que permita o acesso a todas as atividades às quais o benefício se destina, na forma e quantidade requeridas.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. O benefício terá validade de até 12 (doze) meses, podendo ser renovado mediante comprovação da manutenção das condições ensejadoras.\n§ 1º Nas hipóteses em que a condição ensejadora do benefício decorrer de tratamento temporário ou situação clínica com duração previsível inferior a 12 (doze) meses, o benefício poderá ser concedido por prazo certo correspondente ao período indicado em laudo, relatório ou prescrição médica, sem prejuízo de renovação, caso comprovada a necessidade de sua continuidade.\n§ 2º O beneficiário deverá apresentar-se, 30 (trinta) dias antes do vencimento do benefício, para reavaliação dos critérios de concessão, a fim de verificar a manutenção das condições de concessão do benefício.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "## Seção V Dos Benefícios para Eventos Públicos Municipais\nArt. 21. O Poder Executivo poderá conceder benefícios tarifários por ocasião da realização de eventos públicos municipais, nos termos do regulamento.\nParágrafo único. A forma de remuneração da operadora quanto ao benefício de que trata este artigo será definida no ato de sua concessão, observado o disposto no art. 31 desta Lei, cabendo à STTU sua operacionalização e custeio.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## Seção VI Dos Demais Benefícios Tarifários\nArt. 22. Todos os passageiros que se deslocarem no dia do primeiro e, caso ocorra, segundo turno das Eleições Gerais e Municipais, nos termos da regulamentação expedida pela Justiça Eleitoral, terão o benefício da gratuidade no STPP, das 00h00 às 23h59.\nParágrafo único. A STTU apurará a quantidade de quilômetros rodados nos dias gratuitos, ressarcindo as empresas operadoras pela operação gratuita no valor do quilômetro rodado.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Todos os estudantes e inscritos que se deslocarem nos dias de realização das provas do Exame Nacional do Ensino Médio (ENEM) terão o benefício da gratuidade no STPP, das 00h00 às 23h59.\n§ 1º O benefício será concedido aos estudantes e inscritos que apresentem, no momento do embarque, a Carteira de Identificação Estudantil (CIE) ou o comprovante de inscrição, físico ou digital, emitido pelo Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP).\n§ 2º A STTU apurará a quantidade total de passageiros que se deslocaram e comprará, no valor da tarifa técnica, a quantidade de créditos utilizada pelos passageiros apurados.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS SANÇÕES POR MAU USO DOS BENEFÍCIOS\nArt. 24. Poderão ser sancionados por mau uso dos benefícios de que trata esta Lei:\nI - as instituições, de qualquer natureza, que prestarem informações erradas e enganosas que resultem na concessão indevida de benefício;\nIII - o beneficiário que utilizar de forma indevida o benefício.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. A STTU poderá solicitar às instituições cujos dados resultarem na concessão de benefício tarifário, a qualquer tempo, acesso a informações e documentos que permitam a boa execução da política pública, nos termos da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados - LGPD), observados os princípios da finalidade, da adequação, da necessidade e da transparência.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. As instituições cujos dados resultarem na concessão de benefício tarifário ficarão sujeitas às seguintes punições:\nI - quando emitirem documentos errados ou enganosos que resultem na concessão de benefício a pessoa que não tem direito ao benefício tarifário estabelecido nesta Lei:\na) advertência, no caso da primeira infração;\nb) multa de 1 (um) salário mínimo, no caso da segunda infração;\nc) multa de 2 (dois) salários mínimos, no caso da terceira infração e das subsequentes.\nII - quando deixarem de informar a frequência dos estudantes, nos termos desta Lei e do regulamento, ficara sujeita à suspensão do acesso da instituição ao ambiente eletrônico para novos cadastros, alterações e renovações, até a regularização da pendência;\nIII - quando informarem no cadastro de estudantes pessoa que não tem direito ao benefício tarifário estabelecido nesta Lei:\na) advertência, no caso da primeira infração;\nb) multa de 2 (dois) salários mínimos, no caso da segunda infração;\nc) multa de 3 (três) salários mínimos, no caso da terceira infração e das subsequentes.\nParágrafo único. As punições previstas neste artigo não excluem as demais cominações legais cabíveis.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Os beneficiários estão sujeitos às seguintes punições, assegurados o contraditório e a ampla defesa, nos casos de:\nI - ceder o cartão a terceiros, a suspensão do benefício por:\na) 30 (trinta) dias, no caso da primeira infração;\nb) 90 (noventa) dias, no caso da segunda infração;\nc) 180 (cento e oitenta) dias, no caso da terceira infração.\nII - passar duas ou mais pessoas juntas na catraca, seja do ônibus ou terminal, a suspensão do benefício por:\na) 30 (trinta) dias, no caso da primeira infração;\nb) 90 (noventa) dias, no caso da segunda infração;\nc) 180 (cento e oitenta) dias, no caso da terceira infração.\nIII - utilizar o cartão em mau estado de conservação, bem como adesivar, colar ou utilizar de artifício que dificulte a identificação do beneficiário, a suspensão do benefício por:\na) 30 (trinta) dias, no caso da primeira infração;\nb) 90 (noventa) dias, no caso da segunda infração;\nc) 180 (cento e oitenta) dias, no caso da terceira infração.\nIV - passar por baixo ou por cima da catraca, a suspensão do benefício por:\na) 30 (trinta) dias, no caso da primeira infração;\nb) 90 (noventa) dias, no caso da segunda infração;\nc) 180 (cento e oitenta) dias, no caso da terceira infração.\nV - não se identificar quando solicitado por agente fiscalizador, hipótese em que poderá haver encaminhamento à autoridade policial competente, em caso de fundada suspeita de fraude, para adoção das providências cabíveis, além de multa no valor de meio salário mínimo;\nVI - pessoa que não seja o beneficiário utilizando o benefício, ressalvadas as hipóteses de perda, furto, roubo ou utilização sem anuência do titular, desde que comunicadas previamente à STTU:\na) suspensão do benefício por:\n1. 30 (trinta) dias, no caso da primeira infração;\n2. 90 (noventa) dias, no caso da segunda infração;\n3. 180 (cento e oitenta) dias, no caso da terceira infração.\nb) multa, ao não beneficiário identificado utilizando o benefício, no valor de 1/4 (um quarto) de um salário mínimo.\nVII - o acompanhante cadastrado utilizando o benefício sem a presença do beneficiário:\na) suspensão do benefício por:\n1. 30 (trinta) dias, no caso da primeira infração;\n2. 90 (noventa) dias, no caso da segunda infração;\n3. 180 (cento e oitenta) dias, no caso da terceira infração.\nb) multa, ao acompanhante, no valor de 1/4 (um quarto) de um salário mínimo.\nVIII - utilização do benefício por pessoa diversa do acompanhante registrado, quando exigido acompanhante, exceto quando justificado, a suspensão do benefício por:\na) 30 (trinta) dias, no caso da primeira infração;\nb) 90 (noventa) dias, no caso da segunda infração;\nc) 180 (cento e oitenta) dias, no caso da terceira infração.\nIX - fornecer informações enganosas sobre seus dados, o cancelamento do benefício.\nParágrafo único. As punições previstas neste artigo não excluem as demais cominações legais cabíveis.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. Cabe à STTU a fiscalização e a aplicação das penalidades previstas neste Capítulo.\nParágrafo único. O procedimento para aplicação das penalidades será regulamentado pelo Poder Executivo, observadas as disposições da Lei Municipal nº 5.872, de 04 de julho de 2008.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS DISPOSIÇÕES FINAIS\nArt. 29. As crianças até 5 (cinco) anos são dispensadas do pagamento de tarifa.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. Caso os benefícios previstos nos arts. 14, 22 e 23 conflitem com aqueles previstos nas Seções I, II, III ou IV do Capítulo III desta Lei, será aplicado o benefício mais vantajoso ao passageiro.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Os recursos destinados ao pagamento dos benefícios instituídos por esta Lei, quando a assunção dos custos couber ao órgão gestor do benefício, correrão à conta das dotações orçamentárias próprias dos órgãos responsáveis, notadamente a Secretaria Municipal de Educação (SME) e a Secretaria Municipal de Mobilidade Urbana (STTU), devendo ser utilizados recursos provenientes das respectivas fontes municipais, observadas as normas de direito financeiro e a legislação orçamentária vigente.\n§ 1º A execução das despesas de que trata o caput deverá observar a disponibilidade orçamentária e financeira, bem como as regras da Lei Complementar Federal nº 101, de 4 de maio de 2000.\n§ 2º Ressalvado o disposto no art. 2º, inciso II, desta Lei, os recursos destinados ao custeio dos demais benefícios tarifários serão suportados pela Secretaria Municipal de Mobilidade Urbana - STTU.\n§ 3º Para o exercício de 2026, o Chefe do Poder Executivo Municipal está autorizado a fazer remanejamentos orçamentários necessários para garantir o cumprimento desta Lei.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. O Poder Executivo regulamentará, no que couber, esta Lei.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. Ficam revogadas a Lei Promulgada nº 185, de 16 de agosto de 2001, a Lei nº 6.468 de 30 de junho de 2014 e os arts. 3º e 4º da Lei nº 7.995, de 13 de novembro de 2025, bem como as demais disposições em contrário.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.089, de 15 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08088",
+   "short": "Lei 8088/2026",
+   "title": "Lei nº 8.088, de 15 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9094",
+   "first_law": "lei-2026-08088",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9094/lei_no_8.088_2026.pdf",
+     "sha256": "47d4bc6a7fcdd234c4f6ca9e817cc45467427135199f3faa98a3246a30f8dbe2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.088, de 15 de abril de 2026 Reconhece como de Utilidade Pública a Comunidade Católica Adorai e dá outras providências.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecido como de Utilidade Pública Municipal a Comunidade Católica Adorai, inscrita sob o CNPJ nº 46.455.136/0001-97, com sede na Avenida Prudente de Morais, nº 4633, Lagoa Nova, Natal/RN.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 19 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.088, de 15 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-08087",
+   "short": "Lei 8087/2026",
+   "title": "Lei nº 8.087, de 15 de abril de 2026",
+   "url": "https://sapl.natal.rn.leg.br/norma/9093",
+   "first_law": "lei-2026-08087",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "source_url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9093/lei_no_8.087_2026.pdf",
+     "sha256": "2527e9533430c3e906fdd64c601d21e793df1fa89da5948b20c144fb2e5f0f4a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.087, de 15 de abril de 2026 Dispõe sobre o reconhecimento da Utilidade Pública Municipal do Lar da Vovozinha.\nO PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecida a Utilidade Pública Municipal da Associação Lar da Vovozinha, pessoa jurídica de Direito Privado, inscrita do CNPJ/MF sob o nº 08.430.951/0001-02.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nSala das Sessões, em Natal, 19 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 8.087, de 15 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
