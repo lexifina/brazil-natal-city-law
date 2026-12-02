@@ -1,0 +1,21 @@
+{
+ "corpus": "br/rio-grande-do-norte/natal/acts",
+ "path": "brazil/rio-grande-do-norte/natal/acts",
+ "acts": 194,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal do Natal",
+ "name": "Natal",
+ "code": "BR-RN-NATAL",
+ "language": "pt",
+ "coverage": "194 acts, 194 dated versions from 2020-12-23 to 2026-10-21; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2020-12-23",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal do Natal.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
