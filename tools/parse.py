@@ -96,7 +96,7 @@ DECISIONS = [
     'ending in ".", ";" or ":". One file per Art.; headings stand above the first article under them; the Ato das '
     'Disposições Transitórias, numbered from 1 again, is adt-*.',
 ]
-AI = ["Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal "
+AI = ["An AI model wrote Lexifina's code and chose the sources. No model output is used as legal "
       "text or dates: every word comes from the Câmara's PDF."]
 
 
